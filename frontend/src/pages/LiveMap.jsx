@@ -1,56 +1,57 @@
-import { useState } from "react";
-import { RefreshCcw, ExternalLink } from "lucide-react";
+import { useEffect, useState } from "react";
+import { MapContainer, TileLayer, CircleMarker, Popup } from "react-leaflet";
+import "leaflet/dist/leaflet.css";
+import apiFetch from "../services/apiFetch";
 
-const BASE_MAP_URL = "https://lebanon-weekly-incidents.surge.sh/";
+const colors = { critical: "#f43f5e", high: "#f97316", medium: "#eab308", low: "#38bdf8", very_low: "#34d399" };
 
-function LiveMap() {
-    const [mapUrl, setMapUrl] = useState(BASE_MAP_URL);
-    const [loading, setLoading] = useState(true);
+export default function LiveMap() {
+  const [filters, setFilters] = useState({ location: "", category: "", threat: "" });
+  const [options, setOptions] = useState({ locations: [], categories: [], threats: [] });
+  const [items, setItems] = useState([]);
+  const [error, setError] = useState("");
+  const [loading, setLoading] = useState(true);
 
-    const refreshMap = () => {
-        setLoading(true);
-        setMapUrl(`${BASE_MAP_URL}?v=${Date.now()}`);
-    };
+  useEffect(() => {
+    apiFetch("/api/incidents/filters").then(r => r.json()).then(setOptions).catch(() => setError("Could not load map filters."));
+  }, []);
 
-    return (
-        <div className="w-full h-[calc(100vh-48px)] rounded-2xl overflow-hidden border border-slate-800 shadow-2xl bg-slate-950 relative">
+  useEffect(() => {
+    let active = true;
+    const query = new URLSearchParams(filters);
+    apiFetch(`/api/incidents/map?${query}`).then(async r => {
+      if (!r.ok) throw new Error("Could not load incident markers.");
+      return r.json();
+    }).then(data => { if (active) { setItems(data.items); setError(""); } })
+      .catch(e => { if (active) setError(e.message); })
+      .finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
+  }, [filters]);
 
-            <div className="absolute top-3 right-3 z-50 flex gap-2">
-                <button
-                    onClick={refreshMap}
-                    className="flex items-center gap-2 px-3 py-2 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-200 text-sm hover:bg-slate-800"
-                >
-                    <RefreshCcw size={15} />
-                    Reload Map
-                </button>
+  function select(key, value) { setLoading(true); setFilters(current => ({ ...current, [key]: value })); }
 
-                <a
-                    href={mapUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2 px-3 py-2 rounded-lg bg-blue-600/90 text-white text-sm hover:bg-blue-500"
-                >
-                    <ExternalLink size={15} />
-                    Open
-                </a>
-            </div>
-
-            {loading && (
-                <div className="absolute inset-0 z-40 flex items-center justify-center bg-slate-950 text-slate-300 text-sm">
-                    Loading live map...
-                </div>
-            )}
-
-            <iframe
-                src={mapUrl}
-                title="Lebanon Incident Map"
-                className="w-full h-full border-0 bg-white"
-                loading="eager"
-                onLoad={() => setLoading(false)}
-            />
-
-        </div>
-    );
+  return <div className="bg-[#0b0e14] text-white p-4 md:p-6 min-h-full">
+    <div className="flex flex-wrap justify-between gap-3 mb-4">
+      <div><p className="text-xs uppercase tracking-widest text-blue-400">Incident geography</p>
+        <h1 className="text-2xl font-bold">Live Map</h1>
+        <p className="text-sm text-slate-400">Database-backed map of synthetic demonstration incidents. This is not a live incident feed.</p></div>
+      <div className="bg-[#111827] border border-[#2b3444] rounded-xl px-4 py-2 text-sm">{loading ? "Loading..." : `${items.length} markers`}</div>
+    </div>
+    <div className="flex flex-wrap gap-2 mb-4">
+      {[["location", "All locations", options.locations], ["category", "All categories", options.categories], ["threat", "All threats", options.threats]].map(([key, label, list]) =>
+        <select key={key} aria-label={label} value={filters[key]} onChange={e => select(key, e.target.value)} className="bg-[#111827] border border-[#2b3444] rounded-lg px-3 py-2 text-sm text-slate-200 min-w-40">
+          <option value="">{label}</option>{list?.map(value => <option key={value} value={value}>{value.replaceAll("_", " ")}</option>)}
+        </select>)}
+    </div>
+    {error && <p role="alert" className="text-red-300 mb-3">{error}</p>}
+    <div className="dashboard-dark-map h-[min(68vh,650px)] min-h-[380px] border border-[#2b3444] rounded-2xl overflow-hidden bg-[#111827]">
+      <MapContainer center={[33.8547, 35.8623]} zoom={8} style={{ height: "100%", width: "100%" }}>
+        <TileLayer attribution="&copy; OpenStreetMap contributors" url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
+        {items.map(item => <CircleMarker key={item.id} center={[item.latitude, item.longitude]} radius={6} pathOptions={{ color: colors[item.threat] || "#60a5fa", fillColor: colors[item.threat] || "#60a5fa", fillOpacity: 0.7 }}>
+          <Popup><strong>{item.location}</strong><br />{item.category?.replaceAll("_", " ")} · {item.threat}<br />{item.date}<br />{item.text}</Popup>
+        </CircleMarker>)}
+      </MapContainer>
+    </div>
+    <p className="text-xs text-slate-500 mt-3">Marker colors indicate threat level. Incidents sharing coordinates overlap; select a location or category to narrow the map.</p>
+  </div>;
 }
-
-export default LiveMap;

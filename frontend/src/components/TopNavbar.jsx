@@ -1,11 +1,13 @@
 import { useEffect, useState } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
-import { BarChart3, ChevronDown, Cpu, LayoutDashboard, LogOut, User, UserPlus, X } from "lucide-react";
+import { BarChart3, ChevronDown, Cpu, LayoutDashboard, LogOut, User, UserPlus, X, Map, Search } from "lucide-react";
 import apiFetch from "../services/apiFetch";
 
 const navItems = [
   { name: "Dashboard", icon: LayoutDashboard, path: "/dashboard" },
   { name: "Analytics", icon: BarChart3, path: "/analytics" },
+  { name: "Live Map", icon: Map, path: "/live-map" },
+  { name: "Incident Explorer", icon: Search, path: "/incidents" },
   { name: "ML Pipeline", icon: Cpu, path: "/ml" },
 ];
 

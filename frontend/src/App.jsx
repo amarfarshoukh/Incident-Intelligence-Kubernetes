@@ -13,6 +13,8 @@ import Dashboard from "./pages/Dashboard";
 import Analytics from "./pages/Analytics";
 import ML from "./pages/ML";
 import LoginPortal from "./pages/LoginPortal";
+import LiveMap from "./pages/LiveMap";
+import IntelligenceExplorer from "./pages/IntelligenceExplorer";
 import apiFetch from "./services/apiFetch";
 
 function ProtectedLayout() {
@@ -127,6 +129,8 @@ function App() {
             <Route path="/dashboard" element={<Dashboard />} />
             <Route path="/analytics" element={<Analytics />} />
             <Route path="/ml" element={<ML />} />
+            <Route path="/live-map" element={<LiveMap />} />
+            <Route path="/incidents" element={<IntelligenceExplorer />} />
           </Route>
 
           <Route path="*" element={<Navigate to="/login" replace />} />

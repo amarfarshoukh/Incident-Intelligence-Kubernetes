@@ -16,6 +16,8 @@ app.get("/api/health", async (req, res) => {
 app.use("/api/auth", require("./routes/auth"));
 app.use("/api/dashboard", requireAuth, require("./routes/dashboard"));
 app.use("/api/analytics", requireAuth, require("./routes/analytics"));
+app.use("/api/analytics", requireAuth, require("./routes/analytics_extra"));
+app.use("/api/incidents", requireAuth, require("./routes/incidents"));
 app.use("/api/ml-pipeline", requireAuth, require("./routes/ml"));
 app.use("/api", requireAuth, (req, res) =>
   res

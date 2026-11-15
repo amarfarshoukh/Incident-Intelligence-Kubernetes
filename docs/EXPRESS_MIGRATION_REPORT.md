@@ -1,8 +1,8 @@
-# Express migration report (Phase 2)
+# Express migration report (Phase 2 and restored FYP pages)
 
 ## What was built
 
-The existing CNRS-L React design is still the frontend. Its active pages are Login, Dashboard, Analytics Overview, Incident Trends, Incident Types, and ML Pipeline. The new backend in `backend/` uses Express and the `pg` library. It reads a small PostgreSQL database. The original Flask implementation and research files remain in `backend_old/` for reference.
+The existing CNRS-L React design is still the frontend. Its active pages are Login, Dashboard, Live Map, Incident Explorer, ML Pipeline, and eight Analytics tabs: Overview, Incident Trends, Incident Types, Geospatial Analysis, Heatmaps, Correlations, Data Sources, and GIS Data Export. The backend in `backend/` uses Express and the `pg` library. It reads a small PostgreSQL database. The original Flask implementation and research files remain in `backend_old/` for reference.
 
 ```text
 Browser / React frontend  →  /api requests  →  Express backend  →  PostgreSQL
@@ -25,6 +25,8 @@ The database contains **1,000 invented records** created by `database/seed.sql`.
 | `backend/routes/auth.js` | First-user setup, registration, login, logout, account approval, and password reset requests. Passwords use Node's built-in `crypto.scrypt` with a random salt. |
 | `backend/routes/dashboard.js` | Uses SQL `COUNT`, `GROUP BY`, date bounds, and ordering for KPI cards, feed, map, chart, and a database-generated summary. |
 | `backend/routes/analytics.js` | Uses SQL aggregates for the three Analytics tabs and applies requested date filters. |
+| `backend/routes/analytics_extra.js` | SQL counts for restored Analytics tabs and a simple CSV export. |
+| `backend/routes/incidents.js` | Filtered incident list, map markers, filter choices, and one-record details. |
 | `backend/routes/ml.js` | Queries live demonstration dataset counts and language distribution, then supplies clearly marked historical FYP metrics. |
 | `backend/test/smoke.test.js` | A Node test of the main API flows against a disposable `incident_demo_test` database. |
 | `frontend/src/services/apiFetch.js` | Small `fetch` wrapper that adds the saved bearer token to private API calls. |
@@ -32,13 +34,12 @@ The database contains **1,000 invented records** created by `database/seed.sql`.
 | `frontend/src/pages/LoginPortal.jsx` | Existing login design wired to Express authentication routes. |
 | `frontend/src/components/TopNavbar.jsx` | Existing header appearance, active navigation, logout, and first-user account requests. |
 | `frontend/src/layouts/MainLayout.jsx` | Shared layout and synthetic data notice. |
-| `frontend/src/pages/Dashboard.jsx`, `ML.jsx`, `Analytics.jsx` | Existing page designs connected to the new API. |
+| `frontend/src/pages/Dashboard.jsx`, `ML.jsx`, `Analytics.jsx`, `LiveMap.jsx`, `IntelligenceExplorer.jsx` | Database-backed page designs connected to the Express API. |
 | `frontend/src/analytics/OverviewPage.jsx`, `IncidentTrendsPage.jsx`, `IncidentTypesPage.jsx` | Existing chart pages connected to the new Analytics endpoints. |
+| `frontend/src/analytics/GeospatialPage.jsx`, `HeatmapsPage.jsx`, `CorrelationPage.jsx`, `DataSourcesPage.jsx`, `GISExport.jsx` | Restored dark Analytics interfaces, adapted to the columns actually present in the demonstration database. |
 | `frontend/vite.config.js` | Local `/api` proxy to Express port 3000. |
 
-Other inactive Analytics reference components had their old localhost:5000 URLs changed to portable `/api` URLs. `.gitignore` excludes local database test files. No file in `backend_old/` was changed.
-
-The active Analytics menu has only the three implemented tabs. Other FYP files remain as references, but their links and buttons are removed from active navigation. Notifications, scraping, data export, semantic search, Ollama, live model training/inference, and the full research database are unavailable in this assignment version. The Dashboard summary is computed from SQL and explicitly says it is not an AI response.
+`.gitignore` excludes local database test files. No file in `backend_old/` was changed. Notifications, scraping, shapefile processing, semantic search, Ollama, live model training/inference, and the full research database are unavailable in this assignment version. The Dashboard summary is computed from SQL and explicitly says it is not an AI response.
 
 ## Database and SQL
 
@@ -54,6 +55,27 @@ Examples of the queries:
 - `EXTRACT(HOUR FROM article_date)` produces the 24-hour distribution.
 
 `$1` and `$2` are parameters supplied separately to `pg`. This keeps user input out of the SQL text. The trend granularity is selected from a fixed list before it is inserted into a SQL expression.
+
+## Restored Analytics tabs
+
+| Tab | What it shows | SQL idea |
+| --- | --- | --- |
+| Geospatial Analysis | Leaflet circles at the recorded coordinates, location counts, high/critical counts, and category counts. Date, incident type, and threat filters change the results. | `GROUP BY location_name`, `AVG(latitude)`, `AVG(longitude)`, `COUNT(*) FILTER (WHERE threat_level IN (...))`. |
+| Heatmaps | A count map with larger and warmer circles for places with more incidents, plus monthly and category totals. Time range and threat filters change the results. | `GROUP BY location_name`, `date_trunc('month', article_date)`, and `GROUP BY incident_subcategory`. |
+| Correlations | Date-filtered category × threat and location × category count tables, plus source totals. | `GROUP BY incident_subcategory, threat_level`, `GROUP BY location_name, incident_subcategory`, and `GROUP BY source`. These are **count comparisons**, not statistical correlations. |
+| Data Sources | Read-only cards for source labels, record totals, distinct locations and categories, high/critical totals, and recent database dates. | `GROUP BY source, source_type`, `COUNT(DISTINCT ...)`, and daily `COUNT(*)`. |
+| GIS Data Export | A filtered CSV download with coordinates and an `is_synthetic` field. | `SELECT ... WHERE` date/category/source filters, ordered by date. The small demonstration dataset has at most 1,000 rows. |
+
+The original research interfaces assumed DBSCAN clusters, border distances, continuous heat-density surfaces, source reliability scores, and ingestion controls. Those values do not exist in the 1,000-row table. The restored screens say what they actually show; they do not invent analysis. Geospatial and Heatmaps use Leaflet's existing map library and the original dark color scheme. Data Sources is read-only because these four labels come from the seed rows. CSV replaces shapefile processing and can be imported into a GIS tool as latitude/longitude points.
+
+## Live Map and Incident Explorer
+
+**Live Map** is available in the top navigation. `GET /api/incidents/map` selects real rows from the local PostgreSQL demonstration table, up to the dataset's 1,000 rows. React places a Leaflet circle marker at each row's latitude and longitude. Color indicates threat level. A marker popup shows location, category, threat, date, and incident text. Location, category, and threat selectors request a filtered set. It is called Live Map to preserve the FYP navigation name, but the page explicitly says it is **not a live feed**. The external Surge site is no longer required.
+
+**Incident Explorer** is a simple database search. The form sends keyword, location, category, and optional date bounds to `GET /api/incidents`. SQL uses `text ILIKE` for the keyword, exact comparisons for location/category, date bounds, `ORDER BY article_date DESC`, `LIMIT`, and `OFFSET` for pages of 12. A click calls `GET /api/incidents/:id` to display the full row. `GET /api/incidents/filters` supplies selector choices from PostgreSQL. There are no embeddings, LLM calls, semantic scores, or NLP models.
+
+All these endpoints use the same login middleware as the Phase 2 pages. User-supplied values are passed as `pg` parameters (`$1`, `$2`, etc.), rather than concatenated into SQL. The synthetic notice remains in the shared layout and on the new pages.
+The new pages display dates in UTC, and their SQL date bounds use UTC too. This keeps a record shown as a given date in the same day's search and export results.
 
 ## Authentication flow
 
@@ -82,9 +104,19 @@ Login verifies the salted `scrypt` hash. The backend generates a random token, s
 | `GET /api/analytics/overview` | Summary, hours, geography, monthly counts. |
 | `GET /api/analytics/incident-trends` | Date, threat, category, and comparison trends. |
 | `GET /api/analytics/incident-types` | Category distribution, severity, and comparison. |
+| `GET /api/analytics/geospatial` | Filtered location/category counts and map coordinates. |
+| `GET /api/analytics/heatmap` | Location, monthly, and category counts for a time range. |
+| `GET /api/analytics/comparisons` | Category/threat, location/category, and source count comparisons. |
+| `GET /api/analytics/datasources` | Read-only source summaries and recent database dates. |
+| `GET /api/analytics/gis-export/meta` | Category and source choices for export. |
+| `GET /api/analytics/gis-export.csv` | Filtered synthetic incident CSV download. |
+| `GET /api/incidents/filters` | Database-backed map/search filter choices. |
+| `GET /api/incidents/map` | Filtered incident markers, up to 1,000. |
+| `GET /api/incidents` | Keyword/location/category/date search with pagination. |
+| `GET /api/incidents/:id` | Full incident details. |
 | `GET /api/ml-pipeline` | Dataset statistics and historical FYP reference metrics. |
 
-All routes except health, status, registration, login, first-user setup, and forgot-password require a valid session. Reading data uses GET. Actions and forms use POST. Responses are JSON.
+All routes except health, status, registration, login, first-user setup, and forgot-password require a valid session. Reading data uses GET. Actions and forms use POST. Responses are JSON except the CSV export.
 
 ### API examples
 
@@ -138,16 +170,26 @@ To reproduce the smoke test, create a separate database named `incident_demo_tes
 
 ## Verification performed
 
-- Backend `npm install --no-audit --no-fund`: passed, 80 packages installed.
-- A temporary local PostgreSQL 18 database was initialized with UTF-8 encoding. `schema.sql` completed and `seed.sql` inserted exactly 1,000 records; all 1,000 have `is_synthetic = true`.
-- `npm test --prefix backend` passed against a separate disposable `incident_demo_test` database. It checked health, first-user setup, registration approval, password verification, session protection, logout, reset requests, Hour/Day/Week dashboard routes, SQL summary, three Analytics routes, date validation, and ML counts.
-- `npm run build` in `frontend/`: passed. Vite reported a large JavaScript chunk and an old Browserslist data warning; neither stopped the build.
-- `node --check` on the new backend files and `git diff --check`: passed.
-- Browser checks at 1366 px and 390 px: Login, Dashboard, Analytics Overview, Incident Trends, Incident Types, ML Pipeline, header navigation, and first-user account requests rendered. The active pages had no document-level horizontal overflow at 390 px. The Dashboard map loaded OpenStreetMap tiles with the dark style and plotted demonstration markers.
+- A temporary local PostgreSQL 18 database was initialized with UTF-8 encoding. `schema.sql` completed and `seed.sql` inserted exactly 1,000 records. Every row has `is_synthetic = true`.
+- `npm test --prefix backend`: **passed (1 smoke suite, 0 failures)** against disposable `incident_demo_test`. It covered login, authorization, Dashboard, the original three Analytics routes, ML counts, all restored Analytics endpoints, filtered map results, keyword/date search, pagination, incident details, invalid dates, and CSV response.
+- `npm run build --prefix frontend`: **passed**. Vite warned about the bundle size and six-month-old Browserslist data; these did not stop the build.
+- ESLint on the restored Analytics files, Live Map, Incident Explorer, Analytics navigation, and App routes: **passed**. `npm run lint --prefix frontend` still fails on existing React Hooks rule violations in other Phase 2 and inactive files (28 errors, 7 warnings across the repository); there is no frontend test script.
+- `node --check` for new backend files and `git diff --check`: **passed**.
+- Browser check in the local React app: test-admin login succeeded; Dashboard, all eight Analytics tabs, Live Map, Incident Explorer, and ML Pipeline loaded through navigation. The Geospatial threat filter changed the count from 190 to 38. Its Leaflet map rendered eight location markers. The Heatmaps range showed 168 records for seven days. Live Map rendered 1,000 markers; filtering to Beirut + fire showed 42 and clicking a marker opened its popup. Explorer returned 42 matching records, opened full incident details, and advanced to page 2 of 4. A filtered CSV downloaded as `synthetic-incidents.csv`.
+- At a 390 px viewport, the checked Analytics export, Live Map, and Explorer pages had no document-level horizontal overflow. The existing ML page loaded with 1,000 database records. The browser console showed no errors during these checks.
+
+## Demonstration for an oral presentation
+
+1. Sign in and point out the **synthetic demonstration data** banner. Show Dashboard counts and the existing ML page's separately labeled historical percentages.
+2. Open Analytics → Geospatial Analysis. Change Threat level to `high`: the SQL count and map circles update. Open Heatmaps and switch from 30 days to 7 days.
+3. Open Correlations and explain that each cell is a `COUNT(*)` for two labels, not a statistical coefficient. Open Data Sources to show the four seed source labels.
+4. Open GIS Data Export, choose `fire`, and download the CSV. Show the latitude, longitude, and synthetic columns.
+5. Open Live Map, filter to Beirut and fire, then click a marker. Open Incident Explorer, search `fire` in Beirut, open a result, and move to the next page.
+6. Explain that Express validates a login token and sends parameterized SQL to PostgreSQL; React draws the response. No Python or model service runs for these pages.
 
 ## Limits for this phase
 
-The maps use external map tiles, so the base map needs internet access. The app uses invented records and historical ML reference metrics; it does not produce real operational alerts or live predictions. Registration and password reset are local first-user workflows with no email delivery. Docker images, multi-service deployment, registry publishing, and AWS are reserved for later phases.
+The maps use external OpenStreetMap tiles, so the base map needs internet access; the incident markers come from local PostgreSQL. Multiple synthetic incidents share the same eight coordinates, so many Leaflet markers overlap. The Heatmaps tab shows location-count circles instead of a continuous heat surface. The Correlations tab provides count comparisons rather than statistical coefficients. Source labels are seed data, not live feeds. CSV is supported; shapefiles are not. The app does not produce real operational alerts or live predictions. Registration and password reset are local first-user workflows with no email delivery. Docker images, multi-service deployment, registry publishing, and AWS are reserved for later phases.
 
 ## Questions my professor might ask
 

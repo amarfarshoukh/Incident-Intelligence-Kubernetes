@@ -4,11 +4,21 @@ import {
   LayoutDashboard,
   BarChart3,
   Layers,
+  MapPin,
+  Flame,
+  GitCompareArrows,
+  Database,
+  Download,
 } from "lucide-react";
 
 import OverviewPage from "../analytics/OverviewPage";
 import IncidentTrendsPage from "../analytics/IncidentTrendsPage";
 import IncidentTypesPage from "../analytics/IncidentTypesPage";
+import GeospatialPage from "../analytics/GeospatialPage";
+import HeatmapsPage from "../analytics/HeatmapsPage";
+import CorrelationPage from "../analytics/CorrelationPage";
+import DataSourcesPage from "../analytics/DataSourcesPage";
+import GISExport from "../analytics/GISExport";
 
 export default function Analytics() {
 
@@ -30,6 +40,11 @@ export default function Analytics() {
       label: "Incident Types",
       icon: Layers,
     },
+    { id: "geospatial", label: "Geospatial Analysis", icon: MapPin },
+    { id: "heatmaps", label: "Heatmaps", icon: Flame },
+    { id: "correlations", label: "Correlations", icon: GitCompareArrows },
+    { id: "data-sources", label: "Data Sources", icon: Database },
+    { id: "gis-export", label: "GIS Data Export", icon: Download },
   ];
 
   return (
@@ -89,6 +104,11 @@ export default function Analytics() {
         {activeTab === "incident-types" && (
           <IncidentTypesPage />
         )}
+        {activeTab === "geospatial" && <GeospatialPage />}
+        {activeTab === "heatmaps" && <HeatmapsPage />}
+        {activeTab === "correlations" && <CorrelationPage />}
+        {activeTab === "data-sources" && <DataSourcesPage />}
+        {activeTab === "gis-export" && <GISExport />}
 
 
 
