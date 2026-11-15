@@ -1,0 +1,506 @@
+class IncidentKeywords:
+    def __init__(self):
+
+        self.incident_keywords = {
+
+	# ==============================
+	# LEVEL 1 — GEOLOGICAL HAZARDS
+	# ==============================
+
+'geological_hazard':{
+
+
+		'earthquake': [
+    'séisme','séismes',
+    'tremblement de terre','tremblements de terre',
+    'secousse','secousses',
+    'activité sismique',
+    'fort séisme','séisme majeur','séisme puissant',
+    'réplique','répliques',
+    'épicentre',
+    'magnitude',
+    'fissures dans les bâtiments'
+],
+
+		'mass_movement': [
+    'glissement de terrain','glissements de terrain',
+    'éboulement','éboulements',
+    'chute de rochers',
+    'effondrement de terrain',
+    'route coupée par un glissement'
+]
+},
+
+	# ====================================
+	# LEVEL 1 — HYDROMETEROLOGICAL HAZARDS
+	# ====================================
+
+'hydrometeorological_hazard':{
+
+		'storm': [
+    'tempête','tempêtes',
+    'orage','orages',
+    'vents violents',
+    'fortes pluies','pluies torrentielles',
+    'chutes de neige','neige abondante',
+    'tempête de sable',
+    'ouragan','tempête tropicale',
+    'dépression atmosphérique',
+    'arbres déracinés','toitures arrachées'
+],
+
+
+		'wildfire': [
+    'feu de forêt','feux de forêt',
+    'incendie de forêt',
+    'incendie s’est déclaré',
+    'propagation du feu',
+    'incendie maîtrisé'
+],
+
+
+		'flood': [
+    'inondation','inondations',
+    'crue','crues',
+    'crue soudaine',
+    'inondations importantes',
+    'débordement de rivière',
+    'montée des eaux',
+    'routes inondées','maisons inondées',
+    'pluies torrentielles',
+    'voitures emportées',
+    'routes coupées à cause des inondations','crue du fleuve'
+],
+
+
+   		 'drought': [
+        # General drought
+        'sécheresse',
+        'vague de sécheresse',
+        'sécheresse intense',
+        'sécheresse sévère',
+        'sécheresse à long terme',
+        'sécheresse sans précédent',
+
+        # Agricultural drought
+        'sécheresse agricole',
+        'flétrissement des cultures',
+        'dommages aux cultures dus à la sécheresse',
+        'pertes agricoles dues à la sécheresse',
+
+        # Water scarcity
+        'pénurie d’eau',
+        'manque d’eau',
+        'crise de l’eau',
+        'baisse du niveau d’eau',
+        'recul du niveau d’eau',
+        'rivières à sec',
+        'sources asséchées',
+        'épuisement de l’eau',
+        'épuisement des puits',
+        'période sans pluie',
+    ],
+
+
+    		'heatwave': [
+        # Heatwave direct
+        'vague de chaleur',
+        'vague de chaleur intense',
+        'vague de chaleur record',
+        'vague de chaleur sans précédent',
+        'vague de chaleur étouffante',
+
+        # Temperature rise
+        'hausse des températures',
+        'hausse sans précédent des températures',
+        'températures record',
+        'températures très élevées',
+        'température élevée',
+        'temps très chaud',
+        'chaleur intense',
+
+        # Extreme heat warnings
+        'alerte à la vague de chaleur',
+        'alerte à la chaleur',
+        'alertes météo sur la chaleur',
+        'alerte à la chaleur intense',
+
+        # Heat impacts
+        'coup de chaleur',
+        'choc thermique',
+        'cas de coups de chaleur',
+    ],
+},
+
+	# ==============================
+	# LEVEL 1 — BIOLOGICAL HAZARD
+	# ==============================
+'biological_hazard': {
+
+
+    'epidemic': [
+     'épidémie','épidémies',
+     'flambée épidémique','flambée de maladie',
+        'propagation d’une épidémie','propagation d’une maladie',
+        'maladie contagieuse','maladies contagieuses',
+        'infection','propagation d’infection','cas d’infection',
+        'infection de masse','infections de masse',
+        'situation épidémique','cas épidémiques',
+        'urgence sanitaire',
+        'quarantaine','quarantaine de masse',
+        'pandémie','pandémies',
+        'nouveau virus','virus',
+        'coronavirus','COVID',
+        'choléra','fièvre','fièvre typhoïde',    
+    'hanta',
+    'hantavirus',
+    'hanta virus',
+    'virus hanta',
+    'virus hantavirus',
+    ],
+
+
+    'food_water_borne_outbreak': [
+        'intoxication alimentaire',
+        'cas d’intoxication',
+        'intoxication massive',
+        'intoxication dans un restaurant',
+        'contamination alimentaire',
+        'pollution de l’eau de boisson',
+    ],
+},
+
+	# ==============================
+	# LEVEL 1 — ENVIRONMENTAL HAZARD
+	# ==============================
+'environmental_hazard':{
+
+
+		'pollution_event': [
+    'pollution',
+    'pollution de l’air','pollution de l’eau',
+    'pollution industrielle',
+    'déversement de déchets',
+    'décharge sauvage',
+    'eaux usées',
+    'fumée toxique'
+]
+},
+
+	# ==============================
+	# LEVEL 1 — TECHNOLOGICAL HAZARD
+	# ==============================
+'technological_hazard': {
+
+
+			'road_transport_accident': [
+    'accident de la route','accident de circulation',
+    'collision','collision entre véhicules',
+    'carambolage',
+    'accident mortel',
+    'perte de contrôle du véhicule'
+],
+
+
+
+        	        'vehicle_rollover': [
+'renversement','renversement de voiture','renversement de véhicule',
+'la voiture a versé','le camion a versé','renversement de bus',
+
+],
+
+
+          	      'pedestrian_accident': ['piéton renversé',
+'piéton percuté','accidents de piéton','piéton fauché',
+'enfant renversé',
+'femme renversée',
+
+],
+
+
+           	     'heavy_vehicle_accident': ['accident de bus','accident de camion','camion déporté',
+],
+			'urban_fire': [
+    'incendie',
+    'incendie s’est déclaré',
+    'incendie dans un bâtiment',
+    'incendie dans une maison',
+    'incendie dans un entrepôt',
+    'voiture en feu',
+    'épaisse fumée',
+    'incendie maîtrisé','incendie éteint'
+],
+
+
+		'industrial_explosion': [
+    'explosion',
+    'explosion violente',
+    'forte explosion',
+    'déflagration',
+    'explosion entendue',
+    'explosion dans une usine',
+    'explosion de gaz'
+],
+
+
+      		  'structural_collapse': [
+'effondrement d’un bâtiment','bâtiment écroulé','bâtiments écroulés',
+'effondrement d’une maison','effondrement d’immeuble','effondrement de bâtiment',
+'chute d’un mur','chute de plafond',
+'effondrement de plafond','effondrement de pont',
+'effondrement de route',
+'fissures dans le bâtiment','fissures graves',
+],
+
+
+		'dam_failure': [
+    
+    'rupture de barrage',
+    'explosion de barrage',
+    'fissuration du barrage',
+    'fissures dans le barrage',
+    'fissures au barrage',
+    'dégâts au barrage',
+    'dysfonctionnement du barrage',
+    'défaut du barrage',
+
+
+    'fissure du mur du barrage',
+    'effondrement du mur du barrage',
+    'effondrement partiel du barrage',
+    'effondrement total du barrage',
+    'explosion du mur du barrage',
+
+
+    'ruissellement de l’eau du barrage',
+    'fuite d’eau du barrage',
+    'fuite du barrage',
+    'sortie d’eau du barrage',
+    'inondation dues à la rupture du barrage',
+
+
+    'risque de rupture de barrage',
+    'alerte à la rupture de barrage',
+    'menace de rupture de barrage'
+]
+},
+	# ==============================
+	# LEVEL 1 — CHEMICAL HAZARDS
+	# ==============================
+
+'chemical_hazard': {
+
+    'hazardous_material_release': [
+
+
+        'fuite de gaz',
+        'émission de gaz',
+        'fuite de gaz toxiques',
+        'gaz toxique',
+        'inhalation de gaz',
+        'asphyxie par gaz',
+
+        'fuite de matières dangereuses',
+        'fuite de produits chimiques',
+        'fuite de substance toxique',
+        'matières toxiques',
+        'produits chimiques dangereux',
+        'déversement de produits chimiques',
+        'émission de produits chimiques',
+        'fuite de produits industriels',
+
+        'fuite de pétrole',
+        'déversement de pétrole',
+        'nappe de pétrole',
+        'fuite de carburant',
+        'déversement de carburant',
+
+        'empoisonnement chimique',
+        'exposition à des matières toxiques',
+        'exposition à un gaz toxique',
+        'risque chimique',
+        'accident chimique',
+
+        'fuite d’une usine',
+        'fuite d’un réservoir',
+        'fuite d’un tuyau'
+    ],
+
+},
+
+	# ==============================
+	# LEVEL 1 — SOCIETAL HAZARD
+	# ==============================
+'societal_hazard': {
+
+		'firearm_incident': [
+    'tirs','coups de feu',
+    'fusillade',
+    'a ouvert le feu',
+    'tirs nourris',
+    'attaque armée','attaque à l’arme à feu'
+],
+
+		'explosive_attack': [
+    'attentat','attaque à la bombe',
+    'voiture piégée',
+    'engin explosif',
+    'attaque suicide','forte détonation'
+],
+
+		'armed_clash': [
+    'affrontements','violents affrontements',
+    'affrontements armés',
+    'échanges de tirs',
+    'combats','violents combats'
+],
+
+    'civil_unrest_protest': [
+        'manifestation','manifestations',
+        'démonstration','démonstrations',
+        'sit‑in','sit‑ins',
+        'marche de protestation','marches de protestation',
+        'rassemblement de protestation','rassemblements de protestation',
+        'grève','grèves',
+        'grève de protestation',
+        'blocage de la route',
+        'mouvement de revendication',
+        'mesures d’escalade'
+    ],
+    'military_airstrike': [
+    'frappe aérienne','frappes aériennes','frappe aérienne ciblée',
+    'attaque aérienne',
+    'bombardement',
+    'frappe ciblée',
+    'frappe de missile',
+    'attaque de drone',
+    'avions de chasse',
+    'survol d’avions militaires'
+],
+
+'military_threat_warning': [
+    'alerte d’évacuation',
+    'ordre d’évacuation',
+    'appel à évacuer',
+    'habitants appelés à évacuer',
+    'menace de frappe',
+    'menace de bombardement',
+    'avertissement militaire'
+]
+},
+
+'unknown_or_unclassified': {
+    'unknown': []
+},
+}
+
+
+self.casualty_keywords = {
+
+    'killed': [
+        'mort','morts',
+        'décès',
+        'tué','tués',
+        'personne tuée','personnes tuées',
+        'civil tué','civils tués',
+        'enfant tué','enfants tués',
+        'femme tuée','femmes tuées',
+        'perte de vies',
+        'victimes',
+        'personnes tuées'
+    ],
+
+    'injured': [
+        'blessé','blessés',
+        'blessure','blessures',
+        'gravement blessé',
+        'blessures graves',
+        'blessures légères',
+        'personne blessée','personnes blessées'
+    ],
+
+    'missing': [
+        'disparu','disparus',
+        'disparition',
+        'personne disparue',
+        'cas de disparition'
+    ]
+}
+
+self.medical_response_keywords = {
+
+    'emergency_medical_response': [
+        'ambulance','ambulances',
+        'transport à l’hôpital',
+        'évacuation médicale',
+        'premiers secours',
+        'secouristes',
+        'équipe de secours'
+    ],
+
+    'hospital_care': [
+        'hôpital','hôpitaux',
+        'service des urgences',
+        'urgences',
+        'soins intensifs',
+        'réanimation',
+        'soins médicaux',
+        'reçoit des soins',
+        'en cours de traitement'
+    ],
+}
+
+self.actor_keywords = {
+
+    'ngo_association': [
+        'association','associations',
+        'organisation','organisations',
+        'organisation non gouvernementale',
+        'initiative humanitaire',
+        'campagne de dons',
+        'équipes de secours',
+        'bénévole','bénévoles'
+    ],
+
+    'red_cross': [
+        'Croix-Rouge',
+        'Croix-Rouge libanaise',
+    ],
+
+    'civil_defense': [
+        'Défense civile',
+        'équipes de la défense civile'
+    ],
+
+    'fire_brigade': [
+        'pompiers',
+        'brigade des pompiers'
+    ],
+
+    'police': [
+        'forces de sécurité',
+        'police',
+        'patrouille de sécurité'
+    ],
+
+    'military': [
+        'armée libanaise',
+        'armée',
+        'forces militaires'
+    ],
+
+    'municipality': [
+        'municipalité',
+        'conseil municipal',
+        'maire'
+    ],
+
+    'ministry': [
+        'ministère de la santé',
+        'ministère de l’intérieur',
+        'ministère de l’environnement',
+        'ministère des travaux publics',
+        'ministère de l’agriculture'
+    ],
+}
+

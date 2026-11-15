@@ -1,0 +1,42 @@
+# Large FYP datasets
+backend_old/data/
+reference/flask_backend/data/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Machine learning models
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
+*.safetensors
+
+# Logs
+*.log
+*.tmp
+
+# Database files
+*.sqlite
+*.sqlite3/backend_old/data/FYP-Operational-Intelligence/layer12/assistant_index/events_repository.pkl
+/backend_old/data/FYP-Operational-Intelligence/layer12/assistant_index/incident_search_index.pkl
+/backend_old/data/FYP-Operational-Intelligence/layer12/assistant_index/layer12_semantic_incident_embeddings.npy
+/backend_old/data/FYP-Operational-Intelligence/layer12/assistant_index/multilingual_reports.pkl
+/backend_old/data/FYP-Operational-Intelligence/layer5/incident_embeddings.npy
+/backend_old/data/FYP-Operational-Intelligence/layer5/incident_metadata.pkl

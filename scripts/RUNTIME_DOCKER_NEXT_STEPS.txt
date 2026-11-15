@@ -1,0 +1,26 @@
+CNRS-L OIP Docker Runtime Fix - Next Steps
+==========================================
+
+1) Put these two files in:
+   Website_Design_Final_FYP/scripts/
+
+   - prepare_runtime_data.ps1
+   - patch_docker_runtime_paths.py
+
+2) Open PowerShell in Website_Design_Final_FYP and run:
+
+   powershell -ExecutionPolicy Bypass -File scripts\prepare_runtime_data.ps1
+   python scripts\patch_docker_runtime_paths.py
+
+3) Send docker_runtime_patch_report.txt if it says Windows paths remain.
+
+4) Rebuild:
+
+   docker compose build --no-cache backend
+   docker compose up
+
+Notes:
+- This copies runtime files into backend/data.
+- It does not copy the database.
+- It avoids venv, node_modules, __pycache__, .git, and temporary files.
+- CNRS later only changes DATABASE_URL in .env.

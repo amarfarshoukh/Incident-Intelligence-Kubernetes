@@ -1,0 +1,12309 @@
+[
+  {
+    "name": "Al Qati`",
+    "coordinates": [
+      35.5182677,
+      33.6244623
+    ]
+  },
+  {
+    "name": "Jounieh",
+    "coordinates": [
+      35.6200633,
+      33.9741506
+    ]
+  },
+  {
+    "name": "Al-Dora Municipality",
+    "coordinates": [
+      35.5507034,
+      33.8928157
+    ]
+  },
+  {
+    "name": "Al Kaula",
+    "coordinates": [
+      35.4957707,
+      33.87592
+    ]
+  },
+  {
+    "name": "Jdaidet El Matn",
+    "coordinates": [
+      35.5703807,
+      33.8921658
+    ]
+  },
+  {
+    "name": "Al Khallah",
+    "coordinates": [
+      35.5123536,
+      33.6307009
+    ]
+  },
+  {
+    "name": "Sibline",
+    "coordinates": [
+      35.4353611,
+      33.6239528
+    ]
+  },
+  {
+    "name": "Aldaia",
+    "coordinates": [
+      35.5121526,
+      33.6290803
+    ]
+  },
+  {
+    "name": "Jurdeih",
+    "coordinates": [
+      35.216927,
+      33.1002392
+    ]
+  },
+  {
+    "name": "Kfar Hazir",
+    "coordinates": [
+      35.7732333,
+      34.3121354
+    ]
+  },
+  {
+    "name": "Hadath El Jebbeh",
+    "coordinates": [
+      35.9305505,
+      34.2471828
+    ]
+  },
+  {
+    "name": "Kfar Saroun",
+    "coordinates": [
+      35.8295083,
+      34.2961507
+    ]
+  },
+  {
+    "name": "Rechdibbine",
+    "coordinates": [
+      35.8618348,
+      34.2916095
+    ]
+  },
+  {
+    "name": "Kfar Hata Koura",
+    "coordinates": [
+      35.7486284,
+      34.2833514
+    ]
+  },
+  {
+    "name": "Btaaboura",
+    "coordinates": [
+      35.7635547,
+      34.274401
+    ]
+  },
+  {
+    "name": "Bednayel Koura",
+    "coordinates": [
+      35.7339728,
+      34.290475
+    ]
+  },
+  {
+    "name": "Kefraiya Koura",
+    "coordinates": [
+      35.723039,
+      34.2948983
+    ]
+  },
+  {
+    "name": "Ra's An Naqura",
+    "coordinates": [
+      35.1038666,
+      33.0944176
+    ]
+  },
+  {
+    "name": "Beirut",
+    "coordinates": [
+      35.47843,
+      33.8959203
+    ]
+  },
+  {
+    "name": "Adma",
+    "coordinates": [
+      35.6540175,
+      34.0266183
+    ]
+  },
+  {
+    "name": "Beit Ech Chaar",
+    "coordinates": [
+      35.6232986,
+      33.9276415
+    ]
+  },
+  {
+    "name": "Rumayla",
+    "coordinates": [
+      35.4023161,
+      33.6107271
+    ]
+  },
+  {
+    "name": "Minet el Hosn",
+    "coordinates": [
+      35.4977044,
+      33.899703
+    ]
+  },
+  {
+    "name": "Saifi",
+    "coordinates": [
+      35.5084655,
+      33.8929743
+    ]
+  },
+  {
+    "name": "Dahr Ej Jammal",
+    "coordinates": [
+      35.5339981,
+      33.8837442
+    ]
+  },
+  {
+    "name": "Jisr al Wati",
+    "coordinates": [
+      35.5327775,
+      33.8798436
+    ]
+  },
+  {
+    "name": "Ammatour",
+    "coordinates": [
+      35.5335046,
+      33.8753419
+    ]
+  },
+  {
+    "name": "Bikfaya",
+    "coordinates": [
+      35.684352,
+      33.9221677
+    ]
+  },
+  {
+    "name": "Chenan Aair",
+    "coordinates": [
+      35.6668237,
+      34.0063305
+    ]
+  },
+  {
+    "name": "Dik El Mehdeh",
+    "coordinates": [
+      35.6200816,
+      33.9327557
+    ]
+  },
+  {
+    "name": "Duwar",
+    "coordinates": [
+      35.6970236,
+      33.9069005
+    ]
+  },
+  {
+    "name": "Beit El Kekko",
+    "coordinates": [
+      35.6380202,
+      33.9244233
+    ]
+  },
+  {
+    "name": "Al-Muthaf Square",
+    "coordinates": [
+      35.5149794,
+      33.8789712
+    ]
+  },
+  {
+    "name": "Dahr el Haoua",
+    "coordinates": [
+      35.6690284,
+      34.0018624
+    ]
+  },
+  {
+    "name": "Resistance and Liberation Square",
+    "coordinates": [
+      35.4952401,
+      33.8755964
+    ]
+  },
+  {
+    "name": "Faraya",
+    "coordinates": [
+      35.8204948,
+      34.0128135
+    ]
+  },
+  {
+    "name": "Bourj El Brajneh",
+    "coordinates": [
+      35.4990347,
+      33.8410614
+    ]
+  },
+  {
+    "name": "Niha",
+    "coordinates": [
+      35.6263982,
+      33.5963175
+    ]
+  },
+  {
+    "name": "Delghani",
+    "coordinates": [
+      35.6109609,
+      33.5988558
+    ]
+  },
+  {
+    "name": "Kfar Taala",
+    "coordinates": [
+      35.595552,
+      33.5712448
+    ]
+  },
+  {
+    "name": "Aariye",
+    "coordinates": [
+      35.5999168,
+      33.5678518
+    ]
+  },
+  {
+    "name": "Ain Qani",
+    "coordinates": [
+      35.6140793,
+      33.6510417
+    ]
+  },
+  {
+    "name": "Hlaliyeh Saida",
+    "coordinates": [
+      35.3928627,
+      33.5669256
+    ]
+  },
+  {
+    "name": "Aathrine",
+    "coordinates": [
+      35.568255,
+      33.6646324
+    ]
+  },
+  {
+    "name": "Choualiq Deir el Qamar",
+    "coordinates": [
+      35.5477253,
+      33.6922005
+    ]
+  },
+  {
+    "name": "Sahl Ej Jiyeh",
+    "coordinates": [
+      35.4223568,
+      33.6814945
+    ]
+  },
+  {
+    "name": "Maqsabeh",
+    "coordinates": [
+      35.422598,
+      33.6882528
+    ]
+  },
+  {
+    "name": "Bab Idriss Square",
+    "coordinates": [
+      35.50263,
+      33.8985185
+    ]
+  },
+  {
+    "name": "Jlall Aairam",
+    "coordinates": [
+      35.3670406,
+      33.5532562
+    ]
+  },
+  {
+    "name": "New Sector",
+    "coordinates": [
+      35.5053319,
+      33.9052059
+    ]
+  },
+  {
+    "name": "Saloumi Square",
+    "coordinates": [
+      35.5399732,
+      33.8811034
+    ]
+  },
+  {
+    "name": "El Wardieh Place",
+    "coordinates": [
+      35.4879037,
+      33.8963819
+    ]
+  },
+  {
+    "name": "Baalbek",
+    "coordinates": [
+      36.2117096,
+      34.009653
+    ]
+  },
+  {
+    "name": "As Sultaniyah",
+    "coordinates": [
+      35.407732,
+      33.2055219
+    ]
+  },
+  {
+    "name": "Mazraat Buyut as Sayad",
+    "coordinates": [
+      35.1940949,
+      33.1676911
+    ]
+  },
+  {
+    "name": "Rmadiyeh",
+    "coordinates": [
+      35.2766693,
+      33.1988881
+    ]
+  },
+  {
+    "name": "Charnip",
+    "coordinates": [
+      35.2482946,
+      33.266143
+    ]
+  },
+  {
+    "name": "Wadi Jilo",
+    "coordinates": [
+      35.3044637,
+      33.2436337
+    ]
+  },
+  {
+    "name": "Rabb Et Talatine",
+    "coordinates": [
+      35.5189761,
+      33.2489966
+    ]
+  },
+  {
+    "name": "Mhaibib",
+    "coordinates": [
+      35.5048596,
+      33.1540427
+    ]
+  },
+  {
+    "name": "Beit Yahoun",
+    "coordinates": [
+      35.4267386,
+      33.1592022
+    ]
+  },
+  {
+    "name": "Chaqra",
+    "coordinates": [
+      35.4629222,
+      33.1924455
+    ]
+  },
+  {
+    "name": "Bani Haiyane",
+    "coordinates": [
+      35.4911488,
+      33.2438787
+    ]
+  },
+  {
+    "name": "Dhayra",
+    "coordinates": [
+      35.2270769,
+      33.1011399
+    ]
+  },
+  {
+    "name": "Btaychiyeh",
+    "coordinates": [
+      35.209298,
+      33.1055687
+    ]
+  },
+  {
+    "name": "Ramiya",
+    "coordinates": [
+      35.309988,
+      33.1111363
+    ]
+  },
+  {
+    "name": "Hanine",
+    "coordinates": [
+      35.3820811,
+      33.1090042
+    ]
+  },
+  {
+    "name": "Oumaya",
+    "coordinates": [
+      35.372317,
+      33.1185827
+    ]
+  },
+  {
+    "name": "Qatmoun",
+    "coordinates": [
+      35.3604854,
+      33.0660062
+    ]
+  },
+  {
+    "name": "Jbab El Aarab",
+    "coordinates": [
+      35.3720148,
+      33.0684644
+    ]
+  },
+  {
+    "name": "Nabi Youcheaa",
+    "coordinates": [
+      35.4991366,
+      33.1307165
+    ]
+  },
+  {
+    "name": "Saint Nicolas Square",
+    "coordinates": [
+      35.5162469,
+      33.8917696
+    ]
+  },
+  {
+    "name": "Abou Chech",
+    "coordinates": [
+      35.2114899,
+      33.1282772
+    ]
+  },
+  {
+    "name": "El Mbachrat",
+    "coordinates": [
+      35.383704,
+      33.1348159
+    ]
+  },
+  {
+    "name": "Haret Saida",
+    "coordinates": [
+      35.4109158,
+      33.1972906
+    ]
+  },
+  {
+    "name": "Thallet en Nimre",
+    "coordinates": [
+      35.3833333,
+      33.3527778
+    ]
+  },
+  {
+    "name": "Nabatieh et Tahta",
+    "coordinates": [
+      35.4833734,
+      33.3775564
+    ]
+  },
+  {
+    "name": "En Naouaouis",
+    "coordinates": [
+      35.3913889,
+      33.5188889
+    ]
+  },
+  {
+    "name": "Es Saadiyat",
+    "coordinates": [
+      35.4261111,
+      33.695
+    ]
+  },
+  {
+    "name": "Khnadiq Darte",
+    "coordinates": [
+      35.4941667,
+      33.7269444
+    ]
+  },
+  {
+    "name": "Khlal el Ghanam",
+    "coordinates": [
+      35.5722222,
+      33.5363889
+    ]
+  },
+  {
+    "name": "Khallat Al Jahsha",
+    "coordinates": [
+      35.6311111,
+      33.5041667
+    ]
+  },
+  {
+    "name": "Harat Al Kawasba",
+    "coordinates": [
+      35.8447222,
+      33.4983333
+    ]
+  },
+  {
+    "name": "Mazraat El Mathane",
+    "coordinates": [
+      35.5192844,
+      33.5787068
+    ]
+  },
+  {
+    "name": "Alruhaibat",
+    "coordinates": [
+      35.5263889,
+      33.5819444
+    ]
+  },
+  {
+    "name": "Bisri",
+    "coordinates": [
+      35.5402778,
+      33.5783333
+    ]
+  },
+  {
+    "name": "El Ghabbatiye",
+    "coordinates": [
+      35.5844444,
+      33.5777778
+    ]
+  },
+  {
+    "name": "Jall Nachi",
+    "coordinates": [
+      35.5741667,
+      33.5780556
+    ]
+  },
+  {
+    "name": "Khandaq el Ouasta",
+    "coordinates": [
+      35.5308333,
+      33.6319444
+    ]
+  },
+  {
+    "name": "Khalet Al Maghara",
+    "coordinates": [
+      35.5172222,
+      33.65
+    ]
+  },
+  {
+    "name": "Khallat al Kabirah",
+    "coordinates": [
+      35.5413889,
+      33.6786111
+    ]
+  },
+  {
+    "name": "Saqiet el Haouakir",
+    "coordinates": [
+      35.5338889,
+      33.7044444
+    ]
+  },
+  {
+    "name": "Bab el Marma",
+    "coordinates": [
+      35.5880556,
+      33.6719444
+    ]
+  },
+  {
+    "name": "Khallat Darajat al Misri",
+    "coordinates": [
+      35.6094444,
+      33.6766667
+    ]
+  },
+  {
+    "name": "Ouadi Charaf ed Dine",
+    "coordinates": [
+      35.7608333,
+      33.7255556
+    ]
+  },
+  {
+    "name": "Soultane Yaaqoub",
+    "coordinates": [
+      35.8594374,
+      33.6442578
+    ]
+  },
+  {
+    "name": "Zaaitriye",
+    "coordinates": [
+      35.5611737,
+      33.8807028
+    ]
+  },
+  {
+    "name": "Hai er Roum",
+    "coordinates": [
+      35.5888394,
+      33.9051102
+    ]
+  },
+  {
+    "name": "El Aazzouniye",
+    "coordinates": [
+      35.7065778,
+      33.7740026
+    ]
+  },
+  {
+    "name": "El Masloukh",
+    "coordinates": [
+      35.6444945,
+      34.2056263
+    ]
+  },
+  {
+    "name": "Jouret el Khouri",
+    "coordinates": [
+      35.8033333,
+      34.3177778
+    ]
+  },
+  {
+    "name": "Jdaidet Barqacha",
+    "coordinates": [
+      35.8441667,
+      34.3908333
+    ]
+  },
+  {
+    "name": "Al Zaaroura",
+    "coordinates": [
+      35.8708333,
+      33.8125
+    ]
+  },
+  {
+    "name": "Qoussaya",
+    "coordinates": [
+      36.0247492,
+      33.8120161
+    ]
+  },
+  {
+    "name": "Zahle",
+    "coordinates": [
+      35.9024955,
+      33.8477069
+    ]
+  },
+  {
+    "name": "Qaa Er Rim",
+    "coordinates": [
+      35.8748106,
+      33.883322
+    ]
+  },
+  {
+    "name": "Temnine El Tehta",
+    "coordinates": [
+      35.991597,
+      33.8834355
+    ]
+  },
+  {
+    "name": "Ouadi el Hareb",
+    "coordinates": [
+      36.0761111,
+      34.0975
+    ]
+  },
+  {
+    "name": "Wadi `Isa",
+    "coordinates": [
+      35.9405556,
+      34.2319444
+    ]
+  },
+  {
+    "name": "Ouadi Aayoun Majdlaya",
+    "coordinates": [
+      35.8659238,
+      34.4164165
+    ]
+  },
+  {
+    "name": "Rajem Issa",
+    "coordinates": [
+      36.3838889,
+      34.6197222
+    ]
+  },
+  {
+    "name": "Bani Sakher",
+    "coordinates": [
+      36.3092408,
+      34.6645674
+    ]
+  },
+  {
+    "name": "Wadi al-Mis",
+    "coordinates": [
+      36.355,
+      34.6508333
+    ]
+  },
+  {
+    "name": "Ej Joumrok",
+    "coordinates": [
+      36.3458843,
+      34.6636971
+    ]
+  },
+  {
+    "name": "Wadi ad-Dair",
+    "coordinates": [
+      36.2,
+      33.8333333
+    ]
+  },
+  {
+    "name": "Wadi an Nabi Tula",
+    "coordinates": [
+      36.1,
+      33.8333333
+    ]
+  },
+  {
+    "name": "Qasr al Banat",
+    "coordinates": [
+      36.15,
+      33.85
+    ]
+  },
+  {
+    "name": "Wadi Sirghaya",
+    "coordinates": [
+      36.1333333,
+      33.85
+    ]
+  },
+  {
+    "name": "Wadi `Ayn al Khinzir",
+    "coordinates": [
+      36.0666667,
+      33.8166667
+    ]
+  },
+  {
+    "name": "Wadi Yahfufah",
+    "coordinates": [
+      36.0163889,
+      33.8555556
+    ]
+  },
+  {
+    "name": "`Aqabat aţ Ţīn",
+    "coordinates": [
+      36.0332951,
+      33.6000698
+    ]
+  },
+  {
+    "name": "Ash Shaykh Jabir",
+    "coordinates": [
+      35.9756059,
+      34.6350068
+    ]
+  },
+  {
+    "name": "Qasr Shabib",
+    "coordinates": [
+      35.85,
+      33.4166667
+    ]
+  },
+  {
+    "name": "Rakhla",
+    "coordinates": [
+      35.9722785,
+      33.5141652
+    ]
+  },
+  {
+    "name": "Beznaya",
+    "coordinates": [
+      36.4250212,
+      34.6403806
+    ]
+  },
+  {
+    "name": "Arida",
+    "coordinates": [
+      36.3001533,
+      34.670079
+    ]
+  },
+  {
+    "name": "Nahr as Safa'",
+    "coordinates": [
+      36.3503608,
+      34.6842839
+    ]
+  },
+  {
+    "name": "Maarubu",
+    "coordinates": [
+      36.1166428,
+      34.6332841
+    ]
+  },
+  {
+    "name": "Uzayr",
+    "coordinates": [
+      36.2319362,
+      34.6339081
+    ]
+  },
+  {
+    "name": "Wadi al Mizrab",
+    "coordinates": [
+      36.4006398,
+      34.6337492
+    ]
+  },
+  {
+    "name": "Ain ash-Sha'ra",
+    "coordinates": [
+      36.2121558,
+      34.6336586
+    ]
+  },
+  {
+    "name": "Tall ash Shahm",
+    "coordinates": [
+      36.1333333,
+      34.6333333
+    ]
+  },
+  {
+    "name": "Wadi al `Awawiyah",
+    "coordinates": [
+      36.3998775,
+      34.6327931
+    ]
+  },
+  {
+    "name": "Wadi Udin",
+    "coordinates": [
+      36.2833333,
+      34.6333333
+    ]
+  },
+  {
+    "name": "Al-Buweit",
+    "coordinates": [
+      36.4158802,
+      34.599916
+    ]
+  },
+  {
+    "name": "Ar-Ransiye",
+    "coordinates": [
+      36.0333333,
+      34.6333333
+    ]
+  },
+  {
+    "name": "Bani Naim",
+    "coordinates": [
+      36.0025406,
+      34.6477107
+    ]
+  },
+  {
+    "name": "Khallat Bayt al Qissis",
+    "coordinates": [
+      35.9333333,
+      33.65
+    ]
+  },
+  {
+    "name": "Marah al Massayat",
+    "coordinates": [
+      35.9666667,
+      33.7
+    ]
+  },
+  {
+    "name": "Wadi as Sihrij",
+    "coordinates": [
+      36.3647222,
+      33.8858333
+    ]
+  },
+  {
+    "name": "Khan Maysalun",
+    "coordinates": [
+      36.0665678,
+      33.583957
+    ]
+  },
+  {
+    "name": "Wadi Rahat Labtah",
+    "coordinates": [
+      35.9827608,
+      33.6323799
+    ]
+  },
+  {
+    "name": "Bab al Maghar",
+    "coordinates": [
+      36.0666472,
+      33.582543
+    ]
+  },
+  {
+    "name": "Wadi ad Dubur",
+    "coordinates": [
+      35.9666667,
+      33.6333333
+    ]
+  },
+  {
+    "name": "Al Masnaa",
+    "coordinates": [
+      35.9182952,
+      33.7047284
+    ]
+  },
+  {
+    "name": "Col de Zamrani",
+    "coordinates": [
+      36.5666667,
+      34.1333333
+    ]
+  },
+  {
+    "name": "Birkat al Fukhtah",
+    "coordinates": [
+      36.4166667,
+      34.05
+    ]
+  },
+  {
+    "name": "Aain El Qabu",
+    "coordinates": [
+      36.6166667,
+      34.2166667
+    ]
+  },
+  {
+    "name": "Al Washwashah",
+    "coordinates": [
+      36.3990813,
+      34.5662409
+    ]
+  },
+  {
+    "name": "Wadi ash Shuqayf",
+    "coordinates": [
+      36.3333333,
+      34.5333333
+    ]
+  },
+  {
+    "name": "Safa' as Safwah",
+    "coordinates": [
+      36.3999893,
+      34.4999514
+    ]
+  },
+  {
+    "name": "Sahl Zaytini",
+    "coordinates": [
+      36.4166667,
+      34.55
+    ]
+  },
+  {
+    "name": "Bayt Hayrah",
+    "coordinates": [
+      36.4666667,
+      34.4333333
+    ]
+  },
+  {
+    "name": "Wadi Humayrah",
+    "coordinates": [
+      36.3333487,
+      34.5157528
+    ]
+  },
+  {
+    "name": "As-Sakher",
+    "coordinates": [
+      36.419124,
+      34.5781411
+    ]
+  },
+  {
+    "name": "Al Majwiyah",
+    "coordinates": [
+      36.3663126,
+      34.4981078
+    ]
+  },
+  {
+    "name": "Khirbat Jusiyah",
+    "coordinates": [
+      36.5666667,
+      34.4
+    ]
+  },
+  {
+    "name": "Mazraat El Barghoutiyeh",
+    "coordinates": [
+      35.4224453,
+      33.5900576
+    ]
+  },{
+  "name": "Aamriyeh Tyre",
+  "coordinates": [
+    35.2707925,
+    33.2712503
+  ]
+},
+{
+  "name": "Qasmiyeh Tyre",
+  "coordinates": [
+    35.3503139,
+    33.4161306
+  ]
+},{
+  "name": "Arzai",
+  "coordinates": [
+    35.3632145,
+    33.4631454
+  ]
+},
+{
+  "name": "Abou El Assouad",
+  "coordinates": [
+    35.2734202,
+    33.2528213
+  ]
+},
+  {
+    "name": "Tyre",
+    "coordinates": [
+      35.1964023,
+      33.2721211
+    ]
+  },
+  {
+    "name": "Nabatieh Governorate",
+    "coordinates": [
+      35.4825346,
+      33.3812029
+    ]
+  },
+  {
+    "name": "Taaid",
+    "coordinates": [
+      35.5448833,
+      33.574265
+    ]
+  },
+  {
+    "name": "Kfaraabida",
+    "coordinates": [
+      35.6628077,
+      34.2280176
+    ]
+  },
+  {
+    "name": "Arsal",
+    "coordinates": [
+      36.4187723,
+      34.1802927
+    ]
+  },
+  {
+    "name": "Bsharri",
+    "coordinates": [
+      36.0099915,
+      34.2507231
+    ]
+  },
+  {
+    "name": "Mashaa",
+    "coordinates": [
+      35.4782035,
+      33.3877176
+    ]
+  },
+  {
+    "name": "Christians Neighbourhood",
+    "coordinates": [
+      35.4883452,
+      33.3783069
+    ]
+  },
+  {
+    "name": "Bir el Qandeel",
+    "coordinates": [
+      35.4808112,
+      33.3760784
+    ]
+  },
+  {
+    "name": "Nabatieh El Fawqa",
+    "coordinates": [
+      35.4986586,
+      33.3618797
+    ]
+  },
+  {
+    "name": "Assaraya",
+    "coordinates": [
+      35.4834559,
+      33.3760144
+    ]
+  },
+  {
+    "name": "Bdedoun",
+    "coordinates": [
+      35.5691624,
+      33.8092487
+    ]
+  },
+  {
+    "name": "Bsaba",
+    "coordinates": [
+      35.5421285,
+      33.8032466
+    ]
+  },
+  {
+    "name": "Arz Building",
+    "coordinates": [
+      35.5513546,
+      33.8062063
+    ]
+  },
+  {
+    "name": "Qaryat as Salam",
+    "coordinates": [
+      35.7450788,
+      33.8567921
+    ]
+  },
+  {
+    "name": "picnic chouwit",
+    "coordinates": [
+      35.6657935,
+      33.8291755
+    ]
+  },
+  {
+    "name": "Al Buqei`a",
+    "coordinates": [
+      36.3379778,
+      34.6634589
+    ]
+  },
+  {
+    "name": "Jabal al Mansurah",
+    "coordinates": [
+      36.3194332,
+      34.6322144
+    ]
+  },
+  {
+    "name": "Khat El Petrol",
+    "coordinates": [
+      36.3456975,
+      34.684882
+    ]
+  },
+  {
+    "name": "Tehmaz",
+    "coordinates": [
+      35.5216672,
+      33.8472898
+    ]
+  },
+  {
+    "name": "Al Farid",
+    "coordinates": [
+      36.3757083,
+      34.6281133
+    ]
+  },
+  {
+    "name": "Wadi Khalid",
+    "coordinates": [
+      36.3875751,
+      34.6233407
+    ]
+  },
+  {
+    "name": "Al Saed",
+    "coordinates": [
+      36.3920204,
+      34.6256753
+    ]
+  },
+  {
+    "name": "Bqaa Kafra",
+    "coordinates": [
+      36.0055649,
+      34.2376203
+    ]
+  },
+  {
+    "name": "Kafarrouman Road",
+    "coordinates": [
+      35.496606,
+      33.386176
+    ]
+  },
+  {
+    "name": "Baraachit",
+    "coordinates": [
+      35.441914,
+      33.175473
+    ]
+  },
+  {
+    "name": "Memneh",
+    "coordinates": [
+      36.1756022,
+      34.5001843
+    ]
+  },
+  {
+    "name": "Aayoun Orghoush",
+    "coordinates": [
+      36.1290789,
+      34.2611945
+    ]
+  },
+  {
+    "name": "Ain Al Sindyana",
+    "coordinates": [
+      35.7303845,
+      33.9018903
+    ]
+  },
+  {
+    "name": "Halba",
+    "coordinates": [
+      36.0783772,
+      34.5444034
+    ]
+  },
+  {
+    "name": "Qsouba",
+    "coordinates": [
+      35.4246002,
+      33.6767821
+    ]
+  },
+  {
+    "name": "Haris",
+    "coordinates": [
+      35.3770352,
+      33.1803063
+    ]
+  },
+  {
+    "name": "Clémenceau",
+    "coordinates": [
+      35.4889101,
+      33.8980556
+    ]
+  },
+  {
+    "name": "Tarchich",
+    "coordinates": [
+      35.802834,
+      33.8767935
+    ]
+  },
+  {
+    "name": "Ghajar",
+    "coordinates": [
+      35.6239112,
+      33.2721727
+    ]
+  },
+  {
+    "name": "Dbayeh",
+    "coordinates": [
+      35.5937934,
+      33.9420159
+    ]
+  },
+  {
+    "name": "Antelias",
+    "coordinates": [
+      35.5936231,
+      33.9123639
+    ]
+  },
+  {
+    "name": "Kaslik",
+    "coordinates": [
+      35.6191594,
+      33.9840398
+    ]
+  },
+  {
+    "name": "Achrafieh",
+    "coordinates": [
+      35.5193562,
+      33.8862143
+    ]
+  },
+  {
+    "name": "Ibraheem river",
+    "coordinates": [
+      35.6492436,
+      34.0651348
+    ]
+  },
+  {
+    "name": "Sahel Aalma",
+    "coordinates": [
+      35.6562772,
+      33.9941111
+    ]
+  },
+  {
+    "name": "Fatqa",
+    "coordinates": [
+      35.6632748,
+      34.0345492
+    ]
+  },
+  {
+    "name": "Batroun",
+    "coordinates": [
+      35.6588567,
+      34.2548879
+    ]
+  },
+  {
+    "name": "Jbeil",
+    "coordinates": [
+      35.6493557,
+      34.1236954
+    ]
+  },
+  {
+  "name": "Qleileh",
+  "coordinates": [
+    35.2294152,
+    33.1964091
+  ]
+},
+{
+  "name": "Qsaybeh",
+  "coordinates": [
+    35.4564589,
+    33.3122737
+  ]
+},
+{
+  "name": "Khirbet El Manara",
+  "coordinates": [
+    35.5472222,
+    33.1897222
+  ]
+},
+{
+  "name": "Yohmor El Chqif",
+  "coordinates": [
+    35.514043884,
+    33.312093578
+  ]
+},
+{
+  "name": "Smaiyeh",
+  "coordinates": [
+    35.2745407,
+    33.2704148
+  ]
+},
+{
+  "name": "Hannawayh",
+  "coordinates": [
+    35.2971493,
+    33.2454424
+  ]
+},
+{
+  "name": "Shomera",
+  "coordinates": [
+    35.2858097,
+    33.0896117
+  ]
+},
+{
+  "name": "Qlaileh",
+  "coordinates": [
+    35.4346406,
+    33.1580517
+  ]
+},
+{
+  "name": "French Embassy in Beirut",
+  "coordinates": [
+    35.5149157,
+    33.8866834
+  ]
+},{
+  "name": "Chebriha",
+  "coordinates": [
+    35.2594579,
+    33.2193877
+  ]
+},
+{
+  "name": "Aita El Jabal",
+  "coordinates": [
+    35.3695482,
+    33.1794586
+  ]
+},
+{
+  "name": "Marwaniyeh",
+  "coordinates": [
+    35.4181327,
+    33.4489013
+  ]
+},
+{
+  "name": "Tayr Falsay",
+  "coordinates": [
+    35.3006867,
+    33.2362458
+  ]
+},
+  {
+  "name": "Tyre Debba",
+  "coordinates": [
+    35.2733888,
+    33.1937193
+  ]
+},
+{
+  "name": "Kfartebnit",
+  "coordinates": [
+    35.4839242,
+    33.3472067
+  ]
+},
+  {
+    "name": "Halat",
+    "coordinates": [
+      35.6584659,
+      34.0842051
+    ]
+  },
+  {
+    "name": "Ghazir",
+    "coordinates": [
+      35.6609117,
+      34.0161562
+    ]
+  },
+  {
+    "name": "El Kfour",
+    "coordinates": [
+      35.6928451,
+      34.0348765
+    ]
+  },
+  {
+    "name": "Dlebta",
+    "coordinates": [
+      35.692724,
+      34.0097809
+    ]
+  },
+  {
+    "name": "Kfar Yassine",
+    "coordinates": [
+      35.6361186,
+      34.0249832
+    ]
+  },
+  {
+    "name": "Maad",
+    "coordinates": [
+      35.6807399,
+      34.1937006
+    ]
+  },
+  {
+    "name": "Baabda",
+    "coordinates": [
+      35.5445655,
+      33.8335501
+    ]
+  },
+  {
+    "name": "Hermel",
+    "coordinates": [
+      36.3889577,
+      34.3973279
+    ]
+  },
+  {
+    "name": "Bashura",
+    "coordinates": [
+      35.5036988,
+      33.8919883
+    ]
+  },
+  {
+    "name": "Port of Beirut",
+    "coordinates": [
+      35.5140912,
+      33.8986369
+    ]
+  },
+  {
+    "name": "Al Qoubaiyat",
+    "coordinates": [
+      35.5342344,
+      33.8948019
+    ]
+  },
+  {
+    "name": "Zouk Mikael",
+    "coordinates": [
+      35.6213958,
+      33.9701266
+    ]
+  },
+  {
+    "name": "Deir Al Qamar",
+    "coordinates": [
+      35.5647431,
+      33.6979691
+    ]
+  },
+  {
+    "name": "Beit Ed Dine",
+    "coordinates": [
+      35.5812014,
+      33.6941838
+    ]
+  },
+  {
+    "name": "Haret Sakhr",
+    "coordinates": [
+      35.6427974,
+      33.9889697
+    ]
+  },
+  {
+    "name": "Wata Sillam",
+    "coordinates": [
+      35.6285161,
+      34.0215645
+    ]
+  },
+  {
+    "name": "Sidon",
+    "coordinates": [
+      35.3780338,
+      33.5618345
+    ]
+  },
+  {
+    "name": "Abu Dhabi",
+    "coordinates": [
+      35.8342619,
+      34.3487512
+    ]
+  },
+  {
+    "name": "Aaba",
+    "coordinates": [
+      35.402686,
+      33.3617043
+    ]
+  },
+  {
+    "name": "Aamchit",
+    "coordinates": [
+      35.6465525,
+      34.1421297
+    ]
+  },
+  {
+    "name": "Zuqaq Al Blat",
+    "coordinates": [
+      35.4984378,
+      33.8929353
+    ]
+  },
+  {
+    "name": "Ashrafiyah",
+    "coordinates": [
+      35.5255238,
+      33.8904237
+    ]
+  },
+  {
+    "name": "Habboush",
+    "coordinates": [
+      35.4812705,
+      33.409165
+    ]
+  },
+  {
+    "name": "Ain Ebel",
+    "coordinates": [
+      35.4031087,
+      33.1093022
+    ]
+  },
+  {
+    "name": "Jezzine",
+    "coordinates": [
+      35.5843949,
+      33.5439343
+    ]
+  },
+  {
+    "name": "Afqa",
+    "coordinates": [
+      35.8904085,
+      34.0680145
+    ]
+  },
+  {
+    "name": "Ghineh",
+    "coordinates": [
+      35.708397,
+      34.0402929
+    ]
+  },
+  {
+    "name": "Mchati",
+    "coordinates": [
+      35.762657,
+      34.0499451
+    ]
+  },
+  {
+    "name": "Ghabat",
+    "coordinates": [
+      35.8659892,
+      34.0794669
+    ]
+  },
+  {
+    "name": "Faytroun",
+    "coordinates": [
+      35.7313178,
+      33.9907186
+    ]
+  },
+  {
+    "name": "Zouk Mosbeh",
+    "coordinates": [
+      35.6151627,
+      33.9558528
+    ]
+  },
+  {
+    "name": "Bureij",
+    "coordinates": [
+      35.7044411,
+      34.1198192
+    ]
+  },
+  {
+    "name": "Ras Usta",
+    "coordinates": [
+      35.7136596,
+      34.116932
+    ]
+  },
+  {
+    "name": "Ghedrass",
+    "coordinates": [
+      35.6793737,
+      34.0448066
+    ]
+  },
+  {
+    "name": "Azra",
+    "coordinates": [
+      35.7054816,
+      34.0625989
+    ]
+  },
+  {
+    "name": "Bzoummar",
+    "coordinates": [
+      35.6804229,
+      33.9866334
+    ]
+  },
+  {
+    "name": "Ashqout",
+    "coordinates": [
+      35.7077229,
+      33.9880578
+    ]
+  },
+  {
+    "name": "Namoura",
+    "coordinates": [
+      35.6735944,
+      34.0516283
+    ]
+  },
+  {
+    "name": "Zaaitre",
+    "coordinates": [
+      35.6955135,
+      34.0700536
+    ]
+  },
+  {
+    "name": "Tabarja",
+    "coordinates": [
+      35.632546,
+      34.0302604
+    ]
+  },
+  {
+    "name": "Jouret El Tormos",
+    "coordinates": [
+      35.7164346,
+      34.0452546
+    ]
+  },
+  {
+    "name": "Yahchouch",
+    "coordinates": [
+      35.7380582,
+      34.0683703
+    ]
+  },
+  {
+    "name": "Hiyata",
+    "coordinates": [
+      35.7201468,
+      34.0257258
+    ]
+  },
+  {
+    "name": "Chahtoul",
+    "coordinates": [
+      35.7218142,
+      34.0339365
+    ]
+  },
+  {
+    "name": "Qartaba",
+    "coordinates": [
+      35.8473775,
+      34.0943096
+    ]
+  },
+  {
+    "name": "Baskinta",
+    "coordinates": [
+      35.7880099,
+      33.9450012
+    ]
+  },
+  {
+    "name": "Dekwaneh",
+    "coordinates": [
+      35.546644,
+      33.880408
+    ]
+  },
+  {
+    "name": "Sinn Al Fil",
+    "coordinates": [
+      35.5376847,
+      33.8778546
+    ]
+  },
+  {
+    "name": "Burj Hammoud",
+    "coordinates": [
+      35.5390068,
+      33.8888717
+    ]
+  },
+  {
+    "name": "Naqqach",
+    "coordinates": [
+      35.5970889,
+      33.9228218
+    ]
+  },
+  {
+    "name": "Jabaa",
+    "coordinates": [
+      36.0443575,
+      34.0049263
+    ]
+  },
+  {
+    "name": "Mayrouba",
+    "coordinates": [
+      35.7745304,
+      34.0190457
+    ]
+  },
+  {
+    "name": "Zalqa",
+    "coordinates": [
+      35.5776078,
+      33.8973194
+    ]
+  },
+  {
+    "name": "Hizzine",
+    "coordinates": [
+      36.0938215,
+      33.9703243
+    ]
+  },
+  {
+    "name": "Taibeh",
+    "coordinates": [
+      36.1662519,
+      33.9578755
+    ]
+  },
+  {
+    "name": "Maarab",
+    "coordinates": [
+      35.677901,
+      33.9986481
+    ]
+  },
+  {
+    "name": "Aramoun",
+    "coordinates": [
+      35.69963,
+      34.0188715
+    ]
+  },
+  {
+    "name": "Qehmez",
+    "coordinates": [
+      35.8125263,
+      34.0560024
+    ]
+  },
+  {
+    "name": "Balluna",
+    "coordinates": [
+      35.676679,
+      33.9536929
+    ]
+  },
+  {
+    "name": "Rayfoun",
+    "coordinates": [
+      35.7027877,
+      33.9808763
+    ]
+  },
+  {
+    "name": "Gharzouz",
+    "coordinates": [
+      35.6728276,
+      34.1841548
+    ]
+  },
+  {
+    "name": "Chmout",
+    "coordinates": [
+      35.6705835,
+      34.1978129
+    ]
+  },
+  {
+    "name": "Berbara",
+    "coordinates": [
+      35.6386175,
+      34.1952757
+    ]
+  },
+  {
+    "name": "Bejjeh",
+    "coordinates": [
+      35.7165977,
+      34.1796558
+    ]
+  },
+  {
+    "name": "Haqil",
+    "coordinates": [
+      35.7505377,
+      34.1706491
+    ]
+  },
+  {
+    "name": "Mounsef",
+    "coordinates": [
+      35.6444467,
+      34.1820862
+    ]
+  },
+  {
+    "name": "Lehfed",
+    "coordinates": [
+      35.7798841,
+      34.1670943
+    ]
+  },
+  {
+    "name": "Ehmej",
+    "coordinates": [
+      35.7855526,
+      34.1223141
+    ]
+  },
+  {
+    "name": "Zabdin",
+    "coordinates": [
+      35.7170503,
+      34.0952792
+    ]
+  },
+  {
+    "name": "Ghosta",
+    "coordinates": [
+      35.6734233,
+      33.9885442
+    ]
+  },
+  {
+    "name": "El Arz",
+    "coordinates": [
+      36.0403544,
+      34.24375
+    ]
+  },
+  {
+    "name": "Babliyeh",
+    "coordinates": [
+      35.3422373,
+      33.4212401
+    ]
+  },
+  {
+    "name": "Insariya",
+    "coordinates": [
+      35.2791116,
+      33.4103338
+    ]
+  },
+  {
+    "name": "Beit Mery",
+    "coordinates": [
+      35.603338,
+      33.8662545
+    ]
+  },
+  {
+    "name": "Safra",
+    "coordinates": [
+      35.6382483,
+      34.0371688
+    ]
+  },
+  {
+    "name": "Bouar",
+    "coordinates": [
+      35.6406838,
+      34.0479747
+    ]
+  },
+  {
+    "name": "Sarba",
+    "coordinates": [
+      35.6184555,
+      33.9774198
+    ]
+  },
+  {
+    "name": "Daraaoun",
+    "coordinates": [
+      35.6603336,
+      33.9763033
+    ]
+  },
+  {
+    "name": "Harissa",
+    "coordinates": [
+      35.6506133,
+      33.9821486
+    ]
+  },
+  {
+    "name": "Chtoura",
+    "coordinates": [
+      35.8553364,
+      33.8120286
+    ]
+  },
+  {
+    "name": "Ras Baalbek",
+    "coordinates": [
+      36.4200272,
+      34.2597931
+    ]
+  },
+  {
+    "name": "Fakeha",
+    "coordinates": [
+      36.4029944,
+      34.2450404
+    ]
+  },
+  {
+    "name": "Labweh",
+    "coordinates": [
+      36.3558894,
+      34.195857
+    ]
+  },
+  {
+    "name": "Nabi Osmane",
+    "coordinates": [
+      36.3689536,
+      34.2144727
+    ]
+  },
+  {
+    "name": "Enfeh",
+    "coordinates": [
+      35.7339496,
+      34.3578742
+    ]
+  },
+  {
+    "name": "Chekka",
+    "coordinates": [
+      35.7350815,
+      34.3308738
+    ]
+  },
+  {
+    "name": "Mradieh",
+    "coordinates": [
+      35.7099921,
+      34.0704268
+    ]
+  },
+  {
+    "name": "Qaa",
+    "coordinates": [
+      36.4800435,
+      34.3408227
+    ]
+  },
+  {
+    "name": "As Sarafand",
+    "coordinates": [
+      35.2976936,
+      33.4492215
+    ]
+  },
+  {
+    "name": "Kfar Dabash",
+    "coordinates": [
+      36.0322487,
+      33.9480415
+    ]
+  },
+  {
+    "name": "Borj En-Naqoura",
+    "coordinates": [
+      35.1298249,
+      33.1182741
+    ]
+  },
+  {
+    "name": "Tibnine",
+    "coordinates": [
+      35.4117998,
+      33.1932575
+    ]
+  },
+  {
+    "name": "Safed",
+    "coordinates": [
+      35.43289478000003,
+      33.19755594000003
+    ]
+  },
+  {
+    "name": "Hula",
+    "coordinates": [
+      35.5187344,
+      33.2101829
+    ]
+  },
+  {
+    "name": "Barja",
+    "coordinates": [
+      35.4330164,
+      33.6448026
+    ]
+  },
+  {
+    "name": "Hammana",
+    "coordinates": [
+      35.7359048,
+      33.8269773
+    ]
+  },
+  {
+    "name": "Aley",
+    "coordinates": [
+      35.6061181,
+      33.8082697
+    ]
+  },
+  {
+    "name": "Zeytoun",
+    "coordinates": [
+      35.6837869,
+      34.062508
+    ]
+  },
+  {
+    "name": "Basloukit",
+    "coordinates": [
+      35.9672481,
+      34.3079149
+    ]
+  },
+  {
+    "name": "Ehden",
+    "coordinates": [
+      35.9656763,
+      34.2906583
+    ]
+  },
+  {
+    "name": "Tannourine",
+    "coordinates": [
+      35.9027168,
+      34.1843377
+    ]
+  },
+  {
+    "name": "Bmahray",
+    "coordinates": [
+      35.7194656,
+      33.7577601
+    ]
+  },
+  {
+    "name": "Baabdat",
+    "coordinates": [
+      35.6675434,
+      33.8872681
+    ]
+  },
+  {
+    "name": "Hrajel",
+    "coordinates": [
+      35.7945943,
+      34.0147746
+    ]
+  },
+  {
+    "name": "Hsayn",
+    "coordinates": [
+      35.7090641,
+      34.0507483
+    ]
+  },
+  {
+    "name": "Raachine",
+    "coordinates": [
+      35.7171536,
+      34.0100478
+    ]
+  },
+  {
+    "name": "Daraya",
+    "coordinates": [
+      35.6976092,
+      33.9556554
+    ]
+  },
+  {
+    "name": "Maaysra",
+    "coordinates": [
+      35.6684554,
+      34.0657254
+    ]
+  },
+  {
+    "name": "Batha",
+    "coordinates": [
+      35.6594592,
+      33.9862408
+    ]
+  },
+  {
+    "name": "Duris",
+    "coordinates": [
+      36.1796817,
+      33.9879022
+    ]
+  },
+  {
+    "name": "Tfail",
+    "coordinates": [
+      36.3668019,
+      33.8499677
+    ]
+  },
+  {
+    "name": "Maaraboun",
+    "coordinates": [
+      36.1887664,
+      33.8516975
+    ]
+  },
+  {
+    "name": "Majdalun",
+    "coordinates": [
+      36.1357719,
+      33.9900271
+    ]
+  },
+  {
+    "name": "Ain Kafr Zabad",
+    "coordinates": [
+      36.0039299,
+      33.7960892
+    ]
+  },
+  {
+    "name": "Al-Fo'a",
+    "coordinates": [
+      35.9683209,
+      33.7804671
+    ]
+  },
+  {
+    "name": "Nabay",
+    "coordinates": [
+      35.6188774,
+      33.8990416
+    ]
+  },
+  {
+    "name": "Qennabet",
+    "coordinates": [
+      35.6178474,
+      33.8947135
+    ]
+  },
+  {
+    "name": "Jeddayel",
+    "coordinates": [
+      35.6486499,
+      34.1635848
+    ]
+  },
+  {
+    "name": "Taraya",
+    "coordinates": [
+      36.0237784,
+      33.9835275
+    ]
+  },
+  {
+    "name": "Deir Siriane",
+    "coordinates": [
+      35.5002379,
+      33.2920997
+    ]
+  },
+  {
+    "name": "Taibe",
+    "coordinates": [
+      35.5205286,
+      33.2749784
+    ]
+  },
+  {
+    "name": "Kfar Tebnit",
+    "coordinates": [
+      35.5111384,
+      33.3499782
+    ]
+  },
+  {
+    "name": "Saghbine",
+    "coordinates": [
+      35.6971872,
+      33.6120907
+    ]
+  },
+  {
+    "name": "Port Maria",
+    "coordinates": [
+      35.6804096,
+      33.5825045
+    ]
+  },
+  {
+    "name": "Ain Majdalaine",
+    "coordinates": [
+      35.6022423,
+      33.5224617
+    ]
+  },
+  {
+    "name": "Mtein",
+    "coordinates": [
+      35.7436538,
+      33.893066
+    ]
+  },
+  {
+    "name": "Niha",
+    "coordinates": [
+      35.9643898,
+      33.8931175
+    ]
+  },
+  {
+    "name": "Kafraya",
+    "coordinates": [
+      35.7374833,
+      33.6660868
+    ]
+  },
+  {
+    "name": "Al‑Bassatine",
+    "coordinates": [
+      35.4420051,
+      33.6465582
+    ]
+  },
+  {
+    "name": "Al Marah",
+    "coordinates": [
+      35.4544753,
+      33.6464055
+    ]
+  },
+  {
+    "name": "Ash Shurah",
+    "coordinates": [
+      35.4459395,
+      33.6506259
+    ]
+  },
+  {
+    "name": "Al-Midan Municipality",
+    "coordinates": [
+      35.4377417,
+      33.6499853
+    ]
+  },
+  {
+    "name": "Machta Hammoud",
+    "coordinates": [
+      36.3261395,
+      34.6331581
+    ]
+  },
+  {
+    "name": "Qennabet Salima",
+    "coordinates": [
+      35.6967571,
+      33.8727474
+    ]
+  },
+  {
+    "name": "Qarnayel",
+    "coordinates": [
+      35.7275668,
+      33.8557575
+    ]
+  },
+  {
+    "name": "El Khraibe",
+    "coordinates": [
+      36.1634234,
+      33.8728059
+    ]
+  },
+  {
+    "name": "Ham",
+    "coordinates": [
+      36.20288,
+      33.8721046
+    ]
+  },
+  {
+    "name": "Kafra",
+    "coordinates": [
+      35.3454852,
+      33.1698334
+    ]
+  },
+  {
+    "name": "Yatar",
+    "coordinates": [
+      35.3317416,
+      33.1554633
+    ]
+  },
+  {
+    "name": "Qarha",
+    "coordinates": [
+      36.444633,
+      34.6219164
+    ]
+  },
+  {
+    "name": "Zouk el Kharab",
+    "coordinates": [
+      35.6013561,
+      33.9436277
+    ]
+  },
+  {
+    "name": "Aaytanit",
+    "coordinates": [
+      35.6706393,
+      33.5612676
+    ]
+  },
+  {
+    "name": "Taanayel",
+    "coordinates": [
+      35.8720779,
+      33.7960714
+    ]
+  },
+  {
+    "name": "El Aarida",
+    "coordinates": [
+      35.9786571,
+      34.6328716
+    ]
+  },
+  {
+    "name": "Kniseh",
+    "coordinates": [
+      36.4390218,
+      34.6006977
+    ]
+  },
+  {
+    "name": "Sammaqiyeh",
+    "coordinates": [
+      36.0027015,
+      34.6390782
+    ]
+  },
+  {
+    "name": "Karm Sadda",
+    "coordinates": [
+      35.8934346,
+      34.3064342
+    ]
+  },
+  {
+    "name": "Kfarfou",
+    "coordinates": [
+      35.8819827,
+      34.3170274
+    ]
+  },
+  {
+    "name": "Ras Kifa",
+    "coordinates": [
+      35.8695079,
+      34.3113792
+    ]
+  },
+  {
+    "name": "Kousba",
+    "coordinates": [
+      35.8503349,
+      34.2983659
+    ]
+  },
+  {
+    "name": "Kfar Aaqqa",
+    "coordinates": [
+      35.8361869,
+      34.3037018
+    ]
+  },
+  {
+    "name": "Tourza",
+    "coordinates": [
+      35.8980341,
+      34.2829326
+    ]
+  },
+  {
+    "name": "Qnat",
+    "coordinates": [
+      35.8954383,
+      34.2529047
+    ]
+  },
+  {
+    "name": "Aynata",
+    "coordinates": [
+      36.0816815,
+      34.1867531
+    ]
+  },
+  {
+    "name": "Tall al Birah",
+    "coordinates": [
+      36.0586881,
+      34.622815
+    ]
+  },
+  {
+    "name": "Tall Bibi",
+    "coordinates": [
+      36.0066053,
+      34.6169909
+    ]
+  },
+  {
+    "name": "Al Kanisa",
+    "coordinates": [
+      36.0212297,
+      34.6187544
+    ]
+  },
+  {
+    "name": "Mighraq Aakkar",
+    "coordinates": [
+      36.0185689,
+      34.6100037
+    ]
+  },
+  {
+    "name": "Hokr Ed Dahri",
+    "coordinates": [
+      36.0235035,
+      34.629958
+    ]
+  },
+  {
+    "name": "Ain Zebde",
+    "coordinates": [
+      35.7036285,
+      33.6221731
+    ]
+  },
+  {
+    "name": "Qaraoun",
+    "coordinates": [
+      35.72039,
+      33.5632423
+    ]
+  },
+  {
+    "name": "Baaloul",
+    "coordinates": [
+      35.7478055,
+      33.5880555
+    ]
+  },
+  {
+    "name": "LaLa",
+    "coordinates": [
+      35.7629472,
+      33.6008839
+    ]
+  },
+  {
+    "name": "Aaqoura",
+    "coordinates": [
+      35.9029559,
+      34.1211831
+    ]
+  },
+  {
+    "name": "Duma",
+    "coordinates": [
+      35.8407282,
+      34.2045724
+    ]
+  },
+  {
+    "name": "Hrayeq",
+    "coordinates": [
+      35.8544289,
+      34.20655
+    ]
+  },
+  {
+    "name": "Bchaaleh",
+    "coordinates": [
+      35.8234448,
+      34.2024437
+    ]
+  },
+  {
+    "name": "Balaa",
+    "coordinates": [
+      35.8745203,
+      34.1783564
+    ]
+  },
+  {
+    "name": "Aabla",
+    "coordinates": [
+      36.2740782,
+      34.1510867
+    ]
+  },
+  {
+    "name": "Haitoura",
+    "coordinates": [
+      35.5522757,
+      33.5193572
+    ]
+  },
+  {
+    "name": "Kaitouly",
+    "coordinates": [
+      35.5521643,
+      33.5373731
+    ]
+  },
+  {
+    "name": "Maknounieh",
+    "coordinates": [
+      35.5476368,
+      33.5289184
+    ]
+  },
+  {
+    "name": "Ras Al Nabaa Bridge",
+    "coordinates": [
+      35.5073088,
+      33.8782446
+    ]
+  },
+  {
+    "name": "Qabb Ilyas",
+    "coordinates": [
+      35.8256221,
+      33.798492
+    ]
+  },
+  {
+    "name": "Makseh",
+    "coordinates": [
+      35.8307719,
+      33.8086419
+    ]
+  },
+  {
+    "name": "Zebdol",
+    "coordinates": [
+      35.8368176,
+      33.8142223
+    ]
+  },
+  {
+    "name": "Mar Moussa",
+    "coordinates": [
+      35.6861495,
+      33.9009865
+    ]
+  },
+  {
+    "name": "Sfaila",
+    "coordinates": [
+      35.6756129,
+      33.8856226
+    ]
+  },
+  {
+    "name": "Zaraaoun",
+    "coordinates": [
+      35.7091254,
+      33.89591
+    ]
+  },
+  {
+    "name": "Maqnah",
+    "coordinates": [
+      36.2064636,
+      34.0774297
+    ]
+  },
+  {
+    "name": "Kniseh",
+    "coordinates": [
+      36.1663699,
+      34.1178713
+    ]
+  },
+  {
+    "name": "Shaat",
+    "coordinates": [
+      36.2317809,
+      34.1418501
+    ]
+  },
+  {
+    "name": "Dayr Al Aachayer",
+    "coordinates": [
+      36.0106623,
+      33.5565596
+    ]
+  },
+  {
+    "name": "Reihan",
+    "coordinates": [
+      35.5632591,
+      33.4389263
+    ]
+  },
+  {
+    "name": "Tannurah",
+    "coordinates": [
+      35.8015547,
+      33.4734986
+    ]
+  },
+  {
+    "name": "Bakkifa",
+    "coordinates": [
+      35.8199774,
+      33.4944064
+    ]
+  },
+  {
+    "name": "Nabaat",
+    "coordinates": [
+      35.7551976,
+      33.4889521
+    ]
+  },
+  {
+    "name": "Toultata",
+    "coordinates": [
+      35.7466015,
+      33.495841
+    ]
+  },
+  {
+    "name": "Aaytit",
+    "coordinates": [
+      35.3060084,
+      33.2249659
+    ]
+  },
+  {
+    "name": "Bar Elias",
+    "coordinates": [
+      35.9043906,
+      33.7743538
+    ]
+  },
+  {
+    "name": "Terbol",
+    "coordinates": [
+      35.9847944,
+      33.8182589
+    ]
+  },
+  {
+    "name": "Maameltein",
+    "coordinates": [
+      35.6455516,
+      34.0089691
+    ]
+  },
+  {
+    "name": "Ghadir",
+    "coordinates": [
+      35.6343423,
+      33.9774972
+    ]
+  },
+  {
+    "name": "Qana",
+    "coordinates": [
+      35.2984588,
+      33.20895
+    ]
+  },
+  {
+    "name": "El Maaiziye",
+    "coordinates": [
+      35.9128529,
+      34.4020942
+    ]
+  },
+  {
+    "name": "Zgharta",
+    "coordinates": [
+      35.8967113,
+      34.3929847
+    ]
+  },
+  {
+    "name": "Shoueifat",
+    "coordinates": [
+      35.5161455,
+      33.8169808
+    ]
+  },
+  {
+    "name": "Jarmaq",
+    "coordinates": [
+      35.5402846,
+      33.3883164
+    ]
+  },
+  {
+    "name": "Bsous",
+    "coordinates": [
+      35.5800643,
+      33.8170777
+    ]
+  },
+  {
+    "name": "Beshamoun",
+    "coordinates": [
+      35.5315831,
+      33.7819483
+    ]
+  },
+  {
+    "name": "Kahale",
+    "coordinates": [
+      35.5829141,
+      33.8226878
+    ]
+  },
+  {
+    "name": "Ramliyah",
+    "coordinates": [
+      35.6482207,
+      33.7477813
+    ]
+  },
+  {
+    "name": "Sawfar",
+    "coordinates": [
+      35.7012197,
+      33.8020548
+    ]
+  },
+  {
+    "name": "Souq El Gharb",
+    "coordinates": [
+      35.5717492,
+      33.7900253
+    ]
+  },
+  {
+    "name": "Laqlouq",
+    "coordinates": [
+      35.8734628,
+      34.1388062
+    ]
+  },
+  {
+    "name": "Yanuach",
+    "coordinates": [
+      35.884037,
+      34.1005821
+    ]
+  },
+  {
+    "name": "Hjoula",
+    "coordinates": [
+      35.7442889,
+      34.1339594
+    ]
+  },
+  {
+    "name": "Hbous",
+    "coordinates": [
+      35.6417942,
+      33.9294493
+    ]
+  },
+  {
+    "name": "Ain Aar",
+    "coordinates": [
+      35.6448612,
+      33.9228105
+    ]
+  },
+  {
+    "name": "Qornet Chahouane",
+    "coordinates": [
+      35.6259691,
+      33.9152691
+    ]
+  },
+  {
+    "name": "Zekreet",
+    "coordinates": [
+      35.6319498,
+      33.9364451
+    ]
+  },
+  {
+    "name": "Deir Tamiche",
+    "coordinates": [
+      35.6209259,
+      33.9401345
+    ]
+  },
+  {
+    "name": "Mazraet Yachou",
+    "coordinates": [
+      35.6327031,
+      33.9300335
+    ]
+  },
+  {
+    "name": "Mazraet Deir Aoukar",
+    "coordinates": [
+      35.6078171,
+      33.9318808
+    ]
+  },
+  {
+    "name": "Mar Abda El Mchammar",
+    "coordinates": [
+      35.6331253,
+      33.942639
+    ]
+  },
+  {
+    "name": "Haret El Belleni",
+    "coordinates": [
+      35.6002047,
+      33.9403083
+    ]
+  },
+  {
+    "name": "Kornet El Hamra",
+    "coordinates": [
+      35.6480169,
+      33.9359544
+    ]
+  },
+  {
+    "name": "Mazraet El Hadira",
+    "coordinates": [
+      35.6056671,
+      33.9307238
+    ]
+  },
+  {
+    "name": "Rabiya",
+    "coordinates": [
+      35.6056529,
+      33.9191383
+    ]
+  },
+  {
+    "name": "Ghebala",
+    "coordinates": [
+      35.7222309,
+      34.0542636
+    ]
+  },
+  {
+    "name": "Ghalboun",
+    "coordinates": [
+      35.7053353,
+      34.1738231
+    ]
+  },
+  {
+    "name": "Bhannes",
+    "coordinates": [
+      35.6566387,
+      33.9050682
+    ]
+  },
+  {
+    "name": "Jeita",
+    "coordinates": [
+      35.6447525,
+      33.9509506
+    ]
+  },
+  {
+    "name": "Kfarhouna",
+    "coordinates": [
+      35.5850987,
+      33.4939236
+    ]
+  },
+  {
+    "name": "Brissa",
+    "coordinates": [
+      36.3161476,
+      34.4434207
+    ]
+  },
+  {
+    "name": "Chemlane",
+    "coordinates": [
+      35.5455332,
+      33.7817121
+    ]
+  },
+  {
+    "name": "Ain Anoub",
+    "coordinates": [
+      35.5426135,
+      33.7858185
+    ]
+  },
+  {
+    "name": "Aaytat",
+    "coordinates": [
+      35.5575759,
+      33.7953076
+    ]
+  },
+  {
+    "name": "Bmakine",
+    "coordinates": [
+      35.5697952,
+      33.7984421
+    ]
+  },
+  {
+    "name": "Aïn Romana",
+    "coordinates": [
+      35.5886568,
+      33.8041606
+    ]
+  },
+  {
+    "name": "Qmatiyeh",
+    "coordinates": [
+      35.5795137,
+      33.802016
+    ]
+  },
+  {
+    "name": "Khalde",
+    "coordinates": [
+      35.4857182,
+      33.7817608
+    ]
+  },
+  {
+    "name": "Chiyah",
+    "coordinates": [
+      35.5179838,
+      33.8652121
+    ]
+  },
+  {
+    "name": "Ghobeiry",
+    "coordinates": [
+      35.5056707,
+      33.8597545
+    ]
+  },
+  {
+    "name": "Hazmieh",
+    "coordinates": [
+      35.5373999,
+      33.8540992
+    ]
+  },
+  {
+    "name": "Furn Ech-Chebbak",
+    "coordinates": [
+      35.5222897,
+      33.8719938
+    ]
+  },
+  {
+    "name": "Beit Chebab",
+    "coordinates": [
+      35.6723258,
+      33.9275343
+    ]
+  },
+  {
+    "name": "Baushrieh",
+    "coordinates": [
+      35.5548666,
+      33.8894594
+    ]
+  },
+  {
+    "name": "Jal El Dib",
+    "coordinates": [
+      35.5818721,
+      33.9085375
+    ]
+  },
+  {
+    "name": "Ajaltoun",
+    "coordinates": [
+      35.6856246,
+      33.9651447
+    ]
+  },
+  {
+    "name": "Kfar Him",
+    "coordinates": [
+      35.5232245,
+      33.6880305
+    ]
+  },
+  {
+    "name": "Okaibe",
+    "coordinates": [
+      35.6450875,
+      34.0567157
+    ]
+  },
+  {
+    "name": "Maisat",
+    "coordinates": [
+      35.6193188,
+      33.2626526
+    ]
+  },
+  {
+    "name": "Deir El Ahmar",
+    "coordinates": [
+      36.1312578,
+      34.1250724
+    ]
+  },
+  {
+    "name": "Bint Jbail",
+    "coordinates": [
+      35.4327933,
+      33.1195382
+    ]
+  },
+  {
+    "name": "Aynata",
+    "coordinates": [
+      35.4397229,
+      33.1292043
+    ]
+  },
+  {
+    "name": "Hadath",
+    "coordinates": [
+      35.5363297,
+      33.8349983
+    ]
+  },
+  {
+    "name": "Selaata",
+    "coordinates": [
+      35.664593,
+      34.2797548
+    ]
+  },
+  {
+    "name": "Aayta Ech Chaab",
+    "coordinates": [
+      35.340805,
+      33.0991247
+    ]
+  },
+  {
+    "name": "Rmaich",
+    "coordinates": [
+      35.3678431,
+      33.0777979
+    ]
+  },
+  {
+    "name": "Shebaa",
+    "coordinates": [
+      35.7494258,
+      33.3444753
+    ]
+  },
+  {
+    "name": "Meiss Ej-Jabal",
+    "coordinates": [
+      35.5241964,
+      33.1699525
+    ]
+  },
+  {
+    "name": "Herodion Ruins",
+    "coordinates": [
+      35.6673999,
+      33.3710683
+    ]
+  },
+  {
+    "name": "Hebbariye",
+    "coordinates": [
+      35.6961725,
+      33.3681176
+    ]
+  },
+  {
+    "name": "Joub Jannine",
+    "coordinates": [
+      35.7839988,
+      33.6262457
+    ]
+  },
+  {
+    "name": "Fourzol",
+    "coordinates": [
+      35.9434266,
+      33.8746506
+    ]
+  },
+  {
+    "name": "Yaroun",
+    "coordinates": [
+      35.422095,
+      33.0810393
+    ]
+  },
+  {
+    "name": "Maroun Al Ras",
+    "coordinates": [
+      35.4449613,
+      33.1030866
+    ]
+  },
+  {
+    "name": "Sammoukha",
+    "coordinates": [
+      35.3509441,
+      33.0680728
+    ]
+  },
+  {
+    "name": "Merouahine",
+    "coordinates": [
+      35.2767362,
+      33.108647
+    ]
+  },
+  {
+    "name": "Qawzah",
+    "coordinates": [
+      35.3400665,
+      33.1215317
+    ]
+  },
+  {
+    "name": "Al Nabi Shayth",
+    "coordinates": [
+      36.1108887,
+      33.8726783
+    ]
+  },
+  {
+    "name": "Saraain El Faouqa",
+    "coordinates": [
+      36.0927163,
+      33.8780377
+    ]
+  },
+  {
+    "name": "Marj",
+    "coordinates": [
+      35.8814091,
+      33.7622531
+    ]
+  },
+  {
+    "name": "Minyara",
+    "coordinates": [
+      36.0595611,
+      34.5313427
+    ]
+  },
+  {
+    "name": "Daraya",
+    "coordinates": [
+      35.8696314,
+      34.3293161
+    ]
+  },
+  {
+    "name": "Marjayoun",
+    "coordinates": [
+      35.5902134,
+      33.3592529
+    ]
+  },
+  {
+    "name": "Aadloun",
+    "coordinates": [
+      35.274391,
+      33.4048204
+    ]
+  },
+  {
+    "name": "Mazraat El Mankhale",
+    "coordinates": [
+      35.267614,
+      33.4000832
+    ]
+  },
+  {
+    "name": "Amioun",
+    "coordinates": [
+      35.816685,
+      34.3004082
+    ]
+  },
+  {
+    "name": "As-Salhiye",
+    "coordinates": [
+      35.7124862,
+      34.0765012
+    ]
+  },
+  {
+    "name": "Al Kharayeb",
+    "coordinates": [
+      35.7076418,
+      34.0755177
+    ]
+  },
+  {
+    "name": "Bsarma",
+    "coordinates": [
+      35.8412432,
+      34.3341696
+    ]
+  },
+  {
+    "name": "Thoum",
+    "coordinates": [
+      35.6615889,
+      34.2133549
+    ]
+  },
+  {
+    "name": "Lebaa",
+    "coordinates": [
+      35.4513252,
+      33.5477435
+    ]
+  },
+  {
+    "name": "Safarayh",
+    "coordinates": [
+      35.5018258,
+      33.5540382
+    ]
+  },
+  {
+    "name": "Ain El Mir",
+    "coordinates": [
+      35.453943,
+      33.5404781
+    ]
+  },
+  {
+    "name": "Anan",
+    "coordinates": [
+      35.5089712,
+      33.5666799
+    ]
+  },
+  {
+    "name": "Al Humsiyya",
+    "coordinates": [
+      35.5508566,
+      33.549961
+    ]
+  },
+  {
+    "name": "Hnaider",
+    "coordinates": [
+      36.4281656,
+      34.6150151
+    ]
+  },
+  {
+    "name": "Al-Majdal",
+    "coordinates": [
+      36.3967556,
+      34.6285133
+    ]
+  },
+  {
+    "name": "Muqeibila",
+    "coordinates": [
+      36.3532686,
+      34.6438454
+    ]
+  },
+  {
+    "name": "Aabadiyeh",
+    "coordinates": [
+      35.6215801,
+      33.8368519
+    ]
+  },
+  {
+    "name": "Ras Al Matn",
+    "coordinates": [
+      35.6615925,
+      33.848858
+    ]
+  },
+  {
+    "name": "Shlifa",
+    "coordinates": [
+      36.1012673,
+      34.0847696
+    ]
+  },
+  {
+    "name": "Hasroun",
+    "coordinates": [
+      35.9812546,
+      34.2411114
+    ]
+  },
+  {
+    "name": "Dibbine",
+    "coordinates": [
+      35.5939154,
+      33.3698001
+    ]
+  },
+  {
+    "name": "Beqaatet Kenaan",
+    "coordinates": [
+      35.7685459,
+      33.9635927
+    ]
+  },
+  {
+    "name": "Blida",
+    "coordinates": [
+      35.5152661,
+      33.1398279
+    ]
+  },
+  {
+    "name": "Al Qoubaiyat",
+    "coordinates": [
+      36.2803399,
+      34.568685
+    ]
+  },
+  {
+    "name": "Akrum",
+    "coordinates": [
+      36.3636532,
+      34.5441285
+    ]
+  },
+  {
+    "name": "Qinia",
+    "coordinates": [
+      36.3684265,
+      34.586489
+    ]
+  },
+  {
+    "name": "Kfar Toun",
+    "coordinates": [
+      36.3576692,
+      34.5587091
+    ]
+  },
+  {
+    "name": "Albireh",
+    "coordinates": [
+      36.2331123,
+      34.587481
+    ]
+  },
+  {
+    "name": "Deir El Balamand",
+    "coordinates": [
+      35.7800817,
+      34.3650265
+    ]
+  },
+  {
+    "name": "Qalhat",
+    "coordinates": [
+      35.7810668,
+      34.3565599
+    ]
+  },
+  {
+    "name": "Zakroun",
+    "coordinates": [
+      35.7527771,
+      34.3533904
+    ]
+  },
+  {
+    "name": "Aintoura",
+    "coordinates": [
+      35.6351424,
+      33.9598821
+    ]
+  },
+  {
+    "name": "Fiaa",
+    "coordinates": [
+      35.7899237,
+      34.3480329
+    ]
+  },
+  {
+    "name": "Darbechtar",
+    "coordinates": [
+      35.793861,
+      34.2727425
+    ]
+  },
+  {
+    "name": "Mastita",
+    "coordinates": [
+      35.6596375,
+      34.1047968
+    ]
+  },
+  {
+    "name": "Jieh",
+    "coordinates": [
+      35.4036543,
+      33.6455445
+    ]
+  },
+  {
+    "name": "Khenchara",
+    "coordinates": [
+      35.7382313,
+      33.9224809
+    ]
+  },
+  {
+    "name": "Marjaba",
+    "coordinates": [
+      35.7535635,
+      33.9163013
+    ]
+  },
+  {
+    "name": "Bteghrine",
+    "coordinates": [
+      35.7445191,
+      33.9303973
+    ]
+  },
+  {
+    "name": "Wata El Mrouj",
+    "coordinates": [
+      35.7436263,
+      33.909964
+    ]
+  },
+  {
+    "name": "Zighrine",
+    "coordinates": [
+      35.7126104,
+      33.9248627
+    ]
+  },
+  {
+    "name": "Himlaya",
+    "coordinates": [
+      35.7072777,
+      33.9397127
+    ]
+  },
+  {
+    "name": "Ferika",
+    "coordinates": [
+      35.6576004,
+      33.9345067
+    ]
+  },
+  {
+    "name": "Qalmun",
+    "coordinates": [
+      35.7881306,
+      34.3879308
+    ]
+  },
+  {
+    "name": "Barsa",
+    "coordinates": [
+      35.8278246,
+      34.3882233
+    ]
+  },
+  {
+    "name": "Ain Akrine",
+    "coordinates": [
+      35.8449153,
+      34.287854
+    ]
+  },
+  {
+    "name": "Bziza",
+    "coordinates": [
+      35.8205685,
+      34.2731876
+    ]
+  },
+  {
+    "name": "Zandouqa",
+    "coordinates": [
+      35.637567,
+      33.8649722
+    ]
+  },
+  {
+    "name": "Qleiat",
+    "coordinates": [
+      35.7142884,
+      33.9727584
+    ]
+  },
+  {
+    "name": "Boqaata",
+    "coordinates": [
+      35.7286305,
+      34.003277
+    ]
+  },
+  {
+    "name": "Brital",
+    "coordinates": [
+      36.1470753,
+      33.938595
+    ]
+  },
+  {
+    "name": "Hasbaya",
+    "coordinates": [
+      35.6811724,
+      33.3964734
+    ]
+  },
+  {
+    "name": "El Menia",
+    "coordinates": [
+      35.9304694,
+      34.4757384
+    ]
+  },
+  {
+    "name": "Ain Al Kharruba",
+    "coordinates": [
+      35.6999981,
+      33.9356873
+    ]
+  },
+  {
+    "name": "Rashaya",
+    "coordinates": [
+      35.8448806,
+      33.5014243
+    ]
+  },
+  {
+    "name": "Kfar Mishki",
+    "coordinates": [
+      35.7661993,
+      33.5147473
+    ]
+  },
+  {
+    "name": "Bir al-Abd",
+    "coordinates": [
+      [
+        [
+          35.5078,
+          33.8565
+        ],
+        [
+          35.516,
+          33.8567
+        ],
+        [
+          35.5195,
+          33.8538
+        ],
+        [
+          35.5182,
+          33.8505
+        ],
+        [
+          35.5124,
+          33.8493
+        ],
+        [
+          35.5072,
+          33.851
+        ],
+        [
+          35.5078,
+          33.8565
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Khalde",
+    "coordinates": [
+      [
+        [
+          35.4748,
+          33.8208
+        ],
+        [
+          35.4824,
+          33.8223
+        ],
+        [
+          35.4899,
+          33.8206
+        ],
+        [
+          35.492,
+          33.8152
+        ],
+        [
+          35.4904,
+          33.8098
+        ],
+        [
+          35.4843,
+          33.8079
+        ],
+        [
+          35.4765,
+          33.8097
+        ],
+        [
+          35.4748,
+          33.8208
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Beit Lahiya",
+    "coordinates": [
+      35.8024631,
+      33.4840472
+    ]
+  },
+  {
+    "name": "Kaftoun",
+    "coordinates": [
+      35.7686051,
+      34.2666746
+    ]
+  },
+  {
+    "name": "Kfifane",
+    "coordinates": [
+      35.7186074,
+      34.23083
+    ]
+  },
+  {
+    "name": "Bla",
+    "coordinates": [
+      35.8918324,
+      34.2652671
+    ]
+  },
+  {
+    "name": "Hadshit",
+    "coordinates": [
+      35.9840098,
+      34.2552661
+    ]
+  },
+  {
+    "name": "Hsarat",
+    "coordinates": [
+      35.6889286,
+      34.1663084
+    ]
+  },
+  {
+    "name": "Qarqaf",
+    "coordinates": [
+      36.0194771,
+      34.4871227
+    ]
+  },
+  {
+    "name": "Shadra",
+    "coordinates": [
+      36.3202152,
+      34.6188689
+    ]
+  },
+  {
+    "name": "Andakit",
+    "coordinates": [
+      36.3057649,
+      34.5870739
+    ]
+  },
+  {
+    "name": "Kfar Qahel",
+    "coordinates": [
+      35.8491397,
+      34.3566475
+    ]
+  },
+  {
+    "name": "Mounjez",
+    "coordinates": [
+      36.248704,
+      34.6161982
+    ]
+  },
+  {
+    "name": "Charbila",
+    "coordinates": [
+      36.1484822,
+      34.5823954
+    ]
+  },
+  {
+    "name": "Zabad",
+    "coordinates": [
+      36.3190692,
+      34.2414124
+    ]
+  },
+  {
+    "name": "Nahle",
+    "coordinates": [
+      36.2586059,
+      34.0422845
+    ]
+  },
+  {
+    "name": "Tula",
+    "coordinates": [
+      35.7272679,
+      34.2004204
+    ]
+  },
+  {
+    "name": "Bekhaaz",
+    "coordinates": [
+      35.6673796,
+      34.1880045
+    ]
+  },
+  {
+    "name": "Eddeh",
+    "coordinates": [
+      35.6653638,
+      34.1417602
+    ]
+  },
+  {
+    "name": "Aalita",
+    "coordinates": [
+      35.6907042,
+      34.0908612
+    ]
+  },
+  {
+    "name": "Kawkaba",
+    "coordinates": [
+      35.7820602,
+      33.5284014
+    ]
+  },
+  {
+    "name": "Ezz El Arab",
+    "coordinates": [
+      35.8028185,
+      33.5209395
+    ]
+  },
+  {
+    "name": "Mashghara",
+    "coordinates": [
+      35.6541446,
+      33.5306063
+    ]
+  },
+  {
+    "name": "Kharayeb",
+    "coordinates": [
+      36.3028071,
+      34.2402564
+    ]
+  },
+  {
+    "name": "Hlabta",
+    "coordinates": [
+      36.2880421,
+      34.2557211
+    ]
+  },
+  {
+    "name": "Maaysarah",
+    "coordinates": [
+      36.2924105,
+      34.2765982
+    ]
+  },
+  {
+    "name": "Younine",
+    "coordinates": [
+      36.2751575,
+      34.0789982
+    ]
+  },
+  {
+    "name": "Khourmata",
+    "coordinates": [
+      36.2527954,
+      34.0873015
+    ]
+  },
+  {
+    "name": "Riha",
+    "coordinates": [
+      36.1922096,
+      34.1523254
+    ]
+  },
+  {
+    "name": "Karm Aaqil",
+    "coordinates": [
+      36.2240168,
+      34.141882
+    ]
+  },
+  {
+    "name": "Rasm El Hadeth",
+    "coordinates": [
+      36.2758048,
+      34.1410244
+    ]
+  },
+  {
+    "name": "Kafr Quq",
+    "coordinates": [
+      35.892228,
+      33.5344612
+    ]
+  },
+  {
+    "name": "Haour Taala",
+    "coordinates": [
+      36.1415639,
+      33.9178997
+    ]
+  },
+  {
+    "name": "Haouch Barada",
+    "coordinates": [
+      36.120528,
+      34.0110001
+    ]
+  },
+  {
+    "name": "Mrah El Khaoukh",
+    "coordinates": [
+      36.3546207,
+      34.5874382
+    ]
+  },
+  {
+    "name": "Al Bazuriya",
+    "coordinates": [
+      35.2713871,
+      33.2533555
+    ]
+  },
+  {
+    "name": "Ayha",
+    "coordinates": [
+      35.877613,
+      33.5010757
+    ]
+  },
+  {
+    "name": "Nabi Rashad",
+    "coordinates": [
+      36.0382163,
+      33.9938614
+    ]
+  },
+  {
+    "name": "Hadath",
+    "coordinates": [
+      36.0280842,
+      34.0010232
+    ]
+  },
+  {
+    "name": "Kafr Dan",
+    "coordinates": [
+      36.0473189,
+      34.0113584
+    ]
+  },
+  {
+    "name": "Abri",
+    "coordinates": [
+      35.7841533,
+      34.0754513
+    ]
+  },
+  {
+    "name": "Qattine",
+    "coordinates": [
+      35.7061329,
+      34.0244858
+    ]
+  },
+  {
+    "name": "Jouret Mhad",
+    "coordinates": [
+      35.7366343,
+      34.0416754
+    ]
+  },
+  {
+    "name": "Bizhel",
+    "coordinates": [
+      35.6989951,
+      34.0788721
+    ]
+  },
+  {
+    "name": "Shouaghir",
+    "coordinates": [
+      36.4273381,
+      34.4049428
+    ]
+  },
+  {
+    "name": "Tal El Far",
+    "coordinates": [
+      36.4123729,
+      34.4131432
+    ]
+  },
+  {
+    "name": "Mansouriya",
+    "coordinates": [
+      36.4084823,
+      34.4270861
+    ]
+  },
+  {
+    "name": "Al-Buwaida",
+    "coordinates": [
+      36.4157971,
+      34.4372717
+    ]
+  },
+  {
+    "name": "Naciria",
+    "coordinates": [
+      36.4228749,
+      34.4505291
+    ]
+  },
+  {
+    "name": "Hbaline",
+    "coordinates": [
+      35.684114,
+      34.158224
+    ]
+  },
+  {
+    "name": "Jouret Bedrane",
+    "coordinates": [
+      35.7123379,
+      34.060684
+    ]
+  },
+  {
+    "name": "Ain El Rihaneh",
+    "coordinates": [
+      35.6473181,
+      33.959664
+    ]
+  },
+  {
+    "name": "Wata El Jaouz",
+    "coordinates": [
+      35.7574112,
+      34.0152696
+    ]
+  },
+  {
+    "name": "Ain El Delbeh",
+    "coordinates": [
+      35.7638708,
+      34.0287309
+    ]
+  },
+  {
+    "name": "Beit Monzer",
+    "coordinates": [
+      35.9121952,
+      34.2599931
+    ]
+  },
+  {
+    "name": "Silla",
+    "coordinates": [
+      35.6595425,
+      33.9592897
+    ]
+  },
+  {
+    "name": "Ain Qinya",
+    "coordinates": [
+      35.7058968,
+      33.4014021
+    ]
+  },
+  {
+    "name": "Chouya",
+    "coordinates": [
+      35.7145115,
+      33.3947537
+    ]
+  },
+  {
+    "name": "Kolea",
+    "coordinates": [
+      35.5708924,
+      33.334772
+    ]
+  },
+  {
+    "name": "Burj Al Muluk",
+    "coordinates": [
+      35.5631656,
+      33.3230471
+    ]
+  },
+  {
+    "name": "Dayr Mimas",
+    "coordinates": [
+      35.5467215,
+      33.3020815
+    ]
+  },
+  {
+    "name": "Mayfadoun",
+    "coordinates": [
+      35.4772269,
+      33.3484623
+    ]
+  },
+  {
+    "name": "Maasser El Shouf",
+    "coordinates": [
+      35.6706174,
+      33.66832
+    ]
+  },
+  {
+    "name": "Batloun",
+    "coordinates": [
+      35.6522101,
+      33.6954999
+    ]
+  },
+  {
+    "name": "Fawara",
+    "coordinates": [
+      35.6408587,
+      33.7114315
+    ]
+  },
+  {
+    "name": "Kfar Nabrakh",
+    "coordinates": [
+      35.6332932,
+      33.6947037
+    ]
+  },
+  {
+    "name": "Kfar Katra",
+    "coordinates": [
+      35.5855419,
+      33.711895
+    ]
+  },
+  {
+    "name": "Jurnaya",
+    "coordinates": [
+      35.4740804,
+      33.488087
+    ]
+  },
+  {
+    "name": "Harouf",
+    "coordinates": [
+      35.4430582,
+      33.3742285
+    ]
+  },
+  {
+    "name": "Rechmaiya",
+    "coordinates": [
+      35.5992021,
+      33.7366153
+    ]
+  },
+  {
+    "name": "Qatrani",
+    "coordinates": [
+      35.6036357,
+      33.4402001
+    ]
+  },
+  {
+    "name": "As Salihani",
+    "coordinates": [
+      35.3032712,
+      33.1291417
+    ]
+  },
+  {
+    "name": "Froun",
+    "coordinates": [
+      35.4278612,
+      33.2947191
+    ]
+  },
+  {
+    "name": "Majdel El Meoush",
+    "coordinates": [
+      35.6252962,
+      33.7262896
+    ]
+  },
+  {
+    "name": "Mesherfe",
+    "coordinates": [
+      35.655968,
+      33.7606388
+    ]
+  },
+  {
+    "name": "Mansoura",
+    "coordinates": [
+      35.8154281,
+      33.6789442
+    ]
+  },
+  {
+    "name": "Naameh",
+    "coordinates": [
+      35.464206,
+      33.7450161
+    ]
+  },
+  {
+    "name": "Wata Amaret Chalhoub",
+    "coordinates": [
+      35.5685954,
+      33.8973287
+    ]
+  },
+  {
+    "name": "Majzoub",
+    "coordinates": [
+      35.5969126,
+      33.9020482
+    ]
+  },
+  {
+    "name": "Masqa",
+    "coordinates": [
+      35.6459928,
+      33.8821637
+    ]
+  },
+  {
+    "name": "Qsaibeh",
+    "coordinates": [
+      35.6508712,
+      33.8665036
+    ]
+  },
+  {
+    "name": "Debaal",
+    "coordinates": [
+      35.3489335,
+      33.249218
+    ]
+  },
+  {
+    "name": "Zabbougha",
+    "coordinates": [
+      35.7357905,
+      33.9530965
+    ]
+  },
+  {
+    "name": "Sfaila",
+    "coordinates": [
+      35.6997284,
+      33.9424299
+    ]
+  },
+  {
+    "name": "Aain Aalaq",
+    "coordinates": [
+      35.6587923,
+      33.9201235
+    ]
+  },
+  {
+    "name": "Aain El Qabu",
+    "coordinates": [
+      35.7608928,
+      33.9404127
+    ]
+  },
+  {
+    "name": "Laayoune",
+    "coordinates": [
+      35.6531311,
+      33.8828354
+    ]
+  },
+  {
+    "name": "Aayroun",
+    "coordinates": [
+      35.7022438,
+      33.9078843
+    ]
+  },
+  {
+    "name": "Abou Mizane",
+    "coordinates": [
+      35.7220848,
+      33.9396208
+    ]
+  },
+  {
+    "name": "Mar Mikhayil Banabil",
+    "coordinates": [
+      35.7353788,
+      33.9007909
+    ]
+  },
+  {
+    "name": "Bhersaf",
+    "coordinates": [
+      35.6675525,
+      33.9136431
+    ]
+  },
+  {
+    "name": "Dair Shamra",
+    "coordinates": [
+      35.7114032,
+      33.9464136
+    ]
+  },
+  {
+    "name": "Dahr El Hossein",
+    "coordinates": [
+      35.5609999,
+      33.8693432
+    ]
+  },
+  {
+    "name": "Mar Chaaya",
+    "coordinates": [
+      35.6453352,
+      33.8940626
+    ]
+  },
+  {
+    "name": "Mchikha",
+    "coordinates": [
+      35.7437172,
+      33.8855893
+    ]
+  },
+  {
+    "name": "Mkalles",
+    "coordinates": [
+      35.556413,
+      33.8607665
+    ]
+  },
+  {
+    "name": "Al Mesharah",
+    "coordinates": [
+      35.6486821,
+      33.8871452
+    ]
+  },
+  {
+    "name": "Saqiyyat Al Misk",
+    "coordinates": [
+      35.6775745,
+      33.9182049
+    ]
+  },
+  {
+    "name": "La Algaba",
+    "coordinates": [
+      35.6404802,
+      33.8818002
+    ]
+  },
+  {
+    "name": "Qaaqour",
+    "coordinates": [
+      35.7156976,
+      33.8931905
+    ]
+  },
+  {
+    "name": "Sadd El Baouchriyeh",
+    "coordinates": [
+      35.563148,
+      33.8759308
+    ]
+  },
+  {
+    "name": "Aintoura",
+    "coordinates": [
+      35.7750148,
+      33.8866236
+    ]
+  },
+  {
+    "name": "Deir Mar Roukoz",
+    "coordinates": [
+      35.5539188,
+      33.8676546
+    ]
+  },
+  {
+    "name": "Dahr El Souane",
+    "coordinates": [
+      35.6583929,
+      33.9037162
+    ]
+  },
+  {
+    "name": "Damit",
+    "coordinates": [
+      35.5059639,
+      33.6926742
+    ]
+  },
+  {
+    "name": "Arsoun",
+    "coordinates": [
+      35.6891456,
+      33.8587204
+    ]
+  },
+  {
+    "name": "Qortada",
+    "coordinates": [
+      35.6291044,
+      33.8619203
+    ]
+  },
+  {
+    "name": "Kfar Amay",
+    "coordinates": [
+      35.5934027,
+      33.7679312
+    ]
+  },
+  {
+    "name": "Kfarshima",
+    "coordinates": [
+      35.5355398,
+      33.8136952
+    ]
+  },
+  {
+    "name": "Harharaya",
+    "coordinates": [
+      35.6986744,
+      34.0248484
+    ]
+  },
+  {
+    "name": "Aramta",
+    "coordinates": [
+      35.5744169,
+      33.4618484
+    ]
+  },
+  {
+    "name": "Al-Matle",
+    "coordinates": [
+      35.5392976,
+      33.6106501
+    ]
+  },
+  {
+    "name": "Gharifeh",
+    "coordinates": [
+      35.5519869,
+      33.6392369
+    ]
+  },
+  {
+    "name": "Baaqline",
+    "coordinates": [
+      35.5635483,
+      33.6773922
+    ]
+  },
+  {
+    "name": "Zillaya",
+    "coordinates": [
+      35.6707199,
+      33.4587999
+    ]
+  },
+  {
+    "name": "Batma",
+    "coordinates": [
+      35.6223414,
+      33.6612564
+    ]
+  },
+  {
+    "name": "Sohmor",
+    "coordinates": [
+      35.6907891,
+      33.5191638
+    ]
+  },
+  {
+    "name": "Houch Hala",
+    "coordinates": [
+      36.0005221,
+      33.8474203
+    ]
+  },
+  {
+    "name": "Khiam",
+    "coordinates": [
+      35.6089702,
+      33.3272226
+    ]
+  },
+  {
+    "name": "Bteddine El Loqsh",
+    "coordinates": [
+      35.557823,
+      33.5687503
+    ]
+  },
+  {
+    "name": "Aabra",
+    "coordinates": [
+      35.4062924,
+      33.5661782
+    ]
+  },
+  {
+    "name": "Erkay",
+    "coordinates": [
+      35.4150377,
+      33.4603412
+    ]
+  },
+  {
+    "name": "Bqosta",
+    "coordinates": [
+      35.3998742,
+      33.5762869
+    ]
+  },
+  {
+    "name": "Kafr Hatta",
+    "coordinates": [
+      35.4517632,
+      33.504197
+    ]
+  },
+  {
+    "name": "Tanbourit",
+    "coordinates": [
+      35.4149607,
+      33.5167546
+    ]
+  },
+  {
+    "name": "Teffahta",
+    "coordinates": [
+      35.3684648,
+      33.4398544
+    ]
+  },
+  {
+    "name": "Aanqoun",
+    "coordinates": [
+      35.4320305,
+      33.5007599
+    ]
+  },
+  {
+    "name": "Bnaafoul",
+    "coordinates": [
+      35.4212612,
+      33.4834001
+    ]
+  },
+  {
+    "name": "Zeita",
+    "coordinates": [
+      35.3927784,
+      33.5047789
+    ]
+  },
+  {
+    "name": "Fanar",
+    "coordinates": [
+      35.5748183,
+      33.8803602
+    ]
+  },
+  {
+    "name": "Ain Saadeh",
+    "coordinates": [
+      35.5825831,
+      33.8647483
+    ]
+  },
+  {
+    "name": "Biakout",
+    "coordinates": [
+      35.583247,
+      33.8956245
+    ]
+  },
+  {
+    "name": "Mezher",
+    "coordinates": [
+      35.5952947,
+      33.9084274
+    ]
+  },
+  {
+    "name": "Bsalim",
+    "coordinates": [
+      35.6044683,
+      33.899265
+    ]
+  },
+  {
+    "name": "Broummana",
+    "coordinates": [
+      35.6323372,
+      33.8829505
+    ]
+  },
+  {
+    "name": "Qennarit",
+    "coordinates": [
+      35.3795222,
+      33.5028189
+    ]
+  },
+  {
+    "name": "Darb Es Sim",
+    "coordinates": [
+      35.3813599,
+      33.5345768
+    ]
+  },
+  {
+    "name": "Haret Saida",
+    "coordinates": [
+      35.3962267,
+      33.5549888
+    ]
+  },
+  {
+    "name": "Maghdoucheh",
+    "coordinates": [
+      35.386322,
+      33.52016
+    ]
+  },
+  {
+    "name": "Aaddoussiyeh",
+    "coordinates": [
+      35.3456888,
+      33.4691968
+    ]
+  },
+  {
+    "name": "Aaqtanit",
+    "coordinates": [
+      35.3806894,
+      33.4890687
+    ]
+  },
+  {
+    "name": "Aarab Ej Jall",
+    "coordinates": [
+      35.4566541,
+      33.4830374
+    ]
+  },
+  {
+    "name": "Kafr Maliki",
+    "coordinates": [
+      35.4785343,
+      33.5019243
+    ]
+  },
+  {
+    "name": "Ain Ed Delb",
+    "coordinates": [
+      35.4050273,
+      33.5416173
+    ]
+  },
+  {
+    "name": "Bissariyeh",
+    "coordinates": [
+      35.3222513,
+      33.4459391
+    ]
+  },
+  {
+    "name": "Bramiyeh",
+    "coordinates": [
+      35.3929749,
+      33.5721633
+    ]
+  },
+  {
+    "name": "Saksakiyeh",
+    "coordinates": [
+      35.283273,
+      33.4392479
+    ]
+  },
+  {
+    "name": "Ghaziyeh",
+    "coordinates": [
+      35.372579,
+      33.5193876
+    ]
+  },
+  {
+    "name": "Maamariyeh",
+    "coordinates": [
+      35.3664259,
+      33.4912936
+    ]
+  },
+  {
+    "name": "Najjariyeh",
+    "coordinates": [
+      35.348608,
+      33.4733454
+    ]
+  },
+  {
+    "name": "Al Kharayeb",
+    "coordinates": [
+      35.2997831,
+      33.3450354
+    ]
+  },
+  {
+    "name": "Zrariyeh",
+    "coordinates": [
+      35.3316898,
+      33.342066
+    ]
+  },
+  {
+    "name": "Miyeh w Miyeh",
+    "coordinates": [
+      35.3973333,
+      33.5430552
+    ]
+  },
+  {
+    "name": "As-Salhiye",
+    "coordinates": [
+      35.4239181,
+      33.5588362
+    ]
+  },
+  {
+    "name": "Khzaiz",
+    "coordinates": [
+      35.4057575,
+      33.4664178
+    ]
+  },
+  {
+    "name": "Kfar Shellal",
+    "coordinates": [
+      35.4698891,
+      33.494055
+    ]
+  },
+  {
+    "name": "Kafr Bayt",
+    "coordinates": [
+      35.4627022,
+      33.496882
+    ]
+  },
+  {
+    "name": "Al-Ghassaniya",
+    "coordinates": [
+      35.3592927,
+      33.4201425
+    ]
+  },
+  {
+    "name": "Loubieh",
+    "coordinates": [
+      35.2834068,
+      33.4263626
+    ]
+  },
+  {
+    "name": "Zeghdraiya",
+    "coordinates": [
+      35.3948496,
+      33.5318283
+    ]
+  },
+  {
+    "name": "Qraiyeh",
+    "coordinates": [
+      35.4181969,
+      33.5375337
+    ]
+  },
+  {
+    "name": "Arzai",
+    "coordinates": [
+      35.2986288,
+      33.333228
+    ]
+  },
+  {
+    "name": "Majdelyoun",
+    "coordinates": [
+      35.4136524,
+      33.5591337
+    ]
+  },
+  {
+    "name": "Aalmane",
+    "coordinates": [
+      35.4049303,
+      33.5858043
+    ]
+  },
+  {
+    "name": "Ketermaya",
+    "coordinates": [
+      35.447537,
+      33.6145446
+    ]
+  },
+  {
+    "name": "Kfar Faqoud",
+    "coordinates": [
+      35.5379574,
+      33.7011876
+    ]
+  },
+  {
+    "name": "Deir Baba",
+    "coordinates": [
+      35.5247833,
+      33.6959939
+    ]
+  },
+  {
+    "name": "Baassir",
+    "coordinates": [
+      35.4501725,
+      33.6600515
+    ]
+  },
+  {
+    "name": "Jadra",
+    "coordinates": [
+      35.4074583,
+      33.6345709
+    ]
+  },
+  {
+    "name": "Hasrout",
+    "coordinates": [
+      35.5366003,
+      33.626865
+    ]
+  },
+  {
+    "name": "Dalhoun",
+    "coordinates": [
+      35.4694831,
+      33.6227583
+    ]
+  },
+  {
+    "name": "Bakkifa",
+    "coordinates": [
+      35.5040644,
+      33.5954056
+    ]
+  },
+  {
+    "name": "Sirjbal",
+    "coordinates": [
+      35.511795,
+      33.6845874
+    ]
+  },
+  {
+    "name": "Tabbaya",
+    "coordinates": [
+      35.4413581,
+      33.4878671
+    ]
+  },
+  {
+    "name": "Bouarej",
+    "coordinates": [
+      35.814371,
+      33.818915
+    ]
+  },
+  {
+    "name": "Ablah",
+    "coordinates": [
+      35.9639754,
+      33.8715867
+    ]
+  },
+  {
+    "name": "Jalala",
+    "coordinates": [
+      35.858858,
+      33.8134999
+    ]
+  },
+  {
+    "name": "Touayteh",
+    "coordinates": [
+      35.8544117,
+      33.8609123
+    ]
+  },
+  {
+    "name": "Hazerta",
+    "coordinates": [
+      35.8665468,
+      33.8806886
+    ]
+  },
+  {
+    "name": "Raait",
+    "coordinates": [
+      36.033907,
+      33.8441969
+    ]
+  },
+  {
+    "name": "Deir El Ghazal",
+    "coordinates": [
+      36.0354696,
+      33.8254876
+    ]
+  },
+  {
+    "name": "Hay El Fikani",
+    "coordinates": [
+      36.0266384,
+      33.8474019
+    ]
+  },
+  {
+    "name": "Deir Dalloum",
+    "coordinates": [
+      36.0227694,
+      34.5271813
+    ]
+  },
+  {
+    "name": "Rmoul",
+    "coordinates": [
+      36.0134544,
+      34.5722623
+    ]
+  },
+  {
+    "name": "Al-Heisa",
+    "coordinates": [
+      36.0520554,
+      34.5936548
+    ]
+  },
+  {
+    "name": "Bzal",
+    "coordinates": [
+      36.0409448,
+      34.4685992
+    ]
+  },
+  {
+    "name": "Bayadha",
+    "coordinates": [
+      35.9910279,
+      34.5183067
+    ]
+  },
+  {
+    "name": "Brissat",
+    "coordinates": [
+      35.9411423,
+      34.2407877
+    ]
+  },
+  {
+    "name": "Bhamdoun",
+    "coordinates": [
+      35.6594457,
+      33.8030684
+    ]
+  },
+  {
+    "name": "Bserrine",
+    "coordinates": [
+      35.6367397,
+      33.7579507
+    ]
+  },
+  {
+    "name": "Chammis",
+    "coordinates": [
+      35.4653683,
+      33.6412577
+    ]
+  },
+  {
+    "name": "Hammouri",
+    "coordinates": [
+      35.352135,
+      33.2958313
+    ]
+  },
+  {
+    "name": "Yarine",
+    "coordinates": [
+      35.2328997,
+      33.1062073
+    ]
+  },
+  {
+    "name": "Houch El Ghanam",
+    "coordinates": [
+      36.0273522,
+      33.8738269
+    ]
+  },
+  {
+    "name": "Rayaq",
+    "coordinates": [
+      36.0141912,
+      33.8521999
+    ]
+  },
+  {
+    "name": "Jdita",
+    "coordinates": [
+      35.8340298,
+      33.8242676
+    ]
+  },
+  {
+    "name": "Mrayjat",
+    "coordinates": [
+      35.8167828,
+      33.8069826
+    ]
+  },
+  {
+    "name": "Kfar Selouane",
+    "coordinates": [
+      35.779905,
+      33.8559968
+    ]
+  },
+  {
+    "name": "Jouar El Haouz",
+    "coordinates": [
+      35.7592529,
+      33.8617707
+    ]
+  },
+  {
+    "name": "Baysour",
+    "coordinates": [
+      35.5681005,
+      33.765236
+    ]
+  },
+  {
+    "name": "Aramoun",
+    "coordinates": [
+      35.5203387,
+      33.761118
+    ]
+  },
+  {
+    "name": "Kfar Matta",
+    "coordinates": [
+      35.5291294,
+      33.7252463
+    ]
+  },
+  {
+    "name": "Abey",
+    "coordinates": [
+      35.524582,
+      33.7344251
+    ]
+  },
+  {
+    "name": "Daqqoun",
+    "coordinates": [
+      35.5140676,
+      33.7301057
+    ]
+  },
+  {
+    "name": "Ain Drafil",
+    "coordinates": [
+      35.5080367,
+      33.7478003
+    ]
+  },
+  {
+    "name": "Baaourta",
+    "coordinates": [
+      35.5024712,
+      33.7357978
+    ]
+  },
+  {
+    "name": "Yarzeh",
+    "coordinates": [
+      35.5550791,
+      33.8309432
+    ]
+  },
+  {
+    "name": "Btorram",
+    "coordinates": [
+      35.8100487,
+      34.3326342
+    ]
+  },
+  {
+    "name": "Ain El Qash",
+    "coordinates": [
+      35.7017258,
+      33.9232052
+    ]
+  },
+  {
+    "name": "Bkeftine",
+    "coordinates": [
+      35.8613399,
+      34.3830384
+    ]
+  },
+  {
+    "name": "Bdebba",
+    "coordinates": [
+      35.8199468,
+      34.3467944
+    ]
+  },
+  {
+    "name": "Deddeh",
+    "coordinates": [
+      35.8004998,
+      34.3810411
+    ]
+  },
+  {
+    "name": "Aalma",
+    "coordinates": [
+      35.8954636,
+      34.4250939
+    ]
+  },
+  {
+    "name": "Boussit",
+    "coordinates": [
+      35.9263238,
+      34.438357
+    ]
+  },
+  {
+    "name": "Aadoueh",
+    "coordinates": [
+      35.9861241,
+      34.4505442
+    ]
+  },
+  {
+    "name": "Bebnine",
+    "coordinates": [
+      35.9956699,
+      34.4980863
+    ]
+  },
+  {
+    "name": "Amarah",
+    "coordinates": [
+      36.0098749,
+      34.5319729
+    ]
+  },
+  {
+    "name": "Cheikh Taba",
+    "coordinates": [
+      36.0775,
+      34.5321189
+    ]
+  },
+  {
+    "name": "Habshit",
+    "coordinates": [
+      36.0908498,
+      34.4672706
+    ]
+  },
+  {
+    "name": "Jayroun",
+    "coordinates": [
+      36.1083584,
+      34.430197
+    ]
+  },
+  {
+    "name": "Beit Jida",
+    "coordinates": [
+      36.0104656,
+      34.3950362
+    ]
+  },
+  {
+    "name": "Aassoun",
+    "coordinates": [
+      36.0108881,
+      34.3847553
+    ]
+  },
+  {
+    "name": "Bqaa Safrine",
+    "coordinates": [
+      36.0240345,
+      34.3759716
+    ]
+  },
+  {
+    "name": "Hamoul",
+    "coordinates": [
+      35.1666018,
+      33.1258618
+    ]
+  },
+  {
+    "name": "Shamaa",
+    "coordinates": [
+      35.2073115,
+      33.1463109
+    ]
+  },
+  {
+    "name": "Zebqine",
+    "coordinates": [
+      35.2665378,
+      33.164381
+    ]
+  },
+  {
+    "name": "Konin",
+    "coordinates": [
+      35.4313657,
+      33.147916
+    ]
+  },
+  {
+    "name": "Mansouriya",
+    "coordinates": [
+      35.5664617,
+      33.8574933
+    ]
+  },
+  {
+    "name": "Baqinnaya",
+    "coordinates": [
+      35.5888962,
+      33.9030363
+    ]
+  },
+  {
+    "name": "Daychouniyeh",
+    "coordinates": [
+      35.5769997,
+      33.8493429
+    ]
+  },
+  {
+    "name": "Majdel Tarshish",
+    "coordinates": [
+      35.8006007,
+      33.8933267
+    ]
+  },
+  {
+    "name": "Roumieh",
+    "coordinates": [
+      35.6146332,
+      33.8819808
+    ]
+  },
+  {
+    "name": "Qennabet Salima",
+    "coordinates": [
+      35.6927371,
+      33.8858233
+    ]
+  },
+  {
+    "name": "Khallat Al Mutayn",
+    "coordinates": [
+      35.7261513,
+      33.8985533
+    ]
+  },
+  {
+    "name": "Mar Boutros Karm Et Tine",
+    "coordinates": [
+      35.6856164,
+      33.932324
+    ]
+  },
+  {
+    "name": "Safra",
+    "coordinates": [
+      36.1650241,
+      34.1476821
+    ]
+  },
+  {
+    "name": "Zaghla",
+    "coordinates": [
+      35.6922328,
+      33.4042717
+    ]
+  },
+  {
+    "name": "Bazyoun",
+    "coordinates": [
+      35.7551888,
+      34.0982235
+    ]
+  },
+  {
+    "name": "Ain El Delbeh",
+    "coordinates": [
+      35.7624022,
+      34.0915126
+    ]
+  },
+  {
+    "name": "Kfar Mashoun",
+    "coordinates": [
+      35.6714907,
+      34.1470039
+    ]
+  },
+  {
+    "name": "Kfoun",
+    "coordinates": [
+      35.7051545,
+      34.1547869
+    ]
+  },
+  {
+    "name": "Ghorfine",
+    "coordinates": [
+      35.6636065,
+      34.1532943
+    ]
+  },
+  {
+    "name": "Hasrayel",
+    "coordinates": [
+      35.6553421,
+      34.1588722
+    ]
+  },
+  {
+    "name": "Adonis",
+    "coordinates": [
+      35.7372408,
+      34.0805217
+    ]
+  },
+  {
+    "name": "Behdaydat",
+    "coordinates": [
+      35.7070789,
+      34.1483452
+    ]
+  },
+  {
+    "name": "Habil",
+    "coordinates": [
+      35.7398805,
+      34.1490302
+    ]
+  },
+  {
+    "name": "Tartij",
+    "coordinates": [
+      35.8211701,
+      34.1836459
+    ]
+  },
+  {
+    "name": "Baloue Balaa",
+    "coordinates": [
+      35.8703099,
+      34.1746382
+    ]
+  },
+  {
+    "name": "Aabaydat",
+    "coordinates": [
+      35.7270152,
+      34.1641348
+    ]
+  },
+  {
+    "name": "Balat",
+    "coordinates": [
+      35.6680724,
+      34.1150293
+    ]
+  },
+  {
+    "name": "Kfar Kiddeh",
+    "coordinates": [
+      35.6524994,
+      34.2011963
+    ]
+  },
+  {
+    "name": "Aalmat Ech Chmaliyeh",
+    "coordinates": [
+      35.7782833,
+      34.1096821
+    ]
+  },
+  {
+    "name": "Aalmat Ej Jnoubiyeh",
+    "coordinates": [
+      35.7819297,
+      34.0999167
+    ]
+  },
+  {
+    "name": "Mechmech",
+    "coordinates": [
+      35.7808651,
+      34.1439604
+    ]
+  },
+  {
+    "name": "Hsoun",
+    "coordinates": [
+      35.7370434,
+      34.0923069
+    ]
+  },
+  {
+    "name": "Fidar",
+    "coordinates": [
+      35.6585786,
+      34.0984527
+    ]
+  },
+  {
+    "name": "Ferhet",
+    "coordinates": [
+      35.762289,
+      34.1003296
+    ]
+  },
+  {
+    "name": "Fatreh",
+    "coordinates": [
+      35.708629,
+      34.0871764
+    ]
+  },
+  {
+    "name": "Al-Majdal",
+    "coordinates": [
+      35.89891,
+      34.1070038
+    ]
+  },
+  {
+    "name": "Seraaita",
+    "coordinates": [
+      35.8661783,
+      34.0830366
+    ]
+  },
+  {
+    "name": "Souaneh",
+    "coordinates": [
+      35.7749202,
+      34.0933333
+    ]
+  },
+  {
+    "name": "Dmalsa",
+    "coordinates": [
+      35.6825008,
+      34.149441
+    ]
+  },
+  {
+    "name": "Kfar Chellan",
+    "coordinates": [
+      35.9849204,
+      34.4239431
+    ]
+  },
+  {
+    "name": "Al Qutayn",
+    "coordinates": [
+      36.0264571,
+      34.3921839
+    ]
+  },
+  {
+    "name": "Miriata",
+    "coordinates": [
+      35.928129,
+      34.4111749
+    ]
+  },
+  {
+    "name": "Beit Hassan",
+    "coordinates": [
+      35.9593308,
+      34.3852224
+    ]
+  },
+  {
+    "name": "Miziara",
+    "coordinates": [
+      35.9317002,
+      34.3322075
+    ]
+  },
+  {
+    "name": "Bchernata",
+    "coordinates": [
+      35.9865151,
+      34.3433355
+    ]
+  },
+  {
+    "name": "Baane",
+    "coordinates": [
+      35.9561993,
+      34.2764158
+    ]
+  },
+  {
+    "name": "Sakhra",
+    "coordinates": [
+      35.9205023,
+      34.3606036
+    ]
+  },
+  {
+    "name": "Hurata",
+    "coordinates": [
+      35.9327066,
+      34.1881374
+    ]
+  },
+  {
+    "name": "Beino",
+    "coordinates": [
+      36.1796194,
+      34.5371022
+    ]
+  },
+  {
+    "name": "Tourzaiya",
+    "coordinates": [
+      35.7590821,
+      34.1098811
+    ]
+  },
+  {
+    "name": "Mshane",
+    "coordinates": [
+      35.7512953,
+      34.0826346
+    ]
+  },
+  {
+    "name": "Qorqraiya",
+    "coordinates": [
+      35.8177884,
+      34.0733039
+    ]
+  },
+  {
+    "name": "Mghayreh",
+    "coordinates": [
+      35.8733746,
+      34.09772
+    ]
+  },
+  {
+    "name": "Janneh",
+    "coordinates": [
+      35.830253,
+      34.0806516
+    ]
+  },
+  {
+    "name": "Ain Jrain",
+    "coordinates": [
+      35.7618177,
+      34.085
+    ]
+  },
+  {
+    "name": "Kafr",
+    "coordinates": [
+      35.6987791,
+      34.1533036
+    ]
+  },
+  {
+    "name": "Mar Sarkis",
+    "coordinates": [
+      35.8564694,
+      34.0974848
+    ]
+  },
+  {
+    "name": "Mayfouq",
+    "coordinates": [
+      35.7783994,
+      34.1816447
+    ]
+  },
+  {
+    "name": "Saqi Richmaya",
+    "coordinates": [
+      35.7883778,
+      34.1587078
+    ]
+  },
+  {
+    "name": "Jaj",
+    "coordinates": [
+      35.8060308,
+      34.1642932
+    ]
+  },
+  {
+    "name": "Mrah El Sreij",
+    "coordinates": [
+      35.9946799,
+      34.4193133
+    ]
+  },
+  {
+    "name": "Zan",
+    "coordinates": [
+      35.7556438,
+      34.2239721
+    ]
+  },
+  {
+    "name": "Harbouna",
+    "coordinates": [
+      35.7465315,
+      34.2397009
+    ]
+  },
+  {
+    "name": "Surat",
+    "coordinates": [
+      35.7585068,
+      34.2363806
+    ]
+  },
+  {
+    "name": "Rashkida",
+    "coordinates": [
+      35.7154904,
+      34.2637569
+    ]
+  },
+  {
+    "name": "Kfar Hatna",
+    "coordinates": [
+      35.7463999,
+      34.2310693
+    ]
+  },
+  {
+    "name": "Aabdelli",
+    "coordinates": [
+      35.7216443,
+      34.2067961
+    ]
+  },
+  {
+    "name": "Smar Jbayl",
+    "coordinates": [
+      35.6865622,
+      34.2192243
+    ]
+  },
+  {
+    "name": "Jrabta",
+    "coordinates": [
+      35.7091096,
+      34.2018591
+    ]
+  },
+  {
+    "name": "Sghar",
+    "coordinates": [
+      35.695133,
+      34.2009771
+    ]
+  },
+  {
+    "name": "Rashana",
+    "coordinates": [
+      35.6739655,
+      34.2152032
+    ]
+  },
+  {
+    "name": "Ghouma",
+    "coordinates": [
+      35.6930424,
+      34.2141694
+    ]
+  },
+  {
+    "name": "Kouba",
+    "coordinates": [
+      35.6634637,
+      34.2717501
+    ]
+  },
+  {
+    "name": "Mrah Shdid",
+    "coordinates": [
+      35.6892483,
+      34.2258009
+    ]
+  },
+  {
+    "name": "Lehri",
+    "coordinates": [
+      35.7129971,
+      34.3055472
+    ]
+  },
+  {
+    "name": "Eddeh",
+    "coordinates": [
+      35.6916404,
+      34.2347742
+    ]
+  },
+  {
+    "name": "Aabrine",
+    "coordinates": [
+      35.7057228,
+      34.252762
+    ]
+  },
+  {
+    "name": "Kur",
+    "coordinates": [
+      35.7365826,
+      34.2381032
+    ]
+  },
+  {
+    "name": "Bijdarfil",
+    "coordinates": [
+      35.7162106,
+      34.2441082
+    ]
+  },
+  {
+    "name": "Kfar Hay",
+    "coordinates": [
+      35.7431939,
+      34.2495544
+    ]
+  },
+  {
+    "name": "Hadtoun",
+    "coordinates": [
+      35.7985525,
+      34.1945971
+    ]
+  },
+  {
+    "name": "Ftahat",
+    "coordinates": [
+      35.7600677,
+      34.2309157
+    ]
+  },
+  {
+    "name": "Aalali",
+    "coordinates": [
+      35.7726793,
+      34.2044457
+    ]
+  },
+  {
+    "name": "Jrane",
+    "coordinates": [
+      35.7061595,
+      34.2238664
+    ]
+  },
+  {
+    "name": "Kfar Shlaimane",
+    "coordinates": [
+      35.7753944,
+      34.231797
+    ]
+  },
+  {
+    "name": "Boqsmaiya",
+    "coordinates": [
+      35.7656352,
+      34.2511722
+    ]
+  },
+  {
+    "name": "Mar Mama",
+    "coordinates": [
+      35.7591353,
+      34.1882079
+    ]
+  },
+  {
+    "name": "Douq",
+    "coordinates": [
+      35.7469578,
+      34.1956242
+    ]
+  },
+  {
+    "name": "Chabtine",
+    "coordinates": [
+      35.7506266,
+      34.2114249
+    ]
+  },
+  {
+    "name": "Mediterranean Sea",
+    "coordinates": [
+      35.7247815,
+      34.2183664
+    ]
+  },
+  {
+    "name": "Theatre of Dougga",
+    "coordinates": [
+      35.7396037,
+      34.1863082
+    ]
+  },
+  {
+    "name": "Dahr Abi Yaghi",
+    "coordinates": [
+      35.7266753,
+      34.1900536
+    ]
+  },
+  {
+    "name": "ar-Ram",
+    "coordinates": [
+      35.7990689,
+      34.183856
+    ]
+  },
+  {
+    "name": "Hardine",
+    "coordinates": [
+      35.857964,
+      34.2351368
+    ]
+  },
+  {
+    "name": "Kfour El Aarbi",
+    "coordinates": [
+      35.8659391,
+      34.2239338
+    ]
+  },
+  {
+    "name": "Chikhane",
+    "coordinates": [
+      35.6571242,
+      34.1736096
+    ]
+  },
+  {
+    "name": "Beit Habbaq",
+    "coordinates": [
+      35.7068837,
+      34.163684
+    ]
+  },
+  {
+    "name": "Shamate",
+    "coordinates": [
+      35.6984212,
+      34.165669
+    ]
+  },
+  {
+    "name": "Kfar Baal",
+    "coordinates": [
+      35.7472011,
+      34.1117862
+    ]
+  },
+  {
+    "name": "Jlisseh",
+    "coordinates": [
+      35.6910188,
+      34.1160872
+    ]
+  },
+  {
+    "name": "Mazraat Es Siyad",
+    "coordinates": [
+      35.8612529,
+      34.1060843
+    ]
+  },
+  {
+    "name": "Ramoute",
+    "coordinates": [
+      35.7104546,
+      34.1674689
+    ]
+  },
+  {
+    "name": "Ain Kfaa",
+    "coordinates": [
+      35.695058,
+      34.1896389
+    ]
+  },
+  {
+    "name": "Bentael",
+    "coordinates": [
+      35.6926866,
+      34.1463177
+    ]
+  },
+  {
+    "name": "Hdayneh",
+    "coordinates": [
+      35.8684092,
+      34.0915242
+    ]
+  },
+  {
+    "name": "Bichtlida",
+    "coordinates": [
+      35.7234047,
+      34.1315836
+    ]
+  },
+  {
+    "name": "Fghal",
+    "coordinates": [
+      35.6776677,
+      34.2073121
+    ]
+  },
+  {
+    "name": "Mrah El Hbas",
+    "coordinates": [
+      35.4638452,
+      33.5487013
+    ]
+  },
+  {
+    "name": "Mazraat Ad Dahr",
+    "coordinates": [
+      35.515862,
+      33.59519
+    ]
+  },
+  {
+    "name": "At Tiri",
+    "coordinates": [
+      35.4028739,
+      33.1423067
+    ]
+  },
+  {
+    "name": "Wardaniyeh",
+    "coordinates": [
+      35.4344067,
+      33.6115733
+    ]
+  },
+  {
+    "name": "Kfar Zaina",
+    "coordinates": [
+      35.8804492,
+      34.3662231
+    ]
+  },
+  {
+    "name": "Machha",
+    "coordinates": [
+      36.1148277,
+      34.5386402
+    ]
+  },
+  {
+    "name": "Qusayr",
+    "coordinates": [
+      36.2388991,
+      34.6058319
+    ]
+  },
+  {
+    "name": "Rumah",
+    "coordinates": [
+      36.264037,
+      34.6202044
+    ]
+  },
+  {
+    "name": "Bakka",
+    "coordinates": [
+      35.9246327,
+      33.5925423
+    ]
+  },
+  {
+    "name": "Ain Arab",
+    "coordinates": [
+      35.8740852,
+      33.5763088
+    ]
+  },
+  {
+    "name": "Kfar Danis",
+    "coordinates": [
+      35.8521475,
+      33.5477838
+    ]
+  },
+  {
+    "name": "Kherbet Rouha",
+    "coordinates": [
+      35.8530816,
+      33.5725754
+    ]
+  },
+  {
+    "name": "Ar-Rafid",
+    "coordinates": [
+      35.8150814,
+      33.5723733
+    ]
+  },
+  {
+    "name": "Shihin",
+    "coordinates": [
+      35.2588714,
+      33.1276516
+    ]
+  },
+  {
+    "name": "Toura",
+    "coordinates": [
+      35.2970125,
+      33.2932087
+    ]
+  },
+  {
+    "name": "Maarakeh",
+    "coordinates": [
+      35.3104644,
+      33.2731662
+    ]
+  },
+  {
+    "name": "Borj Rahhal",
+    "coordinates": [
+      35.2798644,
+      33.3109467
+    ]
+  },
+  {
+    "name": "Deir Aames",
+    "coordinates": [
+      35.3377646,
+      33.1976643
+    ]
+  },
+  {
+    "name": "Majdal",
+    "coordinates": [
+      35.7945084,
+      34.2539088
+    ]
+  },
+  {
+    "name": "El Hania",
+    "coordinates": [
+      35.223133,
+      33.186152
+    ]
+  },
+  {
+    "name": "Barti",
+    "coordinates": [
+      35.4837291,
+      33.5203605
+    ]
+  },
+  {
+    "name": "Jarjouaa",
+    "coordinates": [
+      35.5166044,
+      33.4456121
+    ]
+  },
+  {
+    "name": "El‑Bourjain",
+    "coordinates": [
+      35.4841866,
+      33.657156
+    ]
+  },
+  {
+    "name": "Bqerzala",
+    "coordinates": [
+      36.0561199,
+      34.5100508
+    ]
+  },
+  {
+    "name": "Btebyat",
+    "coordinates": [
+      35.7066815,
+      33.8343161
+    ]
+  },
+  {
+    "name": "Deir El Harf",
+    "coordinates": [
+      35.687326,
+      33.8491166
+    ]
+  },
+  {
+    "name": "Wadi El Doum",
+    "coordinates": [
+      35.8129429,
+      33.7947347
+    ]
+  },
+  {
+    "name": "Fureidis",
+    "coordinates": [
+      35.6773782,
+      33.7109644
+    ]
+  },
+  {
+    "name": "Majdal Baana",
+    "coordinates": [
+      35.6716192,
+      33.7776188
+    ]
+  },
+  {
+    "name": "Shanay",
+    "coordinates": [
+      35.6595227,
+      33.7877069
+    ]
+  },
+  {
+    "name": "Bzebdine",
+    "coordinates": [
+      35.7338676,
+      33.8708016
+    ]
+  },
+  {
+    "name": "Deir Khouna",
+    "coordinates": [
+      35.6644878,
+      33.8317407
+    ]
+  },
+  {
+    "name": "Chouit",
+    "coordinates": [
+      35.6074091,
+      33.8298157
+    ]
+  },
+  {
+    "name": "Qala",
+    "coordinates": [
+      35.7270347,
+      33.8416445
+    ]
+  },
+  {
+    "name": "El Khraibe",
+    "coordinates": [
+      35.7143169,
+      33.8245325
+    ]
+  },
+  {
+    "name": "Louayzeh",
+    "coordinates": [
+      35.5654397,
+      33.8379522
+    ]
+  },
+  {
+    "name": "Al Fayyadiya",
+    "coordinates": [
+      35.5507912,
+      33.8482671
+    ]
+  },
+  {
+    "name": "Mirdasha",
+    "coordinates": [
+      35.5419885,
+      33.8230579
+    ]
+  },
+  {
+    "name": "Dulayba",
+    "coordinates": [
+      35.6879078,
+      33.8792966
+    ]
+  },
+  {
+    "name": "Butshay",
+    "coordinates": [
+      35.5441136,
+      33.8258757
+    ]
+  },
+  {
+    "name": "Aaraiya",
+    "coordinates": [
+      35.5893126,
+      33.8291148
+    ]
+  },
+  {
+    "name": "Baalchmay",
+    "coordinates": [
+      35.6445858,
+      33.8153353
+    ]
+  },
+  {
+    "name": "Ain Mouaffaq",
+    "coordinates": [
+      35.6516954,
+      33.822478
+    ]
+  },
+  {
+    "name": "Hlaliyeh Saida",
+    "coordinates": [
+      35.6370184,
+      33.8330194
+    ]
+  },
+  {
+    "name": "Jouret Arsoun",
+    "coordinates": [
+      35.7098604,
+      33.8511916
+    ]
+  },
+  {
+    "name": "Dahr El Aaqline",
+    "coordinates": [
+      35.4736903,
+      33.6809756
+    ]
+  },
+  {
+    "name": "Hmaileh",
+    "coordinates": [
+      35.4676559,
+      33.4488759
+    ]
+  },
+  {
+    "name": "Sarba",
+    "coordinates": [
+      35.4746137,
+      33.4669747
+    ]
+  },
+  {
+    "name": "Zefta",
+    "coordinates": [
+      35.401723,
+      33.4455407
+    ]
+  },
+  {
+    "name": "Bedias",
+    "coordinates": [
+      35.3001926,
+      33.3123314
+    ]
+  },
+  {
+    "name": "Ansar",
+    "coordinates": [
+      35.3552671,
+      33.3795518
+    ]
+  },
+  {
+    "name": "Ksar",
+    "coordinates": [
+      36.4404917,
+      34.4788613
+    ]
+  },
+  {
+    "name": "Rimhala",
+    "coordinates": [
+      35.5635949,
+      33.7418143
+    ]
+  },
+  {
+    "name": "Ain Trez",
+    "coordinates": [
+      35.5831262,
+      33.7348352
+    ]
+  },
+  {
+    "name": "Batloun",
+    "coordinates": [
+      35.6399894,
+      33.7871964
+    ]
+  },
+  {
+    "name": "Keyfoun",
+    "coordinates": [
+      35.5594447,
+      33.7784558
+    ]
+  },
+  {
+    "name": "Deir Qoubel",
+    "coordinates": [
+      35.5144572,
+      33.7936434
+    ]
+  },
+  {
+    "name": "Blaybel",
+    "coordinates": [
+      35.5509189,
+      33.8084049
+    ]
+  },
+  {
+    "name": "Houmal",
+    "coordinates": [
+      35.5581118,
+      33.8105057
+    ]
+  },
+  {
+    "name": "Bkhichtay",
+    "coordinates": [
+      35.62189,
+      33.7974375
+    ]
+  },
+  {
+    "name": "Sirhmoul",
+    "coordinates": [
+      35.5309374,
+      33.7712275
+    ]
+  },
+  {
+    "name": "Bsatine",
+    "coordinates": [
+      35.5263996,
+      33.7554835
+    ]
+  },
+  {
+    "name": "Ain Ksour",
+    "coordinates": [
+      35.5334664,
+      33.747967
+    ]
+  },
+  {
+    "name": "Qanat Bakish",
+    "coordinates": [
+      35.8200002,
+      33.9625829
+    ]
+  },
+  {
+    "name": "Darine",
+    "coordinates": [
+      36.1101923,
+      34.6049278
+    ]
+  },
+  {
+    "name": "Saadine",
+    "coordinates": [
+      36.0930404,
+      34.5969121
+    ]
+  },
+  {
+    "name": "Srar",
+    "coordinates": [
+      36.1324217,
+      34.615302
+    ]
+  },
+  {
+    "name": "Daghla",
+    "coordinates": [
+      36.2093983,
+      34.5796197
+    ]
+  },
+  {
+    "name": "Kafr Nun",
+    "coordinates": [
+      36.2534843,
+      34.6244585
+    ]
+  },
+  {
+    "name": "Hrar",
+    "coordinates": [
+      36.1221802,
+      34.4571767
+    ]
+  },
+  {
+    "name": "Majdala",
+    "coordinates": [
+      36.0367433,
+      34.4982436
+    ]
+  },
+  {
+    "name": "Karm Zabdin",
+    "coordinates": [
+      36.3576269,
+      34.6188466
+    ]
+  },
+  {
+    "name": "Aydamun",
+    "coordinates": [
+      36.2860096,
+      34.5986374
+    ]
+  },
+  {
+    "name": "El Kantara",
+    "coordinates": [
+      36.0701179,
+      34.5183939
+    ]
+  },
+  {
+    "name": "Mazraat Baldeh",
+    "coordinates": [
+      36.1433489,
+      34.5624019
+    ]
+  },
+  {
+    "name": "Aadbil",
+    "coordinates": [
+      36.0966111,
+      34.5348503
+    ]
+  },
+  {
+    "name": "Hayzouq",
+    "coordinates": [
+      36.1312552,
+      34.5492642
+    ]
+  },
+  {
+    "name": "Nurat at-Tahta",
+    "coordinates": [
+      36.185501,
+      34.626581
+    ]
+  },
+  {
+    "name": "Kawashra",
+    "coordinates": [
+      36.2056601,
+      34.6118886
+    ]
+  },
+  {
+    "name": "Nurat Al Fauqa",
+    "coordinates": [
+      36.185203,
+      34.6204272
+    ]
+  },
+  {
+    "name": "Fureidis",
+    "coordinates": [
+      36.2284634,
+      34.6141906
+    ]
+  },
+  {
+    "name": "Jdeidet El Qaitaa",
+    "coordinates": [
+      36.0111477,
+      34.4645009
+    ]
+  },
+  {
+    "name": "Mqayteaa",
+    "coordinates": [
+      35.9956759,
+      34.5579809
+    ]
+  },
+  {
+    "name": "Massaaoudiyeh",
+    "coordinates": [
+      36.0483197,
+      34.6054298
+    ]
+  },
+  {
+    "name": "Tall Humayra",
+    "coordinates": [
+      36.0721299,
+      34.6262502
+    ]
+  },
+  {
+    "name": "Al Abbudiyya",
+    "coordinates": [
+      36.117732,
+      34.6364359
+    ]
+  },
+  {
+    "name": "Koueikhat",
+    "coordinates": [
+      36.0900638,
+      34.5751307
+    ]
+  },
+  {
+    "name": "Kroum Aarab",
+    "coordinates": [
+      36.092882,
+      34.5546819
+    ]
+  },
+  {
+    "name": "Aarqa",
+    "coordinates": [
+      36.0371463,
+      34.5303889
+    ]
+  },
+  {
+    "name": "Mar Touma",
+    "coordinates": [
+      36.0277711,
+      34.5114251
+    ]
+  },
+  {
+    "name": "Sayssouq",
+    "coordinates": [
+      36.0522845,
+      34.4895251
+    ]
+  },
+  {
+    "name": "Berqayel",
+    "coordinates": [
+      36.0329149,
+      34.476767
+    ]
+  },
+  {
+    "name": "Rihaniyeh",
+    "coordinates": [
+      35.9773985,
+      34.4920003
+    ]
+  },
+  {
+    "name": "`Arma'",
+    "coordinates": [
+      36.1622004,
+      34.6297341
+    ]
+  },
+  {
+    "name": "Qochloq",
+    "coordinates": [
+      36.1551,
+      34.6175702
+    ]
+  },
+  {
+    "name": "Zouq El Hbalsa",
+    "coordinates": [
+      36.0368212,
+      34.5171569
+    ]
+  },
+  {
+    "name": "Zouq Haddara",
+    "coordinates": [
+      36.0301988,
+      34.5155221
+    ]
+  },
+  {
+    "name": "Zouq El Moqachrine",
+    "coordinates": [
+      36.0287111,
+      34.519725
+    ]
+  },
+  {
+    "name": "Haytla",
+    "coordinates": [
+      36.1340208,
+      34.601986
+    ]
+  },
+  {
+    "name": "Baghdadi",
+    "coordinates": [
+      36.1875334,
+      34.6024968
+    ]
+  },
+  {
+    "name": "Ammatour",
+    "coordinates": [
+      35.6083217,
+      33.6427692
+    ]
+  },
+  {
+    "name": "Marj Al Samah",
+    "coordinates": [
+      35.7953668,
+      33.5067272
+    ]
+  },
+  {
+    "name": "Jbal El Botm",
+    "coordinates": [
+      35.291053,
+      33.1765919
+    ]
+  },
+  {
+    "name": "Tayr Falsay",
+    "coordinates": [
+      35.3459948,
+      33.3088321
+    ]
+  },
+  {
+    "name": "Qlaileh",
+    "coordinates": [
+      35.2294152,
+      33.1964091
+    ]
+  },
+  {
+    "name": "Barish",
+    "coordinates": [
+      35.3506735,
+      33.2740228
+    ]
+  },
+  {
+    "name": "Majdal Zun",
+    "coordinates": [
+      35.2260287,
+      33.1503227
+    ]
+  },
+  {
+    "name": "Chehabiyeh",
+    "coordinates": [
+      35.3830695,
+      33.2433333
+    ]
+  },
+  {
+    "name": "Shabriha",
+    "coordinates": [
+      35.2319902,
+      33.2921017
+    ]
+  },
+  {
+    "name": "Arzoun",
+    "coordinates": [
+      35.3778814,
+      33.2805986
+    ]
+  },
+  {
+    "name": "Al Mansuri",
+    "coordinates": [
+      35.2110878,
+      33.1736531
+    ]
+  },
+  {
+    "name": "Yanuach",
+    "coordinates": [
+      35.304319,
+      33.2596416
+    ]
+  },
+  {
+    "name": "Jouaiya",
+    "coordinates": [
+      35.3378121,
+      33.2376779
+    ]
+  },
+  {
+    "name": "Maaroub",
+    "coordinates": [
+      35.3467306,
+      33.2843009
+    ]
+  },
+  {
+    "name": "Ain Abou Abdallah",
+    "coordinates": [
+      35.2586144,
+      33.315624
+    ]
+  },
+  {
+    "name": "Al Abbasiyah",
+    "coordinates": [
+      35.2830699,
+      33.2971048
+    ]
+  },
+  {
+    "name": "Mahrouna",
+    "coordinates": [
+      35.3426715,
+      33.2187125
+    ]
+  },
+  {
+    "name": "Mazraat El Mechref",
+    "coordinates": [
+      35.3360583,
+      33.209287
+    ]
+  },
+  {
+    "name": "Al-Bayyad",
+    "coordinates": [
+      35.3265168,
+      33.2053492
+    ]
+  },
+  {
+    "name": "Recheknanay",
+    "coordinates": [
+      35.3222825,
+      33.1893448
+    ]
+  },
+  {
+    "name": "Saddiqine",
+    "coordinates": [
+      35.3092076,
+      33.1886984
+    ]
+  },
+  {
+    "name": "Aalma Ech-Chaab",
+    "coordinates": [
+      35.1785394,
+      33.1040468
+    ]
+  },
+  {
+    "name": "Ain Baal",
+    "coordinates": [
+      35.2663966,
+      33.2329637
+    ]
+  },
+  {
+    "name": "Baflay",
+    "coordinates": [
+      35.3656431,
+      33.2631735
+    ]
+  },
+  {
+    "name": "Batoulay",
+    "coordinates": [
+      35.2573463,
+      33.2250197
+    ]
+  },
+  {
+    "name": "Derdghaya",
+    "coordinates": [
+      35.3702877,
+      33.2801891
+    ]
+  },
+  {
+    "name": "Deir Kifa",
+    "coordinates": [
+      35.398605,
+      33.2572715
+    ]
+  },
+  {
+    "name": "Taalbaiya",
+    "coordinates": [
+      35.8676904,
+      33.8172909
+    ]
+  },
+  {
+    "name": "Hamat",
+    "coordinates": [
+      35.6921537,
+      34.2848097
+    ]
+  },
+  {
+    "name": "Ras Nhach",
+    "coordinates": [
+      35.7200257,
+      34.2807176
+    ]
+  },
+  {
+    "name": "Bostan",
+    "coordinates": [
+      35.2547904,
+      33.1009901
+    ]
+  },
+  {
+    "name": "Shaaitiyeh",
+    "coordinates": [
+      35.2648422,
+      33.1962704
+    ]
+  },
+  {
+    "name": "Deir Qanoun El Ain",
+    "coordinates": [
+      35.2434238,
+      33.2222248
+    ]
+  },
+  {
+    "name": "Tayr Debba",
+    "coordinates": [
+      35.277221,
+      33.2740834
+    ]
+  },
+  {
+    "name": "Shehour",
+    "coordinates": [
+      35.3699452,
+      33.2989197
+    ]
+  },
+  {
+    "name": "Srifa",
+    "coordinates": [
+      35.3992192,
+      33.2825105
+    ]
+  },
+  {
+    "name": "Naffakhiyeh",
+    "coordinates": [
+      35.3865354,
+      33.270975
+    ]
+  },
+  {
+    "name": "Majdel",
+    "coordinates": [
+      35.3589702,
+      33.2286247
+    ]
+  },
+  {
+    "name": "Burj Al Shamali",
+    "coordinates": [
+      35.2368296,
+      33.2615583
+    ]
+  },
+  {
+    "name": "Deir Qanoun En Nahr",
+    "coordinates": [
+      35.3112304,
+      33.2992997
+    ]
+  },
+  {
+    "name": "Jennata",
+    "coordinates": [
+      35.3202126,
+      33.2860677
+    ]
+  },
+  {
+    "name": "Al Jobin",
+    "coordinates": [
+      35.2352942,
+      33.1221372
+    ]
+  },
+  {
+    "name": "Tayr Harfa",
+    "coordinates": [
+      35.2191307,
+      33.1266862
+    ]
+  },
+  {
+    "name": "Rashaf",
+    "coordinates": [
+      35.3621597,
+      33.143044
+    ]
+  },
+  {
+    "name": "Debl",
+    "coordinates": [
+      35.3657294,
+      33.1215262
+    ]
+  },
+  {
+    "name": "Bayt Lif",
+    "coordinates": [
+      35.332982,
+      33.1342547
+    ]
+  },
+  {
+    "name": "Umm Tuta",
+    "coordinates": [
+      35.2550238,
+      33.1126914
+    ]
+  },
+  {
+    "name": "Mazraat Ez-Zalloutiyeh",
+    "coordinates": [
+      35.2466957,
+      33.1116597
+    ]
+  },
+  {
+    "name": "Ras el Masri",
+    "coordinates": [
+      35.1716986,
+      33.1139341
+    ]
+  },
+  {
+    "name": "Levona",
+    "coordinates": [
+      35.1486833,
+      33.0933145
+    ]
+  },
+  {
+    "name": "Ash-Shoumra",
+    "coordinates": [
+      35.142372,
+      33.1191639
+    ]
+  },
+  {
+    "name": "Al Matmura",
+    "coordinates": [
+      35.2174777,
+      33.1076106
+    ]
+  },
+  {
+    "name": "Jijim",
+    "coordinates": [
+      35.1930378,
+      33.123234
+    ]
+  },
+  {
+    "name": "Al-Bayyad",
+    "coordinates": [
+      35.2175495,
+      33.129922
+    ]
+  },
+  {
+    "name": "Mazraat Dayr Hanna",
+    "coordinates": [
+      35.1784678,
+      33.1585134
+    ]
+  },
+  {
+    "name": "Mazraat Umm ar-Rubb",
+    "coordinates": [
+      35.1732568,
+      33.14207
+    ]
+  },
+  {
+    "name": "Iskandarouna",
+    "coordinates": [
+      35.1724367,
+      33.1524913
+    ]
+  },
+  {
+    "name": "Bayadha",
+    "coordinates": [
+      35.1817422,
+      33.1625932
+    ]
+  },
+  {
+    "name": "Khirbat Qanafar",
+    "coordinates": [
+      35.7192692,
+      33.6390912
+    ]
+  },
+  {
+    "name": "Qanafez",
+    "coordinates": [
+      36.4071151,
+      34.4865236
+    ]
+  },
+  {
+    "name": "Sharbine",
+    "coordinates": [
+      36.3595789,
+      34.4583724
+    ]
+  },
+  {
+    "name": "Kouakh",
+    "coordinates": [
+      36.3906137,
+      34.4670804
+    ]
+  },
+  {
+    "name": "Bostan",
+    "coordinates": [
+      36.3265258,
+      34.5090703
+    ]
+  },
+  {
+    "name": "Humayrah",
+    "coordinates": [
+      36.3299943,
+      34.4962776
+    ]
+  },
+  {
+    "name": "Jouar El Hachich",
+    "coordinates": [
+      36.3261201,
+      34.4866874
+    ]
+  },
+  {
+    "name": "Hurayqah",
+    "coordinates": [
+      36.3789753,
+      34.4882072
+    ]
+  },
+  {
+    "name": "Fissane",
+    "coordinates": [
+      36.3471115,
+      34.4753585
+    ]
+  },
+  {
+    "name": "Mrah El Ain",
+    "coordinates": [
+      36.3359679,
+      34.4706871
+    ]
+  },
+  {
+    "name": "Aabdeh",
+    "coordinates": [
+      35.9724488,
+      34.5126756
+    ]
+  },
+  {
+    "name": "Beit Ayoub",
+    "coordinates": [
+      36.1597168,
+      34.472866
+    ]
+  },
+  {
+    "name": "Qoubber Chamra",
+    "coordinates": [
+      36.0063925,
+      34.5432959
+    ]
+  },
+  {
+    "name": "Sammouniyeh",
+    "coordinates": [
+      36.0496423,
+      34.5739962
+    ]
+  },
+  {
+    "name": "Al Qurayyat",
+    "coordinates": [
+      36.1538644,
+      34.4807691
+    ]
+  },
+  {
+    "name": "Rahbeh",
+    "coordinates": [
+      36.14671,
+      34.5050703
+    ]
+  },
+  {
+    "name": "Mechmech",
+    "coordinates": [
+      36.1708814,
+      34.471321
+    ]
+  },
+  {
+    "name": "Fnaydeq",
+    "coordinates": [
+      36.1830494,
+      34.475711
+    ]
+  },
+  {
+    "name": "Sun Yat-sen University (Guangzhou South Campus)",
+    "coordinates": [
+      36.1970058,
+      34.5348542
+    ]
+  },
+  {
+    "name": "Ain Yaaqoub",
+    "coordinates": [
+      36.1969322,
+      34.5222859
+    ]
+  },
+  {
+    "name": "Bezbina",
+    "coordinates": [
+      36.1961602,
+      34.5163702
+    ]
+  },
+  {
+    "name": "Kfar Sir",
+    "coordinates": [
+      35.3999629,
+      33.3259445
+    ]
+  },
+  {
+    "name": "Shahim",
+    "coordinates": [
+      35.4845993,
+      33.6241914
+    ]
+  },
+  {
+    "name": "Mazboud",
+    "coordinates": [
+      35.4825035,
+      33.6088808
+    ]
+  },
+  {
+    "name": "Deir Aammar",
+    "coordinates": [
+      35.8993904,
+      34.4619716
+    ]
+  },
+  {
+    "name": "Hilane",
+    "coordinates": [
+      35.9586382,
+      34.4268946
+    ]
+  },
+  {
+    "name": "Terbol",
+    "coordinates": [
+      35.943414,
+      34.4477329
+    ]
+  },
+  {
+    "name": "Markabta",
+    "coordinates": [
+      35.9661698,
+      34.4531563
+    ]
+  },
+  {
+    "name": "Beit Aaoukar",
+    "coordinates": [
+      35.9168386,
+      34.4329298
+    ]
+  },
+  {
+    "name": "Sir Ed Danniyeh",
+    "coordinates": [
+      36.027292,
+      34.3842283
+    ]
+  },
+  {
+    "name": "Asnoun",
+    "coordinates": [
+      35.8876522,
+      34.3870534
+    ]
+  },
+  {
+    "name": "Ardeh",
+    "coordinates": [
+      35.9149186,
+      34.4085869
+    ]
+  },
+  {
+    "name": "Kfar Dlaqous",
+    "coordinates": [
+      35.9055039,
+      34.392701
+    ]
+  },
+  {
+    "name": "Haret El Faouar",
+    "coordinates": [
+      35.8880609,
+      34.4323197
+    ]
+  },
+  {
+    "name": "Aachach",
+    "coordinates": [
+      35.9345985,
+      34.4119324
+    ]
+  },
+  {
+    "name": "Al-Qaderiye",
+    "coordinates": [
+      35.9239841,
+      34.4138678
+    ]
+  },
+  {
+    "name": "Bsebaal",
+    "coordinates": [
+      35.875987,
+      34.3531384
+    ]
+  },
+  {
+    "name": "Kfar Yachit",
+    "coordinates": [
+      35.8939183,
+      34.346637
+    ]
+  },
+  {
+    "name": "Kfar Sghab",
+    "coordinates": [
+      35.9037674,
+      34.3382258
+    ]
+  },
+  {
+    "name": "Aarjes",
+    "coordinates": [
+      35.8801781,
+      34.3300025
+    ]
+  },
+  {
+    "name": "Bneshaai",
+    "coordinates": [
+      35.8950413,
+      34.3316561
+    ]
+  },
+  {
+    "name": "Sebaal",
+    "coordinates": [
+      35.9085227,
+      34.3118266
+    ]
+  },
+  {
+    "name": "Aitou",
+    "coordinates": [
+      35.9212418,
+      34.307335
+    ]
+  },
+  {
+    "name": "Aarbet Qouzhaiya",
+    "coordinates": [
+      35.9277167,
+      34.2929515
+    ]
+  },
+  {
+    "name": "Aslout",
+    "coordinates": [
+      35.9620084,
+      34.3254177
+    ]
+  },
+  {
+    "name": "Seraal",
+    "coordinates": [
+      35.9119913,
+      34.2906486
+    ]
+  },
+  {
+    "name": "Mazraat En Nahr",
+    "coordinates": [
+      35.9172553,
+      34.2841096
+    ]
+  },
+  {
+    "name": "Kfar Haoura",
+    "coordinates": [
+      35.8691352,
+      34.3729293
+    ]
+  },
+  {
+    "name": "Beshnin",
+    "coordinates": [
+      35.8595121,
+      34.3486436
+    ]
+  },
+  {
+    "name": "Kfar Chakhna",
+    "coordinates": [
+      35.8648589,
+      34.3633772
+    ]
+  },
+  {
+    "name": "Kfar Hata",
+    "coordinates": [
+      35.9016754,
+      34.3814593
+    ]
+  },
+  {
+    "name": "Iaal",
+    "coordinates": [
+      35.9137148,
+      34.3587081
+    ]
+  },
+  {
+    "name": "Majdaliya",
+    "coordinates": [
+      35.8676994,
+      34.4143167
+    ]
+  },
+  {
+    "name": "Kafraya",
+    "coordinates": [
+      35.9599718,
+      34.4475048
+    ]
+  },
+  {
+    "name": "Ejbaa",
+    "coordinates": [
+      35.9420875,
+      34.3093248
+    ]
+  },
+  {
+    "name": "Beyt-e Obeyd",
+    "coordinates": [
+      35.9212356,
+      34.4303863
+    ]
+  },
+  {
+    "name": "Rachaaine",
+    "coordinates": [
+      35.9210524,
+      34.3961298
+    ]
+  },
+  {
+    "name": "Harf Miziara",
+    "coordinates": [
+      35.9423266,
+      34.33291
+    ]
+  },
+  {
+    "name": "Hmaiss",
+    "coordinates": [
+      35.9350676,
+      34.3299405
+    ]
+  },
+  {
+    "name": "Mazraat Et Teffah",
+    "coordinates": [
+      35.9494276,
+      34.3215663
+    ]
+  },
+  {
+    "name": "Damour",
+    "coordinates": [
+      35.455482,
+      33.7307565
+    ]
+  },
+  {
+    "name": "Buhairet Toula",
+    "coordinates": [
+      35.9690207,
+      34.3238033
+    ]
+  },
+  {
+    "name": "Souagui",
+    "coordinates": [
+      36.0092118,
+      34.329434
+    ]
+  },
+  {
+    "name": "Tula",
+    "coordinates": [
+      35.9635515,
+      34.3165739
+    ]
+  },
+  {
+    "name": "Ayn Jarfa",
+    "coordinates": [
+      35.6854279,
+      33.3840943
+    ]
+  },
+  {
+    "name": "Shir Humayrin",
+    "coordinates": [
+      36.1167262,
+      34.6190529
+    ]
+  },
+  {
+    "name": "Bakhaoun",
+    "coordinates": [
+      36.0128518,
+      34.4091883
+    ]
+  },
+  {
+    "name": "Aaimar",
+    "coordinates": [
+      35.9661888,
+      34.3479581
+    ]
+  },
+  {
+    "name": "Draira",
+    "coordinates": [
+      35.9942999,
+      34.3602359
+    ]
+  },
+  {
+    "name": "Nfayseh",
+    "coordinates": [
+      36.0858643,
+      34.5476265
+    ]
+  },
+  {
+    "name": "Cheikh Mohammad",
+    "coordinates": [
+      36.0842488,
+      34.5505256
+    ]
+  },
+  {
+    "name": "Nakhleh",
+    "coordinates": [
+      35.8271235,
+      34.3653321
+    ]
+  },
+  {
+    "name": "Batroumine",
+    "coordinates": [
+      35.8106243,
+      34.3658285
+    ]
+  },
+  {
+    "name": "Bechmizzine",
+    "coordinates": [
+      35.7960528,
+      34.3200499
+    ]
+  },
+  {
+    "name": "Btouratij",
+    "coordinates": [
+      35.8390246,
+      34.3615819
+    ]
+  },
+  {
+    "name": "As Siyaha",
+    "coordinates": [
+      35.2091218,
+      33.1794808
+    ]
+  },
+  {
+    "name": "Ma'shuq",
+    "coordinates": [
+      35.224205,
+      33.267075
+    ]
+  },
+  {
+    "name": "Kfour",
+    "coordinates": [
+      35.4517936,
+      33.3983237
+    ]
+  },
+  {
+    "name": "Toul",
+    "coordinates": [
+      35.4445962,
+      33.3895063
+    ]
+  },
+  {
+    "name": "Zabdin",
+    "coordinates": [
+      35.4620874,
+      33.3765834
+    ]
+  },
+  {
+    "name": "Shoukine",
+    "coordinates": [
+      35.4621667,
+      33.3529729
+    ]
+  },
+  {
+    "name": "Jibshit",
+    "coordinates": [
+      35.4276104,
+      33.364832
+    ]
+  },
+  {
+    "name": "Ad-Deweir",
+    "coordinates": [
+      35.419919,
+      33.3880921
+    ]
+  },
+  {
+    "name": "Beit Shama",
+    "coordinates": [
+      36.0281194,
+      33.9216471
+    ]
+  },
+  {
+    "name": "Tal El Akhdar",
+    "coordinates": [
+      35.8264439,
+      33.7342751
+    ]
+  },
+  {
+    "name": "Tall Znoub",
+    "coordinates": [
+      35.7786676,
+      33.6618174
+    ]
+  },
+  {
+    "name": "Dayr Tahnish",
+    "coordinates": [
+      35.7586834,
+      33.7012962
+    ]
+  },
+  {
+    "name": "Touline",
+    "coordinates": [
+      35.4434689,
+      33.2481955
+    ]
+  },
+  {
+    "name": "Touayri",
+    "coordinates": [
+      35.4229972,
+      33.2736566
+    ]
+  },
+  {
+    "name": "Qabrikha",
+    "coordinates": [
+      35.4633638,
+      33.2463365
+    ]
+  },
+  {
+    "name": "Shmestar",
+    "coordinates": [
+      36.0171075,
+      33.9650871
+    ]
+  },
+  {
+    "name": "Albireh",
+    "coordinates": [
+      35.8198835,
+      33.5847254
+    ]
+  },
+  {
+    "name": "Yohmor",
+    "coordinates": [
+      35.672858,
+      33.4867517
+    ]
+  },
+  {
+    "name": "Libbaya",
+    "coordinates": [
+      35.7234029,
+      33.4813909
+    ]
+  },
+  {
+    "name": "Mazraat Deir El Aachayer",
+    "coordinates": [
+      36.0099025,
+      33.5767009
+    ]
+  },
+  {
+    "name": "Hilwa",
+    "coordinates": [
+      35.997959,
+      33.6109438
+    ]
+  },
+  {
+    "name": "Morh el Ouaarat",
+    "coordinates": [
+      36.0213831,
+      33.6002709
+    ]
+  },
+  {
+    "name": "Yanta",
+    "coordinates": [
+      35.9447961,
+      33.6041294
+    ]
+  },
+  {
+    "name": "Dahr El Baidar",
+    "coordinates": [
+      35.7660787,
+      33.810893
+    ]
+  },
+  {
+    "name": "Borj El Yahoudiyeh",
+    "coordinates": [
+      35.9128539,
+      34.4550689
+    ]
+  },
+  {
+    "name": "Bahsas",
+    "coordinates": [
+      35.8256553,
+      34.4169066
+    ]
+  },
+  {
+    "name": "Kniseh",
+    "coordinates": [
+      35.263242,
+      33.2056045
+    ]
+  },
+  {
+    "name": "Aaichiyeh",
+    "coordinates": [
+      35.5564358,
+      33.4074135
+    ]
+  },
+  {
+    "name": "Ain Dara",
+    "coordinates": [
+      35.7247356,
+      33.7807352
+    ]
+  },
+  {
+    "name": "Shamlikh",
+    "coordinates": [
+      35.7063269,
+      33.7823912
+    ]
+  },
+  {
+    "name": "Toueit Ain Dara",
+    "coordinates": [
+      35.7241526,
+      33.7919548
+    ]
+  },
+  {
+    "name": "Kartaboun",
+    "coordinates": [
+      35.6525574,
+      34.109003
+    ]
+  },
+  {
+    "name": "Btekhnay",
+    "coordinates": [
+      35.7189796,
+      33.8413595
+    ]
+  },
+  {
+    "name": "Bathaniyeh",
+    "coordinates": [
+      35.7089797,
+      33.4211306
+    ]
+  },
+  {
+    "name": "Mimes",
+    "coordinates": [
+      35.7135525,
+      33.419412
+    ]
+  },
+  {
+    "name": "Ain Tanta",
+    "coordinates": [
+      35.7271887,
+      33.4127302
+    ]
+  },
+  {
+    "name": "Khalwat",
+    "coordinates": [
+      35.7386047,
+      33.4175924
+    ]
+  },
+  {
+    "name": "Al Kufayr",
+    "coordinates": [
+      35.7393653,
+      33.430136
+    ]
+  },
+  {
+    "name": "Ain Aata",
+    "coordinates": [
+      35.7789321,
+      33.4361761
+    ]
+  },
+  {
+    "name": "Marj az-Zuhur",
+    "coordinates": [
+      35.7472867,
+      33.4692667
+    ]
+  },
+  {
+    "name": "Haouch El Qenaabeh",
+    "coordinates": [
+      35.7547892,
+      33.4768963
+    ]
+  },
+  {
+    "name": "Mazraat Jaafar",
+    "coordinates": [
+      35.7704477,
+      33.4698296
+    ]
+  },
+  {
+    "name": "Ain Hirsha",
+    "coordinates": [
+      35.782803,
+      33.4562143
+    ]
+  },
+  {
+    "name": "Qennabet",
+    "coordinates": [
+      35.7714756,
+      33.4802602
+    ]
+  },
+  {
+    "name": "El Hammadia",
+    "coordinates": [
+      35.2427556,
+      33.2882342
+    ]
+  },
+  {
+    "name": "Hallousiyyeh",
+    "coordinates": [
+      35.327872,
+      33.3057829
+    ]
+  },
+  {
+    "name": "Kfarhamam",
+    "coordinates": [
+      35.677966,
+      33.3431727
+    ]
+  },
+  {
+    "name": "Rachaya Al Foukhar",
+    "coordinates": [
+      35.6674818,
+      33.3541728
+    ]
+  },
+  {
+    "name": "Kfar Chouba",
+    "coordinates": [
+      35.6927339,
+      33.3276656
+    ]
+  },
+  {
+    "name": "Mazraat El Salamia",
+    "coordinates": [
+      35.661932,
+      33.3261406
+    ]
+  },
+  {
+    "name": "Halta",
+    "coordinates": [
+      35.6632289,
+      33.3141477
+    ]
+  },
+  {
+    "name": "Abou Qamha",
+    "coordinates": [
+      35.6624228,
+      33.3824818
+    ]
+  },
+  {
+    "name": "Khalwat El Biyada",
+    "coordinates": [
+      35.6794136,
+      33.3865056
+    ]
+  },
+  {
+    "name": "Qala",
+    "coordinates": [
+      35.6640484,
+      33.3026351
+    ]
+  },
+  {
+    "name": "Al Mari",
+    "coordinates": [
+      35.6417397,
+      33.3205142
+    ]
+  },
+  {
+    "name": "Dehayrjate",
+    "coordinates": [
+      35.654607,
+      33.3094816
+    ]
+  },
+  {
+    "name": "El Khraibe",
+    "coordinates": [
+      35.644718,
+      33.3387029
+    ]
+  },
+  {
+    "name": "Majidiyeh",
+    "coordinates": [
+      35.6576115,
+      33.284315
+    ]
+  },
+  {
+    "name": "Ain Arab",
+    "coordinates": [
+      35.6226769,
+      33.2965997
+    ]
+  },
+  {
+    "name": "Slaiyeb",
+    "coordinates": [
+      35.6309738,
+      33.2931975
+    ]
+  },
+  {
+    "name": "Aamra",
+    "coordinates": [
+      35.5968229,
+      33.2721014
+    ]
+  },
+  {
+    "name": "Aarab El Louaizeh",
+    "coordinates": [
+      35.614619,
+      33.273997
+    ]
+  },
+  {
+    "name": "Tell Znoub ej Jdide",
+    "coordinates": [
+      35.7662564,
+      33.6725228
+    ]
+  },
+  {
+    "name": "Jisr Al Qadi",
+    "coordinates": [
+      35.5630995,
+      33.7274637
+    ]
+  },
+  {
+    "name": "Qabr Chamoun",
+    "coordinates": [
+      35.5420837,
+      33.7542893
+    ]
+  },
+  {
+    "name": "Jahliyeh",
+    "coordinates": [
+      35.5140425,
+      33.6669938
+    ]
+  },
+  {
+    "name": "Deir Koucheh",
+    "coordinates": [
+      35.5645926,
+      33.7171715
+    ]
+  },
+  {
+    "name": "Dfoun",
+    "coordinates": [
+      35.5585194,
+      33.7479752
+    ]
+  },
+  {
+    "name": "Btater",
+    "coordinates": [
+      35.6332015,
+      33.7694911
+    ]
+  },
+  {
+    "name": "Shartoun",
+    "coordinates": [
+      35.5833957,
+      33.7445352
+    ]
+  },
+  {
+    "name": "Bchetfine",
+    "coordinates": [
+      35.5542708,
+      33.7112099
+    ]
+  },
+  {
+    "name": "Harbata",
+    "coordinates": [
+      36.2671137,
+      34.2064963
+    ]
+  },
+  {
+    "name": "Zouk Bhanine",
+    "coordinates": [
+      35.9578872,
+      34.4960349
+    ]
+  },
+  {
+    "name": "Ammiq",
+    "coordinates": [
+      35.7731769,
+      33.7133921
+    ]
+  },
+  {
+    "name": "Bourghos",
+    "coordinates": [
+      35.635741,
+      33.4081128
+    ]
+  },
+  {
+    "name": "Siret Hana",
+    "coordinates": [
+      36.0052147,
+      34.0261566
+    ]
+  },
+  {
+    "name": "Beit Mchik",
+    "coordinates": [
+      36.0280651,
+      34.0438551
+    ]
+  },
+  {
+    "name": "Boudai",
+    "coordinates": [
+      36.0631317,
+      34.0617859
+    ]
+  },
+  {
+    "name": "Dlafy",
+    "coordinates": [
+      35.6458702,
+      33.4298889
+    ]
+  },
+  {
+    "name": "Kawkaba",
+    "coordinates": [
+      35.6422939,
+      33.3974249
+    ]
+  },
+  {
+    "name": "Arnoun",
+    "coordinates": [
+      35.5254346,
+      33.3293581
+    ]
+  },
+  {
+    "name": "Balat",
+    "coordinates": [
+      35.6003068,
+      33.3841125
+    ]
+  },
+  {
+    "name": "Al Yammunah",
+    "coordinates": [
+      36.0291588,
+      34.129755
+    ]
+  },
+  {
+    "name": "Qabaait",
+    "coordinates": [
+      36.0967315,
+      34.449627
+    ]
+  },
+  {
+    "name": "Khalsah",
+    "coordinates": [
+      36.3124336,
+      34.6331877
+    ]
+  },
+  {
+    "name": "Al-Majdal",
+    "coordinates": [
+      36.2163365,
+      34.5716586
+    ]
+  },
+  {
+    "name": "Masla",
+    "coordinates": [
+      36.1600101,
+      34.5909344
+    ]
+  },
+  {
+    "name": "Mresti",
+    "coordinates": [
+      35.6485889,
+      33.6226377
+    ]
+  },
+  {
+    "name": "Qurain",
+    "coordinates": [
+      36.033297,
+      34.3971272
+    ]
+  },
+  {
+    "name": "Chammis",
+    "coordinates": [
+      36.0245766,
+      34.3973245
+    ]
+  },
+  {
+    "name": "Sfireh",
+    "coordinates": [
+      36.0526784,
+      34.4002047
+    ]
+  },
+  {
+    "name": "Qemmamine",
+    "coordinates": [
+      36.1402751,
+      34.4205459
+    ]
+  },
+  {
+    "name": "Hosna",
+    "coordinates": [
+      35.7756613,
+      34.1034118
+    ]
+  },
+  {
+    "name": "Bahsa",
+    "coordinates": [
+      36.0370712,
+      34.382414
+    ]
+  },
+  {
+    "name": "Jowz",
+    "coordinates": [
+      36.2757291,
+      34.4613567
+    ]
+  },
+  {
+    "name": "Btormaz",
+    "coordinates": [
+      36.0360634,
+      34.4232664
+    ]
+  },
+  {
+    "name": "Tlayleh",
+    "coordinates": [
+      36.1409429,
+      34.5939649
+    ]
+  },
+  {
+    "name": "Swayseh",
+    "coordinates": [
+      36.3081727,
+      34.462928
+    ]
+  },
+  {
+    "name": "Bureij",
+    "coordinates": [
+      36.3818898,
+      34.4552655
+    ]
+  },
+  {
+    "name": "Baadaran",
+    "coordinates": [
+      35.6202523,
+      33.6371213
+    ]
+  },
+  {
+    "name": "Mtayleh",
+    "coordinates": [
+      35.6498687,
+      33.7126969
+    ]
+  },
+  {
+    "name": "Charbineh",
+    "coordinates": [
+      35.860974,
+      34.118206
+    ]
+  },
+  {
+    "name": "Moukhada",
+    "coordinates": [
+      35.8442712,
+      34.1328056
+    ]
+  },
+  {
+    "name": "Bqarta",
+    "coordinates": [
+      35.7984759,
+      34.1270677
+    ]
+  },
+  {
+    "name": "Boqaata",
+    "coordinates": [
+      35.5997493,
+      33.6665777
+    ]
+  },
+  {
+    "name": "Mdairej",
+    "coordinates": [
+      35.7281047,
+      33.8011528
+    ]
+  },
+  {
+    "name": "Sejoud",
+    "coordinates": [
+      35.535542,
+      33.4322905
+    ]
+  },
+  {
+    "name": "Haidab",
+    "coordinates": [
+      35.5285608,
+      33.5266781
+    ]
+  },
+  {
+    "name": "Zhalta",
+    "coordinates": [
+      35.5476442,
+      33.5120543
+    ]
+  },
+  {
+    "name": "Raimat",
+    "coordinates": [
+      35.5104767,
+      33.5274177
+    ]
+  },
+  {
+    "name": "Ain Qana",
+    "coordinates": [
+      35.5113747,
+      33.4733169
+    ]
+  },
+  {
+    "name": "As Saniyah",
+    "coordinates": [
+      35.5281187,
+      33.5156336
+    ]
+  },
+  {
+    "name": "Kfar Dajal",
+    "coordinates": [
+      35.4322777,
+      33.3443223
+    ]
+  },
+  {
+    "name": "Qataa",
+    "coordinates": [
+      35.5345755,
+      33.5305754
+    ]
+  },
+  {
+    "name": "Nemrine",
+    "coordinates": [
+      36.0512497,
+      34.3846482
+    ]
+  },
+  {
+    "name": "Qarsita",
+    "coordinates": [
+      36.0623921,
+      34.3878502
+    ]
+  },
+  {
+    "name": "Nabaa Al Safa",
+    "coordinates": [
+      35.6969213,
+      33.7514558
+    ]
+  },
+  {
+    "name": "Bqarsouna",
+    "coordinates": [
+      36.0446596,
+      34.3775819
+    ]
+  },
+  {
+    "name": "Sir El Gharbiyeh",
+    "coordinates": [
+      35.3655997,
+      33.3225133
+    ]
+  },
+  {
+    "name": "Shmayseh",
+    "coordinates": [
+      35.6835027,
+      33.8284843
+    ]
+  },
+  {
+    "name": "Arab Salim",
+    "coordinates": [
+      35.5078195,
+      33.423802
+    ]
+  },
+  {
+    "name": "Ain Zhalta",
+    "coordinates": [
+      35.6988941,
+      33.7406418
+    ]
+  },
+  {
+    "name": "Azour",
+    "coordinates": [
+      35.535178,
+      33.5594932
+    ]
+  },
+  {
+    "name": "Braiqah",
+    "coordinates": [
+      35.3816943,
+      33.3408205
+    ]
+  },
+  {
+    "name": "Ighmid",
+    "coordinates": [
+      35.6962805,
+      33.7636527
+    ]
+  },
+  {
+    "name": "Baiqoun",
+    "coordinates": [
+      35.5812012,
+      33.6162957
+    ]
+  },
+  {
+    "name": "Qraiyeh",
+    "coordinates": [
+      35.6835128,
+      33.8084635
+    ]
+  },
+  {
+    "name": "Ain El Zeit",
+    "coordinates": [
+      36.1976962,
+      34.5889815
+    ]
+  },
+  {
+    "name": "Nabi Sbat",
+    "coordinates": [
+      36.2351874,
+      33.9355493
+    ]
+  },
+  {
+    "name": "Dahr El Harf",
+    "coordinates": [
+      35.8264801,
+      33.8642868
+    ]
+  },
+  {
+    "name": "Deir Taqla",
+    "coordinates": [
+      35.2915731,
+      33.3990649
+    ]
+  },
+  {
+    "name": "Debaal,North",
+    "coordinates": [
+      36.0757582,
+      34.4343131
+    ]
+  },
+  {
+    "name": "Kfar Chouba",
+    "coordinates": [
+      35.6925,
+      33.3278
+    ]
+  },
+  {
+    "name": "Houeich",
+    "coordinates": [
+      36.1188777,
+      34.4974452
+    ]
+  },
+  {
+    "name": "Kfar Bebnine",
+    "coordinates": [
+      36.0779517,
+      34.4061683
+    ]
+  },
+  {
+    "name": "Head Office of Geodesy and Cartography",
+    "coordinates": [
+      36.1584651,
+      34.5593338
+    ]
+  },
+  {
+    "name": "Qarhaiya",
+    "coordinates": [
+      36.0785663,
+      34.4431957
+    ]
+  },
+  {
+    "name": "Ain Tanta",
+    "coordinates": [
+      36.1841098,
+      34.5839096
+    ]
+  },
+  {
+    "name": "Jebrayel",
+    "coordinates": [
+      36.130778,
+      34.5220546
+    ]
+  },
+  {
+    "name": "Mazraat Al Shouf",
+    "coordinates": [
+      35.5801026,
+      33.6461367
+    ]
+  },
+  {
+    "name": "Ainbal",
+    "coordinates": [
+      35.561841,
+      33.6622871
+    ]
+  },
+  {
+    "name": "Mjaydel",
+    "coordinates": [
+      35.4409761,
+      33.5177786
+    ]
+  },
+  {
+    "name": "Sfenta",
+    "coordinates": [
+      35.4960471,
+      33.5079646
+    ]
+  },
+  {
+    "name": "Deyr Ntar",
+    "coordinates": [
+      35.3785026,
+      33.2178477
+    ]
+  },
+  {
+    "name": "Baysour",
+    "coordinates": [
+      35.4486106,
+      33.5357029
+    ]
+  },
+  {
+    "name": "Kfar Jarra",
+    "coordinates": [
+      35.4304242,
+      33.5494076
+    ]
+  },
+  {
+    "name": "Mlikh",
+    "coordinates": [
+      35.5583366,
+      33.4687816
+    ]
+  },
+  {
+    "name": "Kahlouniyeh",
+    "coordinates": [
+      35.5903721,
+      33.64977
+    ]
+  },
+  {
+    "name": "Rejmeh",
+    "coordinates": [
+      35.6125018,
+      33.7897814
+    ]
+  },
+  {
+    "name": "Kfar Niss",
+    "coordinates": [
+      35.6415277,
+      33.7380786
+    ]
+  },
+  {
+    "name": "Samqaniyeh",
+    "coordinates": [
+      35.5884941,
+      33.6789621
+    ]
+  },
+  {
+    "name": "Maasser Beit Ed Dine",
+    "coordinates": [
+      35.598579,
+      33.6983048
+    ]
+  },
+  {
+    "name": "Hreisheh",
+    "coordinates": [
+      35.7521768,
+      34.3759567
+    ]
+  },
+  {
+    "name": "Wadi El Hour",
+    "coordinates": [
+      36.1547413,
+      34.6083438
+    ]
+  },
+  {
+    "name": "Barghoun",
+    "coordinates": [
+      35.7534234,
+      34.3420494
+    ]
+  },
+  {
+    "name": "Mwanseh",
+    "coordinates": [
+      36.3875636,
+      34.5981642
+    ]
+  },
+  {
+    "name": "Balhoss",
+    "coordinates": [
+      35.8078455,
+      34.0937847
+    ]
+  },
+  {
+    "name": "Daoura",
+    "coordinates": [
+      36.220315,
+      34.5372235
+    ]
+  },
+  {
+    "name": "Majdel Selm",
+    "coordinates": [
+      35.4640313,
+      33.2250248
+    ]
+  },
+  {
+    "name": "Sbouba",
+    "coordinates": [
+      36.2767365,
+      34.2207598
+    ]
+  },
+  {
+    "name": "Beshwat",
+    "coordinates": [
+      36.1358306,
+      34.1511663
+    ]
+  },
+  {
+    "name": "Markaba",
+    "coordinates": [
+      35.5162191,
+      33.2339621
+    ]
+  },
+  {
+    "name": "Khirbet Selm",
+    "coordinates": [
+      35.4192914,
+      33.2324576
+    ]
+  },
+  {
+    "name": "Tebna",
+    "coordinates": [
+      35.3424297,
+      33.4475571
+    ]
+  },
+  {
+    "name": "Deir Nbouh",
+    "coordinates": [
+      35.931182,
+      34.3714637
+    ]
+  },
+  {
+    "name": "Qatlabeh",
+    "coordinates": [
+      36.2801738,
+      34.5407452
+    ]
+  },
+  {
+    "name": "Aaintaroun",
+    "coordinates": [
+      35.4715009,
+      33.1163867
+    ]
+  },
+  {
+    "name": "Jbaa",
+    "coordinates": [
+      35.5159324,
+      33.4858799
+    ]
+  },
+  {
+    "name": "Bouslaiya",
+    "coordinates": [
+      35.5129044,
+      33.5009749
+    ]
+  },
+  {
+    "name": "Bira",
+    "coordinates": [
+      35.6437293,
+      33.7218219
+    ]
+  },
+  {
+    "name": "Sifri",
+    "coordinates": [
+      36.0803502,
+      33.9221596
+    ]
+  },
+  {
+    "name": "Yahfoufa",
+    "coordinates": [
+      36.1223945,
+      33.8592384
+    ]
+  },
+  {
+    "name": "Massa",
+    "coordinates": [
+      36.0666727,
+      33.8502022
+    ]
+  },
+  {
+    "name": "Talya",
+    "coordinates": [
+      36.0978267,
+      33.9354336
+    ]
+  },
+  {
+    "name": "Jenta",
+    "coordinates": [
+      36.106993,
+      33.8563915
+    ]
+  },
+  {
+    "name": "Souaneh",
+    "coordinates": [
+      35.4379313,
+      33.233582
+    ]
+  },
+  {
+    "name": "Ransiyeh",
+    "coordinates": [
+      35.4921404,
+      33.5241028
+    ]
+  },
+  {
+    "name": "Sidon",
+    "coordinates": [
+      35.5124212,
+      33.5210148
+    ]
+  },
+  {
+    "name": "Majdalouna",
+    "coordinates": [
+      35.4490238,
+      33.5962743
+    ]
+  },
+  {
+    "name": "Al Mughayriyya",
+    "coordinates": [
+      35.4591894,
+      33.6039729
+    ]
+  },
+  {
+    "name": "As Sarawuniyya",
+    "coordinates": [
+      35.4429996,
+      33.5823677
+    ]
+  },
+  {
+    "name": "Al-Jamiliya",
+    "coordinates": [
+      35.4263002,
+      33.6001706
+    ]
+  },
+  {
+    "name": "As Sabuniyya",
+    "coordinates": [
+      35.4214024,
+      33.5962207
+    ]
+  },
+  {
+    "name": "Haret Chbib",
+    "coordinates": [
+      35.4723,
+      33.7735201
+    ]
+  },
+  {
+    "name": "Roumine",
+    "coordinates": [
+      35.4426241,
+      33.4623082
+    ]
+  },
+  {
+    "name": "Yanar",
+    "coordinates": [
+      35.5036712,
+      33.788555
+    ]
+  },
+  {
+    "name": "Ghbaline",
+    "coordinates": [
+      35.6930888,
+      34.1843821
+    ]
+  },
+  {
+    "name": "Aazze",
+    "coordinates": [
+      35.4300177,
+      33.4552818
+    ]
+  },
+  {
+    "name": "Mazmourah",
+    "coordinates": [
+      35.508815,
+      33.5956706
+    ]
+  },
+  {
+    "name": "Ej Jleiliye",
+    "coordinates": [
+      35.5291385,
+      33.6058393
+    ]
+  },
+  {
+    "name": "Zaarouria",
+    "coordinates": [
+      35.5194343,
+      33.6137954
+    ]
+  },
+  {
+    "name": "Aanout",
+    "coordinates": [
+      35.516709,
+      33.6283375
+    ]
+  },
+  {
+    "name": "Qraiaa",
+    "coordinates": [
+      35.4923688,
+      33.5976105
+    ]
+  },
+  {
+    "name": "Deir El Mkhalles",
+    "coordinates": [
+      35.4795107,
+      33.584326
+    ]
+  },
+  {
+    "name": "Cheikh Zennad",
+    "coordinates": [
+      35.987193,
+      34.6069412
+    ]
+  },
+  {
+    "name": "Ras al-Ain",
+    "coordinates": [
+      35.2184987,
+      33.2280712
+    ]
+  },
+  {
+    "name": "Mishref",
+    "coordinates": [
+      35.4667596,
+      33.7132113
+    ]
+  },
+  {
+    "name": "Douha",
+    "coordinates": [
+      35.4619591,
+      33.7619964
+    ]
+  },
+  {
+    "name": "Medoun",
+    "coordinates": [
+      35.640729,
+      33.4674989
+    ]
+  },
+  {
+    "name": "Debbieh",
+    "coordinates": [
+      35.4869614,
+      33.6664196
+    ]
+  },
+  {
+    "name": "Beit El Boum",
+    "coordinates": [
+      35.653148,
+      34.0909139
+    ]
+  },
+  {
+    "name": "Sebrine",
+    "coordinates": [
+      35.710234,
+      34.1106818
+    ]
+  },
+  {
+    "name": "Fdar Et Tahta",
+    "coordinates": [
+      35.6928348,
+      34.1333656
+    ]
+  },
+  {
+    "name": "Fdar El Faouqa",
+    "coordinates": [
+      35.7029668,
+      34.1327257
+    ]
+  },
+  {
+    "name": "Ghandouriye",
+    "coordinates": [
+      35.4324974,
+      33.2717232
+    ]
+  },
+  {
+    "name": "Kfar Dounin",
+    "coordinates": [
+      35.3927646,
+      33.2393868
+    ]
+  },
+  {
+    "name": "Bnehran",
+    "coordinates": [
+      35.8512692,
+      34.274459
+    ]
+  },
+  {
+    "name": "Jbaa",
+    "coordinates": [
+      35.6292028,
+      33.6103991
+    ]
+  },
+  {
+    "name": "Talloussa",
+    "coordinates": [
+      35.4889937,
+      33.2295017
+    ]
+  },
+  {
+    "name": "Metrit",
+    "coordinates": [
+      35.8414645,
+      34.2602717
+    ]
+  },
+  {
+    "name": "Dbadeb",
+    "coordinates": [
+      36.3850564,
+      34.6120185
+    ]
+  },
+  {
+    "name": "Beit Kassab",
+    "coordinates": [
+      35.8517383,
+      34.2455482
+    ]
+  },
+  {
+    "name": "Haret Jandal",
+    "coordinates": [
+      35.6067118,
+      33.6287072
+    ]
+  },
+  {
+    "name": "Bsaba",
+    "coordinates": [
+      35.5542187,
+      33.6041243
+    ]
+  },
+  {
+    "name": "El Khraibe",
+    "coordinates": [
+      35.6449718,
+      33.648199
+    ]
+  },
+  {
+    "name": "Mharbiye",
+    "coordinates": [
+      35.4468278,
+      33.5278067
+    ]
+  },
+  {
+    "name": "Wadi en Njass",
+    "coordinates": [
+      36.0386043,
+      34.3583947
+    ]
+  },
+  {
+    "name": "Haouch En Nebi",
+    "coordinates": [
+      36.0650728,
+      33.9295661
+    ]
+  },
+  {
+    "name": "Khirbet Ed Dwayr",
+    "coordinates": [
+      35.6389191,
+      33.2796335
+    ]
+  },
+  {
+    "name": "En Nabi Younes",
+    "coordinates": [
+      35.4190475,
+      33.662199
+    ]
+  },
+  {
+    "name": "Dahr Ain El Haour",
+    "coordinates": [
+      35.4979024,
+      33.6610206
+    ]
+  },
+  {
+    "name": "El Maaniye",
+    "coordinates": [
+      35.4477378,
+      33.6310078
+    ]
+  },
+  {
+    "name": "Kaf el Malloul",
+    "coordinates": [
+      35.9572966,
+      34.3507709
+    ]
+  },
+  {
+    "name": "Haret Beit Madi",
+    "coordinates": [
+      35.4247916,
+      33.6607483
+    ]
+  },
+  {
+    "name": "Karkha",
+    "coordinates": [
+      35.4472842,
+      33.56379
+    ]
+  },
+  {
+    "name": "Behouaita",
+    "coordinates": [
+      35.9688608,
+      34.3366244
+    ]
+  },
+  {
+    "name": "Haytula",
+    "coordinates": [
+      35.4735109,
+      33.522041
+    ]
+  },
+  {
+    "name": "Zghartaghrine",
+    "coordinates": [
+      35.9532619,
+      34.3598768
+    ]
+  },
+  {
+    "name": "Mrah El Mir",
+    "coordinates": [
+      35.6991166,
+      33.9610856
+    ]
+  },
+  {
+    "name": "Kharbeh",
+    "coordinates": [
+      35.7532561,
+      34.1789325
+    ]
+  },
+  {
+    "name": "Sbail",
+    "coordinates": [
+      35.7427901,
+      34.1766736
+    ]
+  },
+  {
+    "name": "Hosn Aar",
+    "coordinates": [
+      35.7292825,
+      34.1449268
+    ]
+  },
+  {
+    "name": "Jrebta",
+    "coordinates": [
+      35.721311,
+      34.1406157
+    ]
+  },
+  {
+    "name": "Bmahrain",
+    "coordinates": [
+      35.6766361,
+      34.1236757
+    ]
+  },
+  {
+    "name": "Kafr Hatta",
+    "coordinates": [
+      35.6780898,
+      34.1383425
+    ]
+  },
+  {
+    "name": "Bechtoudar",
+    "coordinates": [
+      35.818938,
+      34.2233887
+    ]
+  },
+  {
+    "name": "Halta",
+    "coordinates": [
+      35.7781148,
+      34.2379361
+    ]
+  },
+  {
+    "name": "Rasha",
+    "coordinates": [
+      35.7866954,
+      34.2001678
+    ]
+  },
+  {
+    "name": "Guettara",
+    "coordinates": [
+      35.7860112,
+      34.1844886
+    ]
+  },
+  {
+    "name": "Srobbine",
+    "coordinates": [
+      35.357877,
+      33.1548076
+    ]
+  },
+  {
+    "name": "El Kantara",
+    "coordinates": [
+      35.4642963,
+      33.2708563
+    ]
+  },
+  {
+    "name": "Al-Qusair",
+    "coordinates": [
+      35.4566574,
+      33.2929606
+    ]
+  },
+  {
+    "name": "Mazraat Sarada",
+    "coordinates": [
+      35.598557,
+      33.2910952
+    ]
+  },
+  {
+    "name": "Yohmor",
+    "coordinates": [
+      35.5177474,
+      33.3123651
+    ]
+  },
+  {
+    "name": "El Binnay",
+    "coordinates": [
+      35.5467689,
+      33.7364523
+    ]
+  },
+  {
+    "name": "Jenah",
+    "coordinates": [
+      35.4839891,
+      33.8656986
+    ]
+  },
+  {
+    "name": "Kfar Hamel",
+    "coordinates": [
+      35.5737948,
+      33.712328
+    ]
+  },
+  {
+    "name": "Dahr El Ahmar",
+    "coordinates": [
+      35.8307504,
+      33.5283021
+    ]
+  },
+  {
+    "name": "Majdal Balhiss",
+    "coordinates": [
+      35.7450646,
+      33.5374242
+    ]
+  },
+  {
+    "name": "Mdoukha",
+    "coordinates": [
+      35.8775281,
+      33.6038255
+    ]
+  },
+  {
+    "name": "Kamed El Laouz",
+    "coordinates": [
+      35.8231867,
+      33.6208421
+    ]
+  },
+  {
+    "name": "Aita el Foukhar",
+    "coordinates": [
+      35.9074509,
+      33.6395794
+    ]
+  },
+  {
+    "name": "Khiara",
+    "coordinates": [
+      35.8482625,
+      33.6912655
+    ]
+  },
+  {
+    "name": "Sawiri",
+    "coordinates": [
+      35.9038138,
+      33.6846216
+    ]
+  },
+  {
+    "name": "Hammara",
+    "coordinates": [
+      35.8836865,
+      33.6513155
+    ]
+  },
+  {
+    "name": "Taazaniyeh",
+    "coordinates": [
+      35.6224604,
+      33.7840673
+    ]
+  },
+  {
+    "name": "Izal",
+    "coordinates": [
+      35.9816122,
+      34.3799353
+    ]
+  },
+  {
+    "name": "Beit Zoud",
+    "coordinates": [
+      35.9882584,
+      34.4104724
+    ]
+  },
+  {
+    "name": "Sebaal",
+    "coordinates": [
+      35.617149,
+      33.7609323
+    ]
+  },
+  {
+    "name": "Beit Daoud",
+    "coordinates": [
+      35.9600896,
+      34.3779924
+    ]
+  },
+  {
+    "name": "Warhaniyeh",
+    "coordinates": [
+      35.674191,
+      33.7212483
+    ]
+  },
+  {
+    "name": "Kafr Ruman",
+    "coordinates": [
+      35.501783,
+      33.3897276
+    ]
+  },
+  {
+    "name": "Manzala",
+    "coordinates": [
+      35.4984669,
+      33.3572834
+    ]
+  },
+  {
+    "name": "Hajjah Governorate",
+    "coordinates": [
+      35.3811703,
+      33.4764105
+    ]
+  },
+  {
+    "name": "Saadnayel",
+    "coordinates": [
+      35.8813124,
+      33.8193839
+    ]
+  },
+  {
+    "name": "Mtaileb",
+    "coordinates": [
+      35.6124763,
+      33.9203908
+    ]
+  },
+  {
+    "name": "Kafr Kila",
+    "coordinates": [
+      35.5587551,
+      33.2827128
+    ]
+  },
+  {
+    "name": "Odaisseh",
+    "coordinates": [
+      35.5466828,
+      33.2577624
+    ]
+  },
+  {
+    "name": "Bhouara",
+    "coordinates": [
+      35.5964863,
+      33.7905157
+    ]
+  },
+  {
+    "name": "Mazraat En Nahr",
+    "coordinates": [
+      35.6403003,
+      33.7514739
+    ]
+  },
+  {
+    "name": "Ain El Fraydis",
+    "coordinates": [
+      35.6096193,
+      33.7813791
+    ]
+  },
+  {
+    "name": "Ain El Halazoun",
+    "coordinates": [
+      35.646157,
+      33.7700988
+    ]
+  },
+  {
+    "name": "Aaynab",
+    "coordinates": [
+      35.5471657,
+      33.7668757
+    ]
+  },
+  {
+    "name": "Charoun",
+    "coordinates": [
+      35.6857641,
+      33.771579
+    ]
+  },
+  {
+    "name": "Bedghane",
+    "coordinates": [
+      35.6714429,
+      33.7673945
+    ]
+  },
+  {
+    "name": "Mrayjat",
+    "coordinates": [
+      35.6732217,
+      33.7434397
+    ]
+  },
+  {
+    "name": "Bou Zrideh",
+    "coordinates": [
+      35.5769685,
+      33.7488054
+    ]
+  },
+  {
+    "name": "Rouaysset En Naamane",
+    "coordinates": [
+      35.6002974,
+      33.752672
+    ]
+  },
+  {
+    "name": "Kfardebian",
+    "coordinates": [
+      35.8338774,
+      34.0023791
+    ]
+  },
+  {
+    "name": "Koucha",
+    "coordinates": [
+      36.099835,
+      34.5638899
+    ]
+  },
+  {
+    "name": "Kfar Sghab",
+    "coordinates": [
+      35.9627151,
+      34.2784782
+    ]
+  },
+  {
+    "name": "Anjar",
+    "coordinates": [
+      35.9314084,
+      33.7282212
+    ]
+  },
+  {
+    "name": "Aadouiye",
+    "coordinates": [
+      36.1761131,
+      34.5807685
+    ]
+  },
+  {
+    "name": "Aakkar El Attiqa",
+    "coordinates": [
+      36.241641,
+      34.5247592
+    ]
+  },
+  {
+    "name": "El Aouinet",
+    "coordinates": [
+      36.3033699,
+      34.6247668
+    ]
+  },
+  {
+    "name": "Aarab Jourmnaya",
+    "coordinates": [
+      36.3611655,
+      34.6119114
+    ]
+  },
+  {
+    "name": "Aarida",
+    "coordinates": [
+      36.3042769,
+      34.66757
+    ]
+  },
+  {
+    "name": "Beit El Haouch",
+    "coordinates": [
+      35.9995303,
+      34.483644
+    ]
+  },
+  {
+    "name": "Beit Mellat",
+    "coordinates": [
+      36.1620012,
+      34.5301355
+    ]
+  },
+  {
+    "name": "Shane",
+    "coordinates": [
+      36.1144742,
+      34.4821791
+    ]
+  },
+  {
+    "name": "Daraya",
+    "coordinates": [
+      35.5052285,
+      33.6398804
+    ]
+  },
+  {
+    "name": "Rihaniye",
+    "coordinates": [
+      36.1163783,
+      34.5823821
+    ]
+  },
+  {
+    "name": "Haouchab",
+    "coordinates": [
+      36.1028735,
+      34.585843
+    ]
+  },
+  {
+    "name": "Blouza",
+    "coordinates": [
+      35.9524262,
+      34.261925
+    ]
+  },
+  {
+    "name": "Bajaa",
+    "coordinates": [
+      36.0753085,
+      34.4900254
+    ]
+  },
+  {
+    "name": "Aayoun",
+    "coordinates": [
+      36.1734626,
+      34.5279443
+    ]
+  },
+  {
+    "name": "Nabha",
+    "coordinates": [
+      36.2240009,
+      34.1830731
+    ]
+  },
+  {
+    "name": "Ain Bousouar",
+    "coordinates": [
+      35.5194825,
+      33.4740534
+    ]
+  },
+  {
+    "name": "Aasaymout",
+    "coordinates": [
+      36.0899393,
+      34.4349254
+    ]
+  },
+  {
+    "name": "Brih",
+    "coordinates": [
+      35.6572857,
+      33.7146984
+    ]
+  },
+  {
+    "name": "Bir El Hait",
+    "coordinates": [
+      35.7224231,
+      34.0884182
+    ]
+  },
+  {
+    "name": "Aamayer",
+    "coordinates": [
+      36.3865967,
+      34.6291234
+    ]
+  },
+  {
+    "name": "Munīrah",
+    "coordinates": [
+      36.3181539,
+      34.3113939
+    ]
+  },
+  {
+    "name": "Beit Younes",
+    "coordinates": [
+      36.1487675,
+      34.4731531
+    ]
+  },
+  {
+    "name": "Msaileh",
+    "coordinates": [
+      35.3518214,
+      33.4791216
+    ]
+  },
+  {
+    "name": "Shbail",
+    "coordinates": [
+      35.6003356,
+      33.4279285
+    ]
+  },
+  {
+    "name": "Zrazir",
+    "coordinates": [
+      36.1229501,
+      34.1522454
+    ]
+  },
+  {
+    "name": "Bater",
+    "coordinates": [
+      35.6173139,
+      33.6020672
+    ]
+  },
+  {
+    "name": "Habramoun",
+    "coordinates": [
+      35.6444535,
+      33.7603546
+    ]
+  },
+  {
+    "name": "Sherin",
+    "coordinates": [
+      35.7313316,
+      33.9348192
+    ]
+  },
+  {
+    "name": "Bsifrine",
+    "coordinates": [
+      35.7002136,
+      33.8851444
+    ]
+  },
+  {
+    "name": "Malhoun",
+    "coordinates": [
+      35.7005587,
+      34.1443895
+    ]
+  },
+  {
+    "name": "Marbaa",
+    "coordinates": [
+      35.6977269,
+      34.1496317
+    ]
+  },
+  {
+    "name": "Qass",
+    "coordinates": [
+      35.7264161,
+      34.0842204
+    ]
+  },
+  {
+    "name": "Qnaitra",
+    "coordinates": [
+      35.4010983,
+      33.4809679
+    ]
+  },
+  {
+    "name": "Mhaidle",
+    "coordinates": [
+      35.2934446,
+      33.382918
+    ]
+  },
+  {
+    "name": "Jamhour",
+    "coordinates": [
+      35.569577,
+      33.828245
+    ]
+  },
+  {
+    "name": "Falougha",
+    "coordinates": [
+      35.7411749,
+      33.8372775
+    ]
+  },
+  {
+    "name": "Aalmane",
+    "coordinates": [
+      35.4701951,
+      33.3019088
+    ]
+  },
+  {
+    "name": "Dimane",
+    "coordinates": [
+      35.9513925,
+      34.2456757
+    ]
+  },
+  {
+    "name": "Harfoush",
+    "coordinates": [
+      36.2444069,
+      34.1996604
+    ]
+  },
+  {
+    "name": "Bdita",
+    "coordinates": [
+      36.3789978,
+      34.3900299
+    ]
+  },
+  {
+    "name": "Qarha",
+    "coordinates": [
+      36.209322,
+      34.1670763
+    ]
+  },
+  {
+    "name": "Berbara",
+    "coordinates": [
+      36.1883593,
+      34.5720389
+    ]
+  },
+  {
+    "name": "Chattaha",
+    "coordinates": [
+      36.1737795,
+      34.5331109
+    ]
+  },
+  {
+    "name": "Qaabrine",
+    "coordinates": [
+      36.0337581,
+      34.5678336
+    ]
+  },
+  {
+    "name": "Qtale",
+    "coordinates": [
+      35.6736905,
+      33.8218868
+    ]
+  },
+  {
+    "name": "Ramate",
+    "coordinates": [
+      35.7167497,
+      34.2176225
+    ]
+  },
+  {
+    "name": "Ksara",
+    "coordinates": [
+      35.8954529,
+      33.827961
+    ]
+  },
+  {
+    "name": "Deir Zenoun",
+    "coordinates": [
+      35.909485,
+      33.7602434
+    ]
+  },
+  {
+    "name": "Shaqdouf",
+    "coordinates": [
+      36.1902101,
+      34.529307
+    ]
+  },
+  {
+    "name": "Sheikhlar",
+    "coordinates": [
+      36.2738292,
+      34.6199857
+    ]
+  },
+  {
+    "name": "Kfar Harra",
+    "coordinates": [
+      36.1366787,
+      34.5586942
+    ]
+  },
+  {
+    "name": "Kasarnaba",
+    "coordinates": [
+      35.9907442,
+      33.9130438
+    ]
+  },
+  {
+    "name": "Chaloumas",
+    "coordinates": [
+      35.7424828,
+      34.102695
+    ]
+  },
+  {
+    "name": "Fureidis",
+    "coordinates": [
+      35.9338359,
+      34.2774231
+    ]
+  },
+  {
+    "name": "Dalhamiye",
+    "coordinates": [
+      35.9582079,
+      33.8187143
+    ]
+  },
+  {
+    "name": "Mhaidse",
+    "coordinates": [
+      35.8104916,
+      33.5559111
+    ]
+  },
+  {
+    "name": "Amaret El Baykat",
+    "coordinates": [
+      36.1642796,
+      34.6040305
+    ]
+  },
+  {
+    "name": "Aarnaya",
+    "coordinates": [
+      35.3997965,
+      33.509149
+    ]
+  },
+  {
+    "name": "Kafraya",
+    "coordinates": [
+      35.4347153,
+      33.5588055
+    ]
+  },
+  {
+    "name": "Aallaq",
+    "coordinates": [
+      36.1034641,
+      34.0280867
+    ]
+  },
+  {
+    "name": "Mrah Najib",
+    "coordinates": [
+      36.0685682,
+      34.0923895
+    ]
+  },
+  {
+    "name": "Beit Habshi",
+    "coordinates": [
+      36.0994043,
+      34.153582
+    ]
+  },
+  {
+    "name": "Barqa",
+    "coordinates": [
+      36.1388206,
+      34.1733096
+    ]
+  },
+  {
+    "name": "ar-Ram",
+    "coordinates": [
+      36.1788516,
+      34.17151
+    ]
+  },
+  {
+    "name": "Blaiqa",
+    "coordinates": [
+      36.0999308,
+      34.149669
+    ]
+  },
+  {
+    "name": "Moqraq",
+    "coordinates": [
+      36.3357201,
+      34.1736859
+    ]
+  },
+  {
+    "name": "Mrah Aabbas",
+    "coordinates": [
+      36.3503666,
+      34.3978527
+    ]
+  },
+  {
+    "name": "Zarayeb",
+    "coordinates": [
+      36.0457869,
+      34.0943133
+    ]
+  },
+  {
+    "name": "Mashta Hassan",
+    "coordinates": [
+      36.3238984,
+      34.6265673
+    ]
+  },
+  {
+    "name": "Sahle",
+    "coordinates": [
+      36.3377542,
+      34.5958997
+    ]
+  },
+  {
+    "name": "Tell Kiri",
+    "coordinates": [
+      36.0390129,
+      34.5979382
+    ]
+  },
+  {
+    "name": "Bednayel",
+    "coordinates": [
+      36.0069234,
+      33.9138308
+    ]
+  },
+  {
+    "name": "Hfayer",
+    "coordinates": [
+      36.0714971,
+      34.0778671
+    ]
+  },
+  {
+    "name": "Ghzaile",
+    "coordinates": [
+      36.1130686,
+      34.5955194
+    ]
+  },
+  {
+    "name": "El Rama",
+    "coordinates": [
+      36.3765143,
+      34.6178888
+    ]
+  },
+  {
+    "name": "Al Qurna",
+    "coordinates": [
+      36.1670837,
+      34.4786735
+    ]
+  },
+  {
+    "name": "Ain Bourday",
+    "coordinates": [
+      36.2042656,
+      33.9879386
+    ]
+  },
+  {
+    "name": "Hikr Janine",
+    "coordinates": [
+      36.1317672,
+      34.6354206
+    ]
+  },
+  {
+    "name": "El Omaria",
+    "coordinates": [
+      36.2145009,
+      34.6012905
+    ]
+  },
+  {
+    "name": "Al-Ma'laqa",
+    "coordinates": [
+      36.3898706,
+      34.2507263
+    ]
+  },
+  {
+    "name": "Rijm Khalaf",
+    "coordinates": [
+      36.3913097,
+      34.6178491
+    ]
+  },
+  {
+    "name": "El Qlaiaat",
+    "coordinates": [
+      36.016181,
+      34.5820415
+    ]
+  },
+  {
+    "name": "En Nouqra",
+    "coordinates": [
+      36.336323,
+      34.1549036
+    ]
+  },
+  {
+    "name": "Jouret Srar",
+    "coordinates": [
+      36.1124994,
+      34.6320458
+    ]
+  },
+  {
+    "name": "Mrah el Jamal",
+    "coordinates": [
+      36.038267,
+      34.0529722
+    ]
+  },
+  {
+    "name": "Mrah ej Jeddaoui",
+    "coordinates": [
+      36.0509071,
+      34.0731393
+    ]
+  },
+  {
+    "name": "Mrah Bou Brahim",
+    "coordinates": [
+      36.0416043,
+      34.0672619
+    ]
+  },
+  {
+    "name": "Mrah Beit Slim",
+    "coordinates": [
+      36.0410957,
+      34.0576992
+    ]
+  },
+  {
+    "name": "Mrah Semaan",
+    "coordinates": [
+      36.1524544,
+      34.178956
+    ]
+  },
+  {
+    "name": "Mrah Soukkar",
+    "coordinates": [
+      36.1452794,
+      34.1781422
+    ]
+  },
+  {
+    "name": "Rajm Hssein",
+    "coordinates": [
+      36.3834038,
+      34.6064041
+    ]
+  },
+  {
+    "name": "Majdel Aanjar",
+    "coordinates": [
+      35.905483,
+      33.7075882
+    ]
+  },
+  {
+    "name": "Raouda",
+    "coordinates": [
+      35.8785571,
+      33.7480427
+    ]
+  },
+  {
+    "name": "Aadchit",
+    "coordinates": [
+      35.483457,
+      33.2781192
+    ]
+  },
+  {
+    "name": "Burj Al Arab Jumeirah",
+    "coordinates": [
+      36.0120645,
+      34.5252284
+    ]
+  },
+  {
+    "name": "Khirbet Char",
+    "coordinates": [
+      36.1902008,
+      34.5791111
+    ]
+  },
+  {
+    "name": "Dibbabiye",
+    "coordinates": [
+      36.2054499,
+      34.6246567
+    ]
+  },
+  {
+    "name": "Al Ain",
+    "coordinates": [
+      36.3789444,
+      34.2241432
+    ]
+  },
+  {
+    "name": "Iaat",
+    "coordinates": [
+      36.1739691,
+      34.0345939
+    ]
+  },
+  {
+    "name": "Jobaniye",
+    "coordinates": [
+      36.1820483,
+      34.1803456
+    ]
+  },
+  {
+    "name": "Mazraat Ed Dhour",
+    "coordinates": [
+      36.0344152,
+      34.0330978
+    ]
+  },
+  {
+    "name": "Qiddam",
+    "coordinates": [
+      36.1950822,
+      34.1819128
+    ]
+  },
+  {
+    "name": "Haddatha",
+    "coordinates": [
+      35.3915672,
+      33.164976
+    ]
+  },
+  {
+  "name": "Qaqaaiyet El Jisr",
+  "coordinates": [
+    35.4295796,
+    33.3770711
+  ]
+},
+{
+  "name": "Qallaya",
+  "coordinates": [
+    35.7445334,
+    33.5799216
+  ]
+},
+{
+  "name": "Nimr El Jammal",
+  "coordinates": [
+    35.1419221,
+    33.1050642
+  ]
+},
+  {
+    "name": "Ain El Marj",
+    "coordinates": [
+      35.6140856,
+      33.7777383
+    ]
+  },
+  {
+    "name": "Kfar Fila",
+    "coordinates": [
+      35.4983616,
+      33.4818997
+    ]
+  },
+  {
+    "name": "Bsayleh Al Tahta",
+    "coordinates": [
+      36.1230893,
+      34.1305845
+    ]
+  },
+  {
+    "name": "Cheikh Aayash",
+    "coordinates": [
+      36.1000328,
+      34.6290404
+    ]
+  },
+  {
+    "name": "Mazraat Oumm Aali",
+    "coordinates": [
+      36.0394654,
+      34.0446699
+    ]
+  },
+  {
+    "name": "Khirbet Daoud",
+    "coordinates": [
+      36.2203617,
+      34.585188
+    ]
+  },
+  {
+    "name": "Bsayleh Al Fawka",
+    "coordinates": [
+      36.1173553,
+      34.1353284
+    ]
+  },
+  {
+    "name": "Mazraat Al Ramassy",
+    "coordinates": [
+      36.0220995,
+      34.0419132
+    ]
+  },
+  {
+    "name": "Mazraat Es Saiyed",
+    "coordinates": [
+      36.0857358,
+      34.1017485
+    ]
+  },
+  {
+    "name": "Qlaileh",
+    "coordinates": [
+      36.2282825,
+      34.1987491
+    ]
+  },
+  {
+    "name": "Houmine Et Tahta",
+    "coordinates": [
+      35.4336605,
+      33.4753702
+    ]
+  },
+  {
+    "name": "Danbou",
+    "coordinates": [
+      36.0854206,
+      34.4788156
+    ]
+  },
+  {
+    "name": "Khirbah",
+    "coordinates": [
+      36.0181561,
+      34.5878391
+    ]
+  },
+  {
+    "name": "Borj Akkar",
+    "coordinates": [
+      36.1895622,
+      34.5317295
+    ]
+  },
+  {
+    "name": "Al Hmireh",
+    "coordinates": [
+      36.047224,
+      34.4915359
+    ]
+  },
+  {
+    "name": "Mbarkiyet",
+    "coordinates": [
+      36.0708284,
+      34.4946293
+    ]
+  },
+  {
+    "name": "Swayseh",
+    "coordinates": [
+      36.120265,
+      34.5563799
+    ]
+  },
+  {
+    "name": "Btedaai",
+    "coordinates": [
+      36.1075096,
+      34.1135786
+    ]
+  },
+  {
+    "name": "Houch Er Rafqa",
+    "coordinates": [
+      36.0404183,
+      33.9175425
+    ]
+  },
+  {
+    "name": "Jdeideh El Joumeh",
+    "coordinates": [
+      36.0645118,
+      34.5359239
+    ]
+  },
+  {
+    "name": "Mrah Bou Chahine",
+    "coordinates": [
+      36.0904055,
+      34.1148423
+    ]
+  },
+  {
+    "name": "Haret Hreik",
+    "coordinates": [
+      35.5107989,
+      33.8521955
+    ]
+  },
+  {
+    "name": "Khreibet Ej Jindi",
+    "coordinates": [
+      36.0912714,
+      34.5600064
+    ]
+  },
+  {
+    "name": "Tall Aabbas Ech Charqi",
+    "coordinates": [
+      36.0657974,
+      34.5957001
+    ]
+  },
+  {
+    "name": "Bejjaje",
+    "coordinates": [
+      36.351172,
+      34.2276473
+    ]
+  },
+  {
+    "name": "Tallet El Mjabber",
+    "coordinates": [
+      36.0780382,
+      34.5778975
+    ]
+  },
+  {
+    "name": "Tall Aabbas El Gharbi",
+    "coordinates": [
+      36.0761347,
+      34.5822771
+    ]
+  },
+  {
+    "name": "`Ayn al Jawzah",
+    "coordinates": [
+      36.3160458,
+      33.8402237
+    ]
+  },
+  {
+    "name": "Ain El Bnaiye",
+    "coordinates": [
+      36.2269163,
+      33.9101006
+    ]
+  },
+  {
+    "name": "Tallet Ez Zefir",
+    "coordinates": [
+      36.0823574,
+      34.5745909
+    ]
+  },
+  {
+    "name": "Flaoui",
+    "coordinates": [
+      36.0624444,
+      34.08347
+    ]
+  },
+  {
+    "name": "Mrah El Aassi",
+    "coordinates": [
+      36.139616,
+      34.1785898
+    ]
+  },
+  {
+    "name": "Mrah Haissoun",
+    "coordinates": [
+      36.0399818,
+      34.0382465
+    ]
+  },
+  {
+    "name": "Mrah El Ahmar",
+    "coordinates": [
+      36.0116389,
+      34.0426054
+    ]
+  },
+  {
+    "name": "Mazraat Et Talle",
+    "coordinates": [
+      36.3824444,
+      34.4905347
+    ]
+  },
+  {
+    "name": "Majdaliya",
+    "coordinates": [
+      35.5723708,
+      33.7558824
+    ]
+  },
+  {
+    "name": "Barouk",
+    "coordinates": [
+      35.6811913,
+      33.7041134
+    ]
+  },
+  {
+    "name": "Moukhtara",
+    "coordinates": [
+      35.6133585,
+      33.6573762
+    ]
+  },
+  {
+    "name": "Ain Zaitoune",
+    "coordinates": [
+      35.741914,
+      33.9060075
+    ]
+  },
+  {
+    "name": "Karak Nouh",
+    "coordinates": [
+      35.9229774,
+      33.8509155
+    ]
+  },
+  {
+    "name": "Tell Chiha",
+    "coordinates": [
+      35.9066165,
+      33.841016
+    ]
+  },
+  {
+    "name": "Qelaya",
+    "coordinates": [
+      35.6571399,
+      33.4343174
+    ]
+  },
+  {
+    "name": "Bazaoun",
+    "coordinates": [
+      35.9874816,
+      34.2414071
+    ]
+  },
+  {
+    "name": "Chatine",
+    "coordinates": [
+      35.8868213,
+      34.1898892
+    ]
+  },
+  {
+    "name": "Deir Billa",
+    "coordinates": [
+      35.8135875,
+      34.246877
+    ]
+  },
+  {
+    "name": "Mrah Sejoud",
+    "coordinates": [
+      36.3487387,
+      34.4231865
+    ]
+  },
+  {
+    "name": "Mrah Ech Charqi",
+    "coordinates": [
+      36.3822636,
+      34.4005273
+    ]
+  },
+  {
+    "name": "Al Waqf",
+    "coordinates": [
+      36.3887572,
+      34.3901538
+    ]
+  },
+  {
+    "name": "Mrah El Gharbi",
+    "coordinates": [
+      36.3783073,
+      34.3961452
+    ]
+  },
+  {
+    "name": "Mrah El Mouchref",
+    "coordinates": [
+      36.361962,
+      34.4321334
+    ]
+  },
+  {
+    "name": "Al-Tawfikia",
+    "coordinates": [
+      36.3104153,
+      34.172302
+    ]
+  },
+  {
+    "name": "Khalwat",
+    "coordinates": [
+      35.7336485,
+      33.8373643
+    ]
+  },
+  {
+    "name": "Dahr El Maghara",
+    "coordinates": [
+      35.4488527,
+      33.6796606
+    ]
+  },
+  {
+    "name": "Chourit",
+    "coordinates": [
+      35.6337354,
+      33.7386382
+    ]
+  },
+  {
+    "name": "Mrah El Dalil",
+    "coordinates": [
+      36.3855157,
+      34.4867385
+    ]
+  },
+  {
+    "name": "Qalaouiyeh",
+    "coordinates": [
+      35.4182804,
+      33.2473787
+    ]
+  },
+  {
+    "name": "Mrah Ez Zakbe",
+    "coordinates": [
+      36.3933722,
+      34.4792795
+    ]
+  },
+  {
+    "name": "Borj Qalaouiye",
+    "coordinates": [
+      35.4227415,
+      33.2592455
+    ]
+  },
+  {
+    "name": "Al Muntazah",
+    "coordinates": [
+      35.5773787,
+      33.8547188
+    ]
+  },
+  {
+    "name": "Jmaijmeh",
+    "coordinates": [
+      35.4391833,
+      33.207931
+    ]
+  },
+  {
+    "name": "Eghbeh",
+    "coordinates": [
+      35.7118954,
+      34.0131342
+    ]
+  },
+  {
+    "name": "Faqra",
+    "coordinates": [
+      35.8099324,
+      33.983585
+    ]
+  },
+  {
+    "name": "Kfar Jrif",
+    "coordinates": [
+      35.6685728,
+      34.0507833
+    ]
+  },
+  {
+    "name": "Bmariam",
+    "coordinates": [
+      35.7215686,
+      33.8300141
+    ]
+  },
+  {
+    "name": "Aarbaniyeh",
+    "coordinates": [
+      35.6706663,
+      33.8751968
+    ]
+  },
+  {
+    "name": "Srayri",
+    "coordinates": [
+      35.6253228,
+      33.4339583
+    ]
+  },
+  {
+    "name": "Deir Machmouche",
+    "coordinates": [
+      35.5653711,
+      33.5755996
+    ]
+  },
+  {
+    "name": "Wardiye",
+    "coordinates": [
+      35.5920539,
+      33.3998156
+    ]
+  },
+  {
+    "name": "Hannaouiye",
+    "coordinates": [
+      35.2776731,
+      33.2183948
+    ]
+  },
+  {
+    "name": "Jinjlaya",
+    "coordinates": [
+      35.3978043,
+      33.4859286
+    ]
+  },
+  {
+    "name": "Sindianet Zeidane",
+    "coordinates": [
+      36.23956,
+      34.5785806
+    ]
+  },
+  {
+    "name": "Haouchariye",
+    "coordinates": [
+      36.3944507,
+      34.4940433
+    ]
+  },
+  {
+    "name": "El Baaoul",
+    "coordinates": [
+      36.3350153,
+      34.4179306
+    ]
+  },
+  {
+    "name": "Khorab el Haiyat",
+    "coordinates": [
+      36.3362833,
+      34.6497223
+    ]
+  },
+  {
+    "name": "Nmairiyeh",
+    "coordinates": [
+      35.4016595,
+      33.4250348
+    ]
+  },
+  {
+    "name": "Sharqiyeh",
+    "coordinates": [
+      35.418916,
+      33.4048225
+    ]
+  },
+  {
+    "name": "Ras El Harf",
+    "coordinates": [
+      35.6691303,
+      33.8115868
+    ]
+  },
+  {
+    "name": "Chbaniye",
+    "coordinates": [
+      35.7080309,
+      33.8212064
+    ]
+  },
+  {
+    "name": "Qobbayaa",
+    "coordinates": [
+      35.695271,
+      33.8125463
+    ]
+  },
+  {
+    "name": "Mhaydse",
+    "coordinates": [
+      35.7000681,
+      33.9198187
+    ]
+  },
+  {
+    "name": "Hrazmin",
+    "coordinates": [
+      35.7946287,
+      34.1251515
+    ]
+  },
+  {
+    "name": "Aydamoun",
+    "coordinates": [
+      35.657384,
+      34.1529792
+    ]
+  },
+  {
+    "name": "Maaroufiye",
+    "coordinates": [
+      35.5390787,
+      33.7961031
+    ]
+  },
+  {
+    "name": "Ain Et Toufaha",
+    "coordinates": [
+      35.7246935,
+      33.9335577
+    ]
+  },
+  {
+    "name": "Kfar Aaqab",
+    "coordinates": [
+      35.7431459,
+      33.9445746
+    ]
+  },
+  {
+    "name": "Rihana",
+    "coordinates": [
+      35.6390375,
+      34.1672237
+    ]
+  },
+  {
+    "name": "Al Harf",
+    "coordinates": [
+      35.5580771,
+      33.5753778
+    ]
+  },
+  {
+    "name": "Haouch Tall Safiye",
+    "coordinates": [
+      36.1399179,
+      34.0247773
+    ]
+  },
+  {
+    "name": "Sfinet Ed Dreib",
+    "coordinates": [
+      36.1603547,
+      34.572354
+    ]
+  },
+  {
+    "name": "Ain Es Saouda",
+    "coordinates": [
+      36.1080981,
+      34.0023146
+    ]
+  },
+  {
+    "name": "Mchaitiye",
+    "coordinates": [
+      36.0859502,
+      34.1543774
+    ]
+  },
+  {
+    "name": "Mazraat Ed Dallil",
+    "coordinates": [
+      36.0509944,
+      34.0397718
+    ]
+  },
+  {
+    "name": "Ayta Al Jabal",
+    "coordinates": [
+      35.4044447,
+      33.174813
+    ]
+  },
+  {
+    "name": "Ibl Es Saqi",
+    "coordinates": [
+      35.6259365,
+      33.3578209
+    ]
+  },
+  {
+    "name": "Mrah El Aarab",
+    "coordinates": [
+      36.3544159,
+      34.478296
+    ]
+  },
+  {
+    "name": "Hraiqis",
+    "coordinates": [
+      35.928297,
+      34.4536517
+    ]
+  },
+  {
+    "name": "Zrayeb Shoukr",
+    "coordinates": [
+      36.0625839,
+      34.0919351
+    ]
+  },
+  {
+    "name": "Sfaynet El Qaitaa",
+    "coordinates": [
+      36.0279264,
+      34.4608376
+    ]
+  },
+  {
+    "name": "Mrah El Aouja",
+    "coordinates": [
+      36.1605239,
+      34.1801582
+    ]
+  },
+  {
+    "name": "Dar el Ouassaa",
+    "coordinates": [
+      36.0571914,
+      34.1080628
+    ]
+  },
+  {
+    "name": "Serraaine Et Tahta",
+    "coordinates": [
+      36.0837359,
+      33.8804732
+    ]
+  },
+  {
+    "name": "Khirbet Daoud Baalbek",
+    "coordinates": [
+      36.5468359,
+      34.2121951
+    ]
+  },
+  {
+    "name": "Maql El Bwadte",
+    "coordinates": [
+      36.0521221,
+      34.0941538
+    ]
+  },
+  {
+    "name": "Marwanieh",
+    "coordinates": [
+      35.3855877,
+      33.4462852
+    ]
+  },
+  {
+    "name": "Bourghliye",
+    "coordinates": [
+      35.2406673,
+      33.3120665
+    ]
+  },
+  {
+    "name": "Kfar Falous",
+    "coordinates": [
+      35.4784689,
+      33.5420423
+    ]
+  },
+  {
+    "name": "Temnin el-Foka",
+    "coordinates": [
+      35.9797633,
+      33.9037523
+    ]
+  },
+  {
+    "name": "Rwaisat Sawfar",
+    "coordinates": [
+      35.678133,
+      33.7982508
+    ]
+  },
+  {
+    "name": "Wadi El Jamous",
+    "coordinates": [
+      36.0130395,
+      34.5000538
+    ]
+  },
+  {
+    "name": "Mchekhti",
+    "coordinates": [
+      35.7048102,
+      33.7595871
+    ]
+  },
+  {
+    "name": "Maasriti",
+    "coordinates": [
+      35.6349587,
+      33.7473603
+    ]
+  },
+  {
+    "name": "Zribet Es Sabha",
+    "coordinates": [
+      36.0162035,
+      34.0395115
+    ]
+  },
+  {
+    "name": "Zighrine Et Tahta",
+    "coordinates": [
+      36.3611281,
+      34.4263376
+    ]
+  },
+  {
+    "name": "Mechhellene",
+    "coordinates": [
+      35.6839304,
+      34.1430621
+    ]
+  },
+  {
+    "name": "Ed Daoura El Hermel",
+    "coordinates": [
+      36.3895597,
+      34.4028835
+    ]
+  },
+  {
+    "name": "Qsaibeh",
+    "coordinates": [
+      35.3957898,
+      33.3324389
+    ]
+  },
+  {
+    "name": "Nasriyet Rizq",
+    "coordinates": [
+      36.0594492,
+      33.8630948
+    ]
+  },
+  {
+    "name": "Haoush El Harimeh",
+    "coordinates": [
+      35.853385,
+      33.7189809
+    ]
+  },
+  {
+    "name": "Badin",
+    "coordinates": [
+      35.88889,
+      34.2744752
+    ]
+  },
+  {
+    "name": "Barhalioun",
+    "coordinates": [
+      35.8761941,
+      34.2589348
+    ]
+  },
+  {
+    "name": "Mazraat Bani Saab",
+    "coordinates": [
+      35.8838569,
+      34.2475076
+    ]
+  },
+  {
+    "name": "Safad Al Battikh",
+    "coordinates": [
+      35.431557,
+      33.1990722
+    ]
+  },
+  {
+    "name": "Qaaqaait El Jisr",
+    "coordinates": [
+      35.4244862,
+      33.3300758
+    ]
+  },
+  {
+    "name": "Deir El Zahrani",
+    "coordinates": [
+      35.4591236,
+      33.4318864
+    ]
+  },
+  {
+    "name": "Mazraat Jnaid",
+    "coordinates": [
+      35.9010184,
+      34.3741884
+    ]
+  },
+  {
+    "name": "Beit Barakat",
+    "coordinates": [
+      35.9097101,
+      34.4316304
+    ]
+  },
+  {
+    "name": "Alhamra",
+    "coordinates": [
+      35.4937577,
+      33.3243607
+    ]
+  },
+  {
+    "name": "Benwati",
+    "coordinates": [
+      35.5759583,
+      33.5762787
+    ]
+  },
+  {
+    "name": "Ras Masqa",
+    "coordinates": [
+      35.8305069,
+      34.4022005
+    ]
+  },
+  {
+    "name": "Kfar Hilda",
+    "coordinates": [
+      35.8393702,
+      34.2272363
+    ]
+  },
+  {
+    "name": "Bqerqacha",
+    "coordinates": [
+      35.9971223,
+      34.2390366
+    ]
+  },
+  {
+    "name": "Baazqoun",
+    "coordinates": [
+      35.9457273,
+      34.3801352
+    ]
+  },
+  {
+    "name": "El Khraibe",
+    "coordinates": [
+      35.7561807,
+      34.2496114
+    ]
+  },
+  {
+    "name": "Meghrak",
+    "coordinates": [
+      35.8769382,
+      34.1771341
+    ]
+  },
+  {
+    "name": "Kfar Habou",
+    "coordinates": [
+      35.9625969,
+      34.4151995
+    ]
+  },
+  {
+    "name": "Azqey",
+    "coordinates": [
+      35.9903102,
+      34.4350604
+    ]
+  },
+  {
+    "name": "Bechtayel",
+    "coordinates": [
+      35.9945672,
+      34.4058103
+    ]
+  },
+  {
+    "name": "Beit El Faqs",
+    "coordinates": [
+      36.0526849,
+      34.3925638
+    ]
+  },
+  {
+    "name": "Beit Knaty",
+    "coordinates": [
+      35.9414404,
+      34.4212851
+    ]
+  },
+  {
+    "name": "Mansouriyet Bhamdoun",
+    "coordinates": [
+      35.6265429,
+      33.7788281
+    ]
+  },
+  {
+    "name": "Jouret Ballout",
+    "coordinates": [
+      35.6316236,
+      33.8928475
+    ]
+  },
+  {
+    "name": "Jouar",
+    "coordinates": [
+      35.7293153,
+      33.928387
+    ]
+  },
+  {
+    "name": "Mehmarch",
+    "coordinates": [
+      35.7688341,
+      34.1987674
+    ]
+  },
+  {
+    "name": "Beit Chlala",
+    "coordinates": [
+      35.8374923,
+      34.2209392
+    ]
+  },
+  {
+    "name": "Qnaiwer",
+    "coordinates": [
+      35.9268103,
+      34.2621035
+    ]
+  },
+  {
+    "name": "Moghr El Ahwal",
+    "coordinates": [
+      35.8738031,
+      34.2873288
+    ]
+  },
+  {
+    "name": "Wata Haub",
+    "coordinates": [
+      35.8976534,
+      34.190868
+    ]
+  },
+  {
+    "name": "Bahbouch",
+    "coordinates": [
+      35.8286743,
+      34.2776903
+    ]
+  },
+  {
+    "name": "Tallet Zgharta",
+    "coordinates": [
+      35.8794146,
+      34.3918234
+    ]
+  },
+  {
+    "name": "Afqa",
+    "coordinates": [
+      35.9908123,
+      34.3217686
+    ]
+  },
+  {
+    "name": "Haql El Aazime",
+    "coordinates": [
+      36.0176969,
+      34.399349
+    ]
+  },
+  {
+    "name": "Aardat",
+    "coordinates": [
+      35.8836937,
+      34.4067248
+    ]
+  },
+  {
+    "name": "(Akkar Plain area / surroundings of Halba)",
+    "coordinates": [
+      36.3858969,
+      34.2479074
+    ]
+  },
+  {
+    "name": "Mrah Ez Zaiat",
+    "coordinates": [
+      35.7022126,
+      34.2171107
+    ]
+  },
+  {
+    "name": "Harf Es Siyad",
+    "coordinates": [
+      36.019907,
+      34.4211965
+    ]
+  },
+  {
+    "name": "Rashkida",
+    "coordinates": [
+      35.7672021,
+      34.2397921
+    ]
+  },
+  {
+    "name": "Mazraat Aartoussi",
+    "coordinates": [
+      35.9507351,
+      34.5035426
+    ]
+  },
+  {
+    "name": "Harsoun Ej Jdide",
+    "coordinates": [
+      35.8733382,
+      34.3914054
+    ]
+  },
+  {
+    "name": "Dar Chmizzine",
+    "coordinates": [
+      35.7847233,
+      34.2848541
+    ]
+  },
+  {
+    "name": "Ijdabrine",
+    "coordinates": [
+      35.7438583,
+      34.2712539
+    ]
+  },
+  {
+    "name": "Ijdabra",
+    "coordinates": [
+      35.6920929,
+      34.2450374
+    ]
+  },
+  {
+    "name": "Khaldiye",
+    "coordinates": [
+      35.9082518,
+      34.3693199
+    ]
+  },
+  {
+    "name": "Karm El Mohr",
+    "coordinates": [
+      35.9869194,
+      34.3620495
+    ]
+  },
+  {
+    "name": "Remila",
+    "coordinates": [
+      35.9134247,
+      34.4120639
+    ]
+  },
+  {
+    "name": "Mazraat Beit El Ghoussain",
+    "coordinates": [
+      36.0836916,
+      34.1145333
+    ]
+  },
+  {
+    "name": "North Dakota",
+    "coordinates": [
+      35.8744351,
+      33.691381
+    ]
+  },
+  {
+    "name": "Ain Ouzain",
+    "coordinates": [
+      35.6257765,
+      33.678879
+    ]
+  },
+  {
+    "name": "Hawch Beit Ismail",
+    "coordinates": [
+      36.4826544,
+      34.4548029
+    ]
+  },
+  {
+    "name": "Berket Hejoula",
+    "coordinates": [
+      35.732338,
+      34.1383215
+    ]
+  },
+  {
+    "name": "Faraya",
+    "coordinates": [
+      35.8392177,
+      33.9925185
+    ]
+  },
+  {
+    "name": "Mazraat Ej Jmaiyel",
+    "coordinates": [
+      35.6847668,
+      34.140045
+    ]
+  },
+  {
+    "name": "Haouket El Naher",
+    "coordinates": [
+      35.9475339,
+      34.2674867
+    ]
+  },
+  {
+    "name": "Niha",
+    "coordinates": [
+      35.8860564,
+      34.2305652
+    ]
+  },
+  {
+    "name": "Watiye",
+    "coordinates": [
+      36.0055475,
+      34.4333665
+    ]
+  },
+  {
+    "name": "Bqaatouta",
+    "coordinates": [
+      35.7775114,
+      33.9751071
+    ]
+  },
+  {
+    "name": "Hasbaya El Metn",
+    "coordinates": [
+      35.7242311,
+      33.8740693
+    ]
+  },
+  {
+    "name": "Wadi Chahrour",
+    "coordinates": [
+      35.5567123,
+      33.818413
+    ]
+  },
+  {
+    "name": "Rouaiset El Ballout",
+    "coordinates": [
+      35.647256,
+      33.826733
+    ]
+  },
+  {
+    "name": "Wadi El Sitt",
+    "coordinates": [
+      35.6283774,
+      33.7148014
+    ]
+  },
+  {
+    "name": "Kniseh",
+    "coordinates": [
+      35.5752487,
+      33.7178508
+    ]
+  },
+  {
+    "name": "Dhour Al Aabaydiyeh",
+    "coordinates": [
+      35.6244664,
+      33.8152813
+    ]
+  },
+  {
+    "name": "Aali En Nahri",
+    "coordinates": [
+      36.0264396,
+      33.8572753
+    ]
+  },
+  {
+    "name": "Haret El Khasseh",
+    "coordinates": [
+      35.8373737,
+      34.3801239
+    ]
+  },
+  {
+    "name": "Montiverdi",
+    "coordinates": [
+      35.5884436,
+      33.8485868
+    ]
+  },
+  {
+    "name": "Kfarhelda",
+    "coordinates": [
+      35.8981976,
+      34.3654824
+    ]
+  },
+  {
+    "name": "Hboub",
+    "coordinates": [
+      35.6727016,
+      34.1305287
+    ]
+  },
+  {
+    "name": "Dhour El Choueir",
+    "coordinates": [
+      35.7119179,
+      33.9104884
+    ]
+  },
+  {
+    "name": "Nani Aila",
+    "coordinates": [
+      35.9552269,
+      33.8808772
+    ]
+  },
+  {
+    "name": "Haouqa",
+    "coordinates": [
+      35.9421376,
+      34.2726457
+    ]
+  },
+  {
+    "name": "Basbina",
+    "coordinates": [
+      35.7074654,
+      34.2361444
+    ]
+  },
+  {
+    "name": "Mussaitbeh",
+    "coordinates": [
+      35.4891077,
+      33.8843064
+    ]
+  },
+  {
+    "name": "Ras Beirut",
+    "coordinates": [
+      35.4751968,
+      33.8935736
+    ]
+  },
+  {
+    "name": "Almodóvar del Río",
+    "coordinates": [
+      35.5311155,
+      33.9009829
+    ]
+  },
+  {
+    "name": "Rmeil",
+    "coordinates": [
+      35.5230474,
+      33.8935736
+    ]
+  },
+  {
+    "name": "Mazraah",
+    "coordinates": [
+      35.5051088,
+      33.8740144
+    ]
+  },
+  {
+    "name": "El Haouch",
+    "coordinates": [
+      35.2384758,
+      33.2434255
+    ]
+  },
+  {
+    "name": "Mahmoudiya",
+    "coordinates": [
+      35.552364,
+      33.3868449
+    ]
+  },
+  {
+    "name": "Bhamdoun Al Mahatta",
+    "coordinates": [
+      35.6566429,
+      33.8093551
+    ]
+  },
+  {
+    "name": "Zawtar El Sharqiyeh",
+    "coordinates": [
+      35.4730994,
+      33.3237019
+    ]
+  },
+  {
+    "name": "Zawtar El Gharbiyeh",
+    "coordinates": [
+      35.4596775,
+      33.3225991
+    ]
+  },
+  {
+    "name": "Bkassine",
+    "coordinates": [
+      35.5771208,
+      33.5679941
+    ]
+  },
+  {
+    "name": "Houmine El Faouqa",
+    "coordinates": [
+      35.4873579,
+      33.4453543
+    ]
+  },
+  {
+    "name": "Aayoun El Ghizlane",
+    "coordinates": [
+      36.0183442,
+      34.4730682
+    ]
+  },
+  {
+    "name": "Qloud El Baqieh",
+    "coordinates": [
+      36.0596716,
+      34.4964726
+    ]
+  },
+  {
+    "name": "Deir Jannine",
+    "coordinates": [
+      36.1760688,
+      34.5657982
+    ]
+  },
+  {
+    "name": "Aatchaneh",
+    "coordinates": [
+      35.6492668,
+      33.91275
+    ]
+  },
+  {
+    "name": "Qasqas",
+    "coordinates": [
+      35.5089258,
+      33.8759997
+    ]
+  },
+  {
+    "name": "Kfar Zabad",
+    "coordinates": [
+      35.9939575,
+      33.7849347
+    ]
+  },
+  {
+    "name": "El Miyasseh",
+    "coordinates": [
+      35.6940865,
+      33.9393813
+    ]
+  },
+  {
+    "name": "Aadchit El Chqif",
+    "coordinates": [
+      35.4134846,
+      33.345497
+    ]
+  },
+  {
+    "name": "Aafsdiq",
+    "coordinates": [
+      35.7849383,
+      34.3308915
+    ]
+  },
+  {
+    "name": "Badbhoun",
+    "coordinates": [
+      35.7576871,
+      34.3369071
+    ]
+  },
+  {
+    "name": "Selfaya",
+    "coordinates": [
+      35.5690151,
+      33.7289975
+    ]
+  },
+  {
+    "name": "Kniseh",
+    "coordinates": [
+      35.6671625,
+      33.865556
+    ]
+  },
+  {
+    "name": "Wadi Baanqoudaine",
+    "coordinates": [
+      35.4385471,
+      33.5462592
+    ]
+  },
+  {
+    "name": "Hassaniyeh",
+    "coordinates": [
+      35.4534173,
+      33.5201808
+    ]
+  },
+  {
+    "name": "Mazraat Kaoutariyet Er Riz",
+    "coordinates": [
+      35.3000593,
+      33.3712695
+    ]
+  },
+  {
+    "name": "Kfar Beda",
+    "coordinates": [
+      35.2658075,
+      33.3613638
+    ]
+  },
+  {
+    "name": "Daoudiyeh",
+    "coordinates": [
+      35.2987933,
+      33.4297401
+    ]
+  },
+  {
+    "name": "Fadous",
+    "coordinates": [
+      35.6563073,
+      34.2283941
+    ]
+  },
+  {
+    "name": "Jensnaya",
+    "coordinates": [
+      35.4326785,
+      33.53526
+    ]
+  },
+  {
+    "name": "Adous",
+    "coordinates": [
+      36.1500513,
+      34.0185273
+    ]
+  },
+  {
+    "name": "Mtayriyeh",
+    "coordinates": [
+      35.4037642,
+      33.5120767
+    ]
+  },
+  {
+    "name": "Shualiq",
+    "coordinates": [
+      35.4411113,
+      33.5542439
+    ]
+  },
+  {
+    "name": "Niha Sour",
+    "coordinates": [
+      35.4019725,
+      33.2733724
+    ]
+  },
+  {
+    "name": "El‑Mrouj",
+    "coordinates": [
+      35.7509601,
+      33.9097271
+    ]
+  },
+  {
+    "name": "Mashraah",
+    "coordinates": [
+      35.7538569,
+      33.9449353
+    ]
+  },
+  {
+    "name": "Wadi El Karm",
+    "coordinates": [
+      35.7508743,
+      33.9503555
+    ]
+  },
+  {
+    "name": "Chouya",
+    "coordinates": [
+      35.7135057,
+      33.9278894
+    ]
+  },
+  {
+    "name": "Bestiyat",
+    "coordinates": [
+      35.358108,
+      33.2889281
+    ]
+  },
+  {
+    "name": "Kfarjaouz",
+    "coordinates": [
+      35.4756045,
+      33.3949787
+    ]
+  },
+  {
+    "name": "Bfaroueh",
+    "coordinates": [
+      35.4218531,
+      33.4322203
+    ]
+  },
+  {
+    "name": "Mzaraat El Khreibeh",
+    "coordinates": [
+      35.4581058,
+      33.4724486
+    ]
+  },
+  {
+    "name": "Kaoutariyet Es Siyad",
+    "coordinates": [
+      35.3879499,
+      33.4099319
+    ]
+  },
+  {
+    "name": "Haouch Snaid",
+    "coordinates": [
+      36.0670423,
+      33.9266787
+    ]
+  },
+  {
+    "name": "Mghayer",
+    "coordinates": [
+      35.7679975,
+      34.0360863
+    ]
+  },
+  {
+    "name": "Aain El Ghouaybeh",
+    "coordinates": [
+      35.8605659,
+      34.0808065
+    ]
+  },
+  {
+    "name": "Mrah El Hajj",
+    "coordinates": [
+      35.7788229,
+      34.2100632
+    ]
+  },
+  {
+    "name": "Bshille",
+    "coordinates": [
+      35.7165956,
+      34.1037119
+    ]
+  },
+  {
+    "name": "Mazraat El Bayad",
+    "coordinates": [
+      35.4840481,
+      33.4208037
+    ]
+  },
+  {
+    "name": "Wadi El Laymoun",
+    "coordinates": [
+      35.4672038,
+      33.5246262
+    ]
+  },
+  {
+    "name": "Mazraat Aarab Soukkar",
+    "coordinates": [
+      35.4449415,
+      33.4814423
+    ]
+  },
+  {
+    "name": "Loussia",
+    "coordinates": [
+      35.6505865,
+      33.4420777
+    ]
+  },
+  {
+    "name": "Bardeh",
+    "coordinates": [
+      36.2535953,
+      34.5955225
+    ]
+  },
+  {
+    "name": "Aali Et Taher",
+    "coordinates": [
+      35.5123722,
+      33.3658307
+    ]
+  },
+  {
+    "name": "Nahr El Dahab",
+    "coordinates": [
+      35.7428276,
+      34.046908
+    ]
+  },
+  {
+    "name": "Hoshmosh",
+    "coordinates": [
+      36.0231239,
+      33.8287999
+    ]
+  },
+  {
+    "name": "Jdaidet Ghazir",
+    "coordinates": [
+      35.6921339,
+      34.0224311
+    ]
+  },
+  {
+    "name": "Bhannine",
+    "coordinates": [
+      35.5975699,
+      33.583056
+    ]
+  },
+  {
+    "name": "Wadi Shahine",
+    "coordinates": [
+      35.6924772,
+      33.9316461
+    ]
+  },
+  {
+    "name": "Aammiq El Chouf",
+    "coordinates": [
+      35.5830431,
+      33.718334
+    ]
+  },
+  {
+    "name": "Mzairaa Baabda",
+    "coordinates": [
+      35.6524372,
+      33.829856
+    ]
+  },
+  {
+    "name": "Haret Hamzeh",
+    "coordinates": [
+      35.6652152,
+      33.8208852
+    ]
+  },
+  {
+    "name": "Kfar Qouas",
+    "coordinates": [
+      35.6972408,
+      34.1241242
+    ]
+  },
+  {
+    "name": "Douair El Remmaneh",
+    "coordinates": [
+      35.5823457,
+      33.7548165
+    ]
+  },
+  {
+    "name": "Deir Dourit",
+    "coordinates": [
+      35.5407929,
+      33.6857642
+    ]
+  }
+]

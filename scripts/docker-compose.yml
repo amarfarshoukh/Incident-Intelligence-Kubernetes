@@ -1,0 +1,3 @@
+# Do not run Docker Compose from this scripts folder.
+# Use the main docker-compose.yml located at:
+# Website_Design_Final_FYP/docker-compose.yml

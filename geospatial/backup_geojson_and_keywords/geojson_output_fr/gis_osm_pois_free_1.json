@@ -1,0 +1,7457 @@
+[
+  {
+    "name": "Al Khazen",
+    "coordinates": [
+      35.5156286,
+      33.629839
+    ]
+  },
+  {
+    "name": "Suq Sirwah",
+    "coordinates": [
+      35.5145083,
+      33.6303825
+    ]
+  },
+  {
+    "name": "Liban",
+    "coordinates": [
+      35.5052639,
+      33.8774897
+    ]
+  },
+  {
+    "name": "Cedres du Barouk",
+    "coordinates": [
+      35.6754973,
+      33.662196
+    ]
+  },
+  {
+    "name": "מקדונלד'ס",
+    "coordinates": [
+      35.6182757,
+      33.9784733
+    ]
+  },
+  {
+    "name": "Le Georges",
+    "coordinates": [
+      35.5095215,
+      33.8947447
+    ]
+  },
+  {
+    "name": "Jannat At Talaba",
+    "coordinates": [
+      35.5049253,
+      33.8748945
+    ]
+  },
+  {
+    "name": "Phare de Beyrouth",
+    "coordinates": [
+      35.4698382,
+      33.9000392
+    ]
+  },
+  {
+    "name": "Charcuterie Aoun",
+    "coordinates": [
+      35.6021299,
+      33.9155588
+    ]
+  },
+  {
+    "name": "Hopital Iklim Central",
+    "coordinates": [
+      35.4721675,
+      33.6139536
+    ]
+  },
+  {
+    "name": "Croix-Rouge libanaise",
+    "coordinates": [
+      35.813454,
+      34.3052327
+    ]
+  },
+  {
+    "name": "Malak Al Tawouk",
+    "coordinates": [
+      35.5205272,
+      33.8883872
+    ]
+  },
+  {
+    "name": "Librairie Orientale",
+    "coordinates": [
+      35.5184358,
+      33.8881476
+    ]
+  },
+  {
+    "name": "Commissariat de Baydoun",
+    "coordinates": [
+      35.5152308,
+      33.8878102
+    ]
+  },
+  {
+    "name": "Baba Samir",
+    "coordinates": [
+      35.5185402,
+      33.8881572
+    ]
+  },
+  {
+    "name": "Barbir (fermé)",
+    "coordinates": [
+      35.5054826,
+      33.8779579
+    ]
+  },
+  {
+    "name": "Libanaise pour le Commerce",
+    "coordinates": [
+      35.503857,
+      33.8779857
+    ]
+  },
+  {
+    "name": "TSC Plus",
+    "coordinates": [
+      35.51744,
+      33.8881451
+    ]
+  },
+  {
+    "name": "Librairie Stephan",
+    "coordinates": [
+      35.5174193,
+      33.8884307
+    ]
+  },
+  {
+    "name": "Zaatar W Zeit",
+    "coordinates": [
+      35.510943,
+      33.886705
+    ]
+  },
+  {
+    "name": "Dr. Sholl's",
+    "coordinates": [
+      35.517908,
+      33.8882009
+    ]
+  },
+  {
+    "name": "Optique Robert Dekwas",
+    "coordinates": [
+      35.5191027,
+      33.8874665
+    ]
+  },
+  {
+    "name": "As-Sabîle",
+    "coordinates": [
+      35.5030415,
+      33.872846
+    ]
+  },
+  {
+    "name": "Falafel Freiha",
+    "coordinates": [
+      35.5198987,
+      33.8879011
+    ]
+  },
+  {
+    "name": "Dory's Snack",
+    "coordinates": [
+      35.5196989,
+      33.8879612
+    ]
+  },
+  {
+    "name": "Aïshti",
+    "coordinates": [
+      35.5195283,
+      33.8882011
+    ]
+  },
+  {
+    "name": "Monument Bachir Gemayel",
+    "coordinates": [
+      35.5211014,
+      33.8872862
+    ]
+  },
+  {
+    "name": "Le Relais de l’Entrecôte",
+    "coordinates": [
+      35.5085198,
+      33.8881144
+    ]
+  },
+  {
+    "name": "Circuit Empire Sodeco",
+    "coordinates": [
+      35.5092555,
+      33.8860461
+    ]
+  },
+  {
+    "name": "Grand ABC",
+    "coordinates": [
+      35.5201779,
+      33.8890479
+    ]
+  },
+  {
+    "name": "La Piazza",
+    "coordinates": [
+      35.5077788,
+      33.8876645
+    ]
+  },
+  {
+    "name": "Le Particulier",
+    "coordinates": [
+      35.5078424,
+      33.8866501
+    ]
+  },
+  {
+    "name": "Société Générale de Banque",
+    "coordinates": [
+      35.5200334,
+      33.8872289
+    ]
+  },
+  {
+    "name": "Pi W Nina",
+    "coordinates": [
+      35.6942612,
+      33.9139584
+    ]
+  },
+  {
+    "name": "Empire Lahm Baajine",
+    "coordinates": [
+      35.7936205,
+      34.0136974
+    ]
+  },
+  {
+    "name": "Burj El Hamam",
+    "coordinates": [
+      35.5859964,
+      33.9206979
+    ]
+  },
+  {
+    "name": "Yammine Bakery",
+    "coordinates": [
+      35.5997952,
+      33.9153583
+    ]
+  },
+  {
+    "name": "Centre Rockland",
+    "coordinates": [
+      35.6236505,
+      33.9250349
+    ]
+  },
+  {
+    "name": "Banque Libano Canadien",
+    "coordinates": [
+      35.6321392,
+      33.9256403
+    ]
+  },
+  {
+    "name": "Omar Onsi",
+    "coordinates": [
+      35.5020792,
+      33.8958095
+    ]
+  },
+  {
+    "name": "Hospital Francais N.D.Lourdes",
+    "coordinates": [
+      35.5177863,
+      33.8699439
+    ]
+  },
+  {
+    "name": "מקדונלד'ס",
+    "coordinates": [
+      35.217967,
+      33.2563185
+    ]
+  },
+  {
+    "name": "Lion de San Marco",
+    "coordinates": [
+      35.504926,
+      33.8967927
+    ]
+  },
+  {
+    "name": "Middle East Airlines",
+    "coordinates": [
+      35.4875633,
+      33.8983027
+    ]
+  },
+  {
+    "name": "Agence Everybody Travel",
+    "coordinates": [
+      35.4870332,
+      33.897603
+    ]
+  },
+  {
+    "name": "Akil bros",
+    "coordinates": [
+      35.4858392,
+      33.8954463
+    ]
+  },
+  {
+    "name": "Rossa Café",
+    "coordinates": [
+      35.484735,
+      33.8952284
+    ]
+  },
+  {
+    "name": "Balaa",
+    "coordinates": [
+      35.4850609,
+      33.8961841
+    ]
+  },
+  {
+    "name": "Sleep Comfort",
+    "coordinates": [
+      35.4874187,
+      33.8963962
+    ]
+  },
+  {
+    "name": "Khabbaz",
+    "coordinates": [
+      35.486775,
+      33.8965601
+    ]
+  },
+  {
+    "name": "Pharmacie du Rosaire",
+    "coordinates": [
+      35.4870599,
+      33.8964825
+    ]
+  },
+  {
+    "name": "IBL Bank",
+    "coordinates": [
+      35.4866394,
+      33.896511
+    ]
+  },
+  {
+    "name": "Bank Kuwait",
+    "coordinates": [
+      35.4831157,
+      33.896207
+    ]
+  },
+  {
+    "name": "Café de Prague",
+    "coordinates": [
+      35.4835078,
+      33.8961346
+    ]
+  },
+  {
+    "name": "Hôtel Moonlight",
+    "coordinates": [
+      35.4825696,
+      33.8958839
+    ]
+  },
+  {
+    "name": "Tribunal Militaire",
+    "coordinates": [
+      35.5256309,
+      33.8802948
+    ]
+  },
+  {
+    "name": "Beyrouth",
+    "coordinates": [
+      35.4995749,
+      33.8718663
+    ]
+  },
+  {
+    "name": "Mama Najah",
+    "coordinates": [
+      35.5015489,
+      33.871681
+    ]
+  },
+  {
+    "name": "Liban",
+    "coordinates": [
+      35.4990084,
+      33.8721514
+    ]
+  },
+  {
+    "name": "Banque Libano Canadien",
+    "coordinates": [
+      35.4987251,
+      33.8724934
+    ]
+  },
+  {
+    "name": "Liban",
+    "coordinates": [
+      35.4986393,
+      33.8725433
+    ]
+  },
+  {
+    "name": "Berca",
+    "coordinates": [
+      35.4966824,
+      33.874161
+    ]
+  },
+  {
+    "name": "Beyrouth",
+    "coordinates": [
+      35.4982359,
+      33.8754651
+    ]
+  },
+  {
+    "name": "Karout Pharmacie",
+    "coordinates": [
+      35.4974978,
+      33.875686
+    ]
+  },
+  {
+    "name": "Al Mamlouk",
+    "coordinates": [
+      35.5032054,
+      33.8776884
+    ]
+  },
+  {
+    "name": "Mer Méditerranée",
+    "coordinates": [
+      35.5035488,
+      33.8779804
+    ]
+  },
+  {
+    "name": "Khalifah",
+    "coordinates": [
+      35.5031883,
+      33.8780374
+    ]
+  },
+  {
+    "name": "Liban",
+    "coordinates": [
+      35.5009396,
+      33.8783653
+    ]
+  },
+  {
+    "name": "Daaboul",
+    "coordinates": [
+      35.5057718,
+      33.8768189
+    ]
+  },
+  {
+    "name": "Ad Diwan",
+    "coordinates": [
+      35.5045101,
+      33.8805743
+    ]
+  },
+  {
+    "name": "Chmaitily",
+    "coordinates": [
+      35.5046646,
+      33.8801753
+    ]
+  },
+  {
+    "name": "Liban",
+    "coordinates": [
+      35.5041582,
+      33.8811087
+    ]
+  },
+  {
+    "name": "Hôpital spécialisé Haidar & Hajjar",
+    "coordinates": [
+      35.5042193,
+      33.8819958
+    ]
+  },
+  {
+    "name": "En Nabi Daoud",
+    "coordinates": [
+      35.3816641,
+      33.5287708
+    ]
+  },
+  {
+    "name": "El Ksour",
+    "coordinates": [
+      35.9336111,
+      33.7322222
+    ]
+  },
+  {
+    "name": "Église Saint Nohra",
+    "coordinates": [
+      35.6761934,
+      34.0348978
+    ]
+  },
+  {
+    "name": "Aïn al-Djirn",
+    "coordinates": [
+      35.9722222,
+      34.4547222
+    ]
+  },
+  {
+    "name": "Qasr al Banat",
+    "coordinates": [
+      36.15,
+      33.85
+    ]
+  },
+  {
+    "name": "Qasr Shabib",
+    "coordinates": [
+      35.85,
+      33.4166667
+    ]
+  },
+  {
+    "name": "Dabbusiyah",
+    "coordinates": [
+      36.1166667,
+      34.6333333
+    ]
+  },
+  {
+    "name": "Khirbat Jusiyah",
+    "coordinates": [
+      36.5666667,
+      34.4
+    ]
+  },
+  {
+    "name": "Restaurant Mounir",
+    "coordinates": [
+      35.6091827,
+      33.8742515
+    ]
+  },
+  {
+    "name": "Lycée Pascal",
+    "coordinates": [
+      35.516782,
+      33.6220051
+    ]
+  },
+  {
+    "name": "Bread Republic",
+    "coordinates": [
+      35.4820001,
+      33.8957681
+    ]
+  },
+  {
+    "name": "- Dunkin' Donuts",
+    "coordinates": [
+      35.9040387,
+      33.8453627
+    ]
+  },
+  {
+    "name": "Old Arabesque Café",
+    "coordinates": [
+      35.8977321,
+      33.8487269
+    ]
+  },
+  {
+    "name": "Hôpital Universitaire Américain",
+    "coordinates": [
+      35.4849331,
+      33.8985594
+    ]
+  },
+  {
+    "name": "Dunkin' Donuts",
+    "coordinates": [
+      35.4819986,
+      33.8993573
+    ]
+  },
+  {
+    "name": "Hamra Est",
+    "coordinates": [
+      35.4841719,
+      33.898389
+    ]
+  },
+  {
+    "name": "מקדונלד'ס",
+    "coordinates": [
+      35.4822951,
+      33.8993329
+    ]
+  },
+  {
+    "name": "Deck Café",
+    "coordinates": [
+      35.4679482,
+      33.8933189
+    ]
+  },
+  {
+    "name": "Raymond's Restaurant",
+    "coordinates": [
+      36.005397,
+      33.8596479
+    ]
+  },
+  {
+    "name": "Séminaire Jésuite",
+    "coordinates": [
+      36.0036164,
+      33.8566485
+    ]
+  },
+  {
+    "name": "Saïda",
+    "coordinates": [
+      35.3675419,
+      33.5717819
+    ]
+  },
+  {
+    "name": "Phare de Tyr",
+    "coordinates": [
+      35.1932384,
+      33.2761542
+    ]
+  },
+  {
+    "name": "Dunkin' Donuts",
+    "coordinates": [
+      35.8442529,
+      33.8181977
+    ]
+  },
+  {
+    "name": "Sake",
+    "coordinates": [
+      35.5092339,
+      33.8879977
+    ]
+  },
+  {
+    "name": "Bread Republic",
+    "coordinates": [
+      35.5136742,
+      33.8900328
+    ]
+  },
+  {
+    "name": "Al Dente",
+    "coordinates": [
+      35.5102246,
+      33.8880378
+    ]
+  },
+  {
+    "name": "Casper and Gambini's",
+    "coordinates": [
+      35.5191099,
+      33.8890402
+    ]
+  },
+  {
+    "name": "Paul's Bakery",
+    "coordinates": [
+      35.5194318,
+      33.8887641
+    ]
+  },
+  {
+    "name": "El‑Baldia",
+    "coordinates": [
+      35.8382929,
+      34.437332
+    ]
+  },
+  {
+    "name": "Tripoli",
+    "coordinates": [
+      35.839376,
+      34.4382675
+    ]
+  },
+  {
+    "name": "Gemmayzé",
+    "coordinates": [
+      35.513246,
+      33.895042
+    ]
+  },
+  {
+    "name": "Abdul Rahman Hallab & Sons",
+    "coordinates": [
+      35.8336931,
+      34.4374808
+    ]
+  },
+  {
+    "name": "Abdul Rahman Hallab & Sons",
+    "coordinates": [
+      35.8336931,
+      34.4374808
+    ]
+  },
+  {
+    "name": "Hôtel Marble Tower",
+    "coordinates": [
+      35.4802065,
+      33.8966863
+    ]
+  },
+  {
+    "name": "AltCity",
+    "coordinates": [
+      35.4867883,
+      33.8951847
+    ]
+  },
+  {
+    "name": "Terbol",
+    "coordinates": [
+      35.9249884,
+      34.445852
+    ]
+  },
+  {
+    "name": "Movie Max",
+    "coordinates": [
+      35.5193635,
+      33.8877804
+    ]
+  },
+  {
+    "name": "Notre Dame al Mantara",
+    "coordinates": [
+      35.3799825,
+      33.528158
+    ]
+  },
+  {
+    "name": "Al Faris",
+    "coordinates": [
+      35.4546138,
+      33.7448031
+    ]
+  },
+  {
+    "name": "Corner Market",
+    "coordinates": [
+      35.5507973,
+      33.8755737
+    ]
+  },
+  {
+    "name": "Amioun",
+    "coordinates": [
+      35.8183618,
+      34.3011832
+    ]
+  },
+  {
+    "name": "Amioun",
+    "coordinates": [
+      35.8180209,
+      34.3012988
+    ]
+  },
+  {
+    "name": "Darbechtar",
+    "coordinates": [
+      35.7905259,
+      34.2689646
+    ]
+  },
+  {
+    "name": "Ilyas",
+    "coordinates": [
+      35.7933154,
+      34.2701128
+    ]
+  },
+  {
+    "name": "Najib",
+    "coordinates": [
+      35.7932832,
+      34.2708088
+    ]
+  },
+  {
+    "name": "Fours Liban Vert",
+    "coordinates": [
+      35.8287676,
+      34.4472633
+    ]
+  },
+  {
+    "name": "Pain d'Or",
+    "coordinates": [
+      35.8293154,
+      34.4404073
+    ]
+  },
+  {
+    "name": "Chater Hasan",
+    "coordinates": [
+      35.8315204,
+      34.4417257
+    ]
+  },
+  {
+    "name": "Jardin d'Enfants Al-Fayhâa",
+    "coordinates": [
+      35.8262108,
+      34.4255218
+    ]
+  },
+  {
+    "name": "Municipalité de Mina",
+    "coordinates": [
+      35.8141838,
+      34.4533852
+    ]
+  },
+  {
+    "name": "Berca",
+    "coordinates": [
+      35.8226434,
+      34.4454271
+    ]
+  },
+  {
+    "name": "Hôpital Nini",
+    "coordinates": [
+      35.830454,
+      34.4354153
+    ]
+  },
+  {
+    "name": "Fours Chamsîne",
+    "coordinates": [
+      35.4716779,
+      33.7765746
+    ]
+  },
+  {
+    "name": "Saïda",
+    "coordinates": [
+      35.3774783,
+      33.5536895
+    ]
+  },
+  {
+    "name": "Abou Abd Qahwa",
+    "coordinates": [
+      35.3709157,
+      33.5654713
+    ]
+  },
+  {
+    "name": "Caserne de Pompiers",
+    "coordinates": [
+      35.3754903,
+      33.566515
+    ]
+  },
+  {
+    "name": "Harkous Chicken",
+    "coordinates": [
+      35.4740454,
+      33.7803204
+    ]
+  },
+  {
+    "name": "Marinus",
+    "coordinates": [
+      35.6404448,
+      34.1312867
+    ]
+  },
+  {
+    "name": "Bab Al-Mina",
+    "coordinates": [
+      35.6439216,
+      34.1218287
+    ]
+  },
+  {
+    "name": "Bar Bodœ",
+    "coordinates": [
+      35.4822176,
+      33.8959443
+    ]
+  },
+  {
+    "name": "The Blind Pig",
+    "coordinates": [
+      35.4824066,
+      33.8958214
+    ]
+  },
+  {
+    "name": "Guérou",
+    "coordinates": [
+      35.4819504,
+      33.8963103
+    ]
+  },
+  {
+    "name": "Dar Al Azrak",
+    "coordinates": [
+      35.6420307,
+      34.1227294
+    ]
+  },
+  {
+    "name": "Lycée Modèle Al-Iman",
+    "coordinates": [
+      35.4405797,
+      33.6444209
+    ]
+  },
+  {
+    "name": "Lycée d’État de Barja",
+    "coordinates": [
+      35.4405422,
+      33.642161
+    ]
+  },
+  {
+    "name": "École Intermédiaire Ed Dîmas",
+    "coordinates": [
+      35.440172,
+      33.6447827
+    ]
+  },
+  {
+    "name": "Al `Aqqad",
+    "coordinates": [
+      35.4363231,
+      33.6425106
+    ]
+  },
+  {
+    "name": "Bibliothèque Publique de Barja",
+    "coordinates": [
+      35.4405935,
+      33.651867
+    ]
+  },
+  {
+    "name": "Pharmacie Wisam",
+    "coordinates": [
+      35.4417576,
+      33.6442286
+    ]
+  },
+  {
+    "name": "Barja",
+    "coordinates": [
+      35.44116,
+      33.6513467
+    ]
+  },
+  {
+    "name": "Hôtel Embassy",
+    "coordinates": [
+      35.4814967,
+      33.8965982
+    ]
+  },
+  {
+    "name": "Coral Beyrouth Al Hamra",
+    "coordinates": [
+      35.4796908,
+      33.8950779
+    ]
+  },
+  {
+    "name": "Statue des Martyrs",
+    "coordinates": [
+      35.5071533,
+      33.8963807
+    ]
+  },
+  {
+    "name": "Food 101",
+    "coordinates": [
+      35.4835241,
+      33.8991247
+    ]
+  },
+  {
+    "name": "Plat d'Or",
+    "coordinates": [
+      35.4814541,
+      33.8968815
+    ]
+  },
+  {
+    "name": "Rabbit Hole Pub",
+    "coordinates": [
+      35.4785739,
+      33.8966805
+    ]
+  },
+  {
+    "name": "Commissariat de Hobeich",
+    "coordinates": [
+      35.4773112,
+      33.8984573
+    ]
+  },
+  {
+    "name": "Barbar",
+    "coordinates": [
+      35.483232,
+      33.8944683
+    ]
+  },
+  {
+    "name": "Red Booth",
+    "coordinates": [
+      35.4817269,
+      33.89632
+    ]
+  },
+  {
+    "name": "Hôtel Bayview",
+    "coordinates": [
+      35.4910599,
+      33.9015855
+    ]
+  },
+  {
+    "name": "Classic Burger Joint",
+    "coordinates": [
+      35.4982832,
+      33.9025147
+    ]
+  },
+  {
+    "name": "Cascade Baroque",
+    "coordinates": [
+      35.6761411,
+      33.7095239
+    ]
+  },
+  {
+    "name": "Ras El-Nabaa",
+    "coordinates": [
+      35.6919691,
+      33.7120862
+    ]
+  },
+  {
+    "name": "Hôtel Iris Flower",
+    "coordinates": [
+      35.5846962,
+      33.5407869
+    ]
+  },
+  {
+    "name": "Hôtel Auberge",
+    "coordinates": [
+      35.583911,
+      33.5433333
+    ]
+  },
+  {
+    "name": "Supermarché Mezmer",
+    "coordinates": [
+      35.58362,
+      33.5428055
+    ]
+  },
+  {
+    "name": "Tate Modern",
+    "coordinates": [
+      35.7364979,
+      33.8340624
+    ]
+  },
+  {
+    "name": "Al Mawarid",
+    "coordinates": [
+      35.7324044,
+      33.8362615
+    ]
+  },
+  {
+    "name": "Ar-Râmi",
+    "coordinates": [
+      35.7396675,
+      33.8361609
+    ]
+  },
+  {
+    "name": "Ar-Râmi",
+    "coordinates": [
+      35.7396675,
+      33.8361609
+    ]
+  },
+  {
+    "name": "Dr. Jubran",
+    "coordinates": [
+      35.5217518,
+      33.8665668
+    ]
+  },
+  {
+    "name": "Aïn Romana",
+    "coordinates": [
+      35.5221625,
+      33.8668568
+    ]
+  },
+  {
+    "name": "Bkassine",
+    "coordinates": [
+      35.5678014,
+      33.5583784
+    ]
+  },
+  {
+    "name": "Restaurant Abou Naïm",
+    "coordinates": [
+      35.4834994,
+      33.8952358
+    ]
+  },
+  {
+    "name": "2000",
+    "coordinates": [
+      35.5124716,
+      33.8396011
+    ]
+  },
+  {
+    "name": "El Príncipe",
+    "coordinates": [
+      35.5092718,
+      33.8315002
+    ]
+  },
+  {
+    "name": "Mairie de Yâtar",
+    "coordinates": [
+      35.3317167,
+      33.1562281
+    ]
+  },
+  {
+    "name": "Al Batoul",
+    "coordinates": [
+      35.4999875,
+      33.8578399
+    ]
+  },
+  {
+    "name": "Collège Notre-Dame de Jamhour",
+    "coordinates": [
+      35.5645885,
+      33.8329087
+    ]
+  },
+  {
+    "name": "Country Club Yarzé",
+    "coordinates": [
+      35.5599179,
+      33.8328315
+    ]
+  },
+  {
+    "name": "Ambassade d'Iran",
+    "coordinates": [
+      35.489213,
+      33.8565656
+    ]
+  },
+  {
+    "name": "Ambassade du Royaume des Pays-Bas",
+    "coordinates": [
+      35.5178249,
+      33.8917386
+    ]
+  },
+  {
+    "name": "מקדונלד'ס",
+    "coordinates": [
+      35.5361926,
+      33.8529607
+    ]
+  },
+  {
+    "name": "מקדונלד'ס",
+    "coordinates": [
+      35.5829256,
+      33.9105469
+    ]
+  },
+  {
+    "name": "Byblos Bank",
+    "coordinates": [
+      35.570847,
+      33.8872001
+    ]
+  },
+  {
+    "name": "Burger King",
+    "coordinates": [
+      35.6518462,
+      33.982605
+    ]
+  },
+  {
+    "name": "Dunkin' Donuts",
+    "coordinates": [
+      35.5266762,
+      33.8679296
+    ]
+  },
+  {
+    "name": "Dunkin' Donuts",
+    "coordinates": [
+      35.5266762,
+      33.8679296
+    ]
+  },
+  {
+    "name": "Cotton Mall",
+    "coordinates": [
+      35.5265063,
+      33.8682672
+    ]
+  },
+  {
+    "name": "Collège Notre Dame des Soeurs Antonines Nabatieh",
+    "coordinates": [
+      35.4866497,
+      33.3837911
+    ]
+  },
+  {
+    "name": "Nabatiyé",
+    "coordinates": [
+      35.483756,
+      33.3799798
+    ]
+  },
+  {
+    "name": "L'École Nationale Évangélique de Nabatiyé",
+    "coordinates": [
+      35.4871872,
+      33.3765107
+    ]
+  },
+  {
+    "name": "Collège Hassan Kamel el Sabbah",
+    "coordinates": [
+      35.4904515,
+      33.3724961
+    ]
+  },
+  {
+    "name": "Banque Centrale Abou Ali",
+    "coordinates": [
+      35.4889466,
+      33.3761455
+    ]
+  },
+  {
+    "name": "Banque Centrale Abou Ali",
+    "coordinates": [
+      35.4889466,
+      33.3761455
+    ]
+  },
+  {
+    "name": "École Hassan Kamel el Sabbah",
+    "coordinates": [
+      35.4940425,
+      33.3733154
+    ]
+  },
+  {
+    "name": "Laundry cleaning St Geryes",
+    "coordinates": [
+      35.5509447,
+      33.877441
+    ]
+  },
+  {
+    "name": "Wadi3 Butchery",
+    "coordinates": [
+      35.5525328,
+      33.8790144
+    ]
+  },
+  {
+    "name": "Notre Dame du Liban - Harîssa",
+    "coordinates": [
+      35.6513606,
+      33.9816403
+    ]
+  },
+  {
+    "name": "Municipalité de Bdédoun",
+    "coordinates": [
+      35.5630771,
+      33.8113762
+    ]
+  },
+  {
+    "name": "Supermarché Semaan",
+    "coordinates": [
+      35.5616638,
+      33.8116024
+    ]
+  },
+  {
+    "name": "Hôpital Saint Charles",
+    "coordinates": [
+      35.5506217,
+      33.8449195
+    ]
+  },
+  {
+    "name": "Musée de la Soie",
+    "coordinates": [
+      35.5722818,
+      33.8178984
+    ]
+  },
+  {
+    "name": "Université Libanaise- Faculté des Sciences III",
+    "coordinates": [
+      35.856799,
+      34.4359932
+    ]
+  },
+  {
+    "name": "מקדונלד'ס",
+    "coordinates": [
+      35.4904099,
+      33.9012141
+    ]
+  },
+  {
+    "name": "Taalabaya",
+    "coordinates": [
+      35.8705125,
+      33.8174196
+    ]
+  },
+  {
+    "name": "Taalabaya",
+    "coordinates": [
+      35.8716132,
+      33.8164634
+    ]
+  },
+  {
+    "name": "Sureté Générale",
+    "coordinates": [
+      35.9126843,
+      33.8386157
+    ]
+  },
+  {
+    "name": "Chtoura",
+    "coordinates": [
+      35.8586781,
+      33.8192371
+    ]
+  },
+  {
+    "name": "Damour",
+    "coordinates": [
+      35.4527457,
+      33.7283468
+    ]
+  },
+  {
+    "name": "Baakline",
+    "coordinates": [
+      35.5323908,
+      33.6522512
+    ]
+  },
+  {
+    "name": "Croix Rouge",
+    "coordinates": [
+      35.5419316,
+      33.8333769
+    ]
+  },
+  {
+    "name": "Four Mancheya",
+    "coordinates": [
+      35.5430734,
+      33.8334233
+    ]
+  },
+  {
+    "name": "Hadath",
+    "coordinates": [
+      35.5298654,
+      33.8407827
+    ]
+  },
+  {
+    "name": "Hadath",
+    "coordinates": [
+      35.5303506,
+      33.8394642
+    ]
+  },
+  {
+    "name": "Province de Buenos Aires",
+    "coordinates": [
+      36.2810944,
+      34.5685411
+    ]
+  },
+  {
+    "name": "Sultan Al Mina",
+    "coordinates": [
+      35.6436274,
+      34.1219923
+    ]
+  },
+  {
+    "name": "Bibliothèque Néama",
+    "coordinates": [
+      35.5780801,
+      33.8776428
+    ]
+  },
+  {
+    "name": "Supermarché Massaoud Fanar",
+    "coordinates": [
+      35.5781387,
+      33.8766709
+    ]
+  },
+  {
+    "name": "Pâtisserie Hallab",
+    "coordinates": [
+      35.5269989,
+      33.8555631
+    ]
+  },
+  {
+    "name": "Bsaba",
+    "coordinates": [
+      35.5406968,
+      33.8072035
+    ]
+  },
+  {
+    "name": "Falafel Abou Élias",
+    "coordinates": [
+      35.5446939,
+      33.8359163
+    ]
+  },
+  {
+    "name": "Mar Maroun",
+    "coordinates": [
+      35.5350007,
+      33.8333003
+    ]
+  },
+  {
+    "name": "Hadath",
+    "coordinates": [
+      35.5275972,
+      33.8532353
+    ]
+  },
+  {
+    "name": "Institut Ad-Darîr",
+    "coordinates": [
+      35.5364838,
+      33.8292209
+    ]
+  },
+  {
+    "name": "Attoue",
+    "coordinates": [
+      35.5303192,
+      33.8330102
+    ]
+  },
+  {
+    "name": "Abou Abdo",
+    "coordinates": [
+      35.5788007,
+      33.8531217
+    ]
+  },
+  {
+    "name": "Nabaa",
+    "coordinates": [
+      35.5334899,
+      33.8101939
+    ]
+  },
+  {
+    "name": "Guir",
+    "coordinates": [
+      35.5274882,
+      33.8354273
+    ]
+  },
+  {
+    "name": "Rabel",
+    "coordinates": [
+      35.5427163,
+      33.8588711
+    ]
+  },
+  {
+    "name": "Semmar",
+    "coordinates": [
+      35.5792256,
+      33.8541003
+    ]
+  },
+  {
+    "name": "Mansouriyé",
+    "coordinates": [
+      35.5682074,
+      33.8575655
+    ]
+  },
+  {
+    "name": "ח'ורי",
+    "coordinates": [
+      35.5465241,
+      33.8532391
+    ]
+  },
+  {
+    "name": "Nouvelle Pharmacie de Furn el Chebbak",
+    "coordinates": [
+      35.520599,
+      33.8744968
+    ]
+  },
+  {
+    "name": "Pharmacie Andira",
+    "coordinates": [
+      35.7262777,
+      33.8503976
+    ]
+  },
+  {
+    "name": "Societé Génerale",
+    "coordinates": [
+      35.5379329,
+      33.8697337
+    ]
+  },
+  {
+    "name": "Basilique Saint-Pierre",
+    "coordinates": [
+      35.551401,
+      33.8610338
+    ]
+  },
+  {
+    "name": "Qraiyeh",
+    "coordinates": [
+      35.5327113,
+      33.8350446
+    ]
+  },
+  {
+    "name": "Hanine",
+    "coordinates": [
+      35.5372491,
+      33.8334203
+    ]
+  },
+  {
+    "name": "Ambassade des Philippines",
+    "coordinates": [
+      35.5344702,
+      33.8430048
+    ]
+  },
+  {
+    "name": "Berbari",
+    "coordinates": [
+      35.5297706,
+      33.8329584
+    ]
+  },
+  {
+    "name": "Bacha House",
+    "coordinates": [
+      35.5398311,
+      33.8625993
+    ]
+  },
+  {
+    "name": "Abou Élias",
+    "coordinates": [
+      35.549189,
+      33.8624177
+    ]
+  },
+  {
+    "name": "ח'ורי",
+    "coordinates": [
+      35.5500903,
+      33.861874
+    ]
+  },
+  {
+    "name": "Darine",
+    "coordinates": [
+      35.5377778,
+      33.8302881
+    ]
+  },
+  {
+    "name": "Saâda",
+    "coordinates": [
+      35.5338535,
+      33.8337564
+    ]
+  },
+  {
+    "name": "Hadath",
+    "coordinates": [
+      35.5370225,
+      33.8333598
+    ]
+  },
+  {
+    "name": "Matari",
+    "coordinates": [
+      35.528716,
+      33.8329511
+    ]
+  },
+  {
+    "name": "Mar Takla",
+    "coordinates": [
+      35.5461744,
+      33.8558695
+    ]
+  },
+  {
+    "name": "Archipel François-Joseph",
+    "coordinates": [
+      35.5340729,
+      33.83472
+    ]
+  },
+  {
+    "name": "Salem",
+    "coordinates": [
+      35.5428349,
+      33.8329058
+    ]
+  },
+  {
+    "name": "Nahaleg",
+    "coordinates": [
+      35.5277631,
+      33.8330799
+    ]
+  },
+  {
+    "name": "Ilyas",
+    "coordinates": [
+      35.5307248,
+      33.8384053
+    ]
+  },
+  {
+    "name": "Rio de Janeiro",
+    "coordinates": [
+      35.5422556,
+      33.8304406
+    ]
+  },
+  {
+    "name": "Mubaarak",
+    "coordinates": [
+      35.5315929,
+      33.8331238
+    ]
+  },
+  {
+    "name": "Baaqline",
+    "coordinates": [
+      35.5303765,
+      33.8367607
+    ]
+  },
+  {
+    "name": "מקדונלד'ס",
+    "coordinates": [
+      35.5445373,
+      33.8832241
+    ]
+  },
+  {
+    "name": "Édd",
+    "coordinates": [
+      35.5298684,
+      33.8330594
+    ]
+  },
+  {
+    "name": "Gefinor Rotana",
+    "coordinates": [
+      35.4879423,
+      33.8980962
+    ]
+  },
+  {
+    "name": "Ambassade de Jordanie",
+    "coordinates": [
+      35.5416137,
+      33.8304221
+    ]
+  },
+  {
+    "name": "Sacré-Cœur",
+    "coordinates": [
+      35.5644256,
+      33.886264
+    ]
+  },
+  {
+    "name": "Pharmacie Fanar",
+    "coordinates": [
+      35.5765739,
+      33.8805179
+    ]
+  },
+  {
+    "name": "Pharmacie Rana Fanar",
+    "coordinates": [
+      35.5740415,
+      33.8809904
+    ]
+  },
+  {
+    "name": "Nîmes",
+    "coordinates": [
+      35.5335259,
+      33.8305901
+    ]
+  },
+  {
+    "name": "Malak al Tawouk",
+    "coordinates": [
+      35.5496738,
+      33.8796558
+    ]
+  },
+  {
+    "name": "Burger King",
+    "coordinates": [
+      35.6445074,
+      33.9934199
+    ]
+  },
+  {
+    "name": "Burger King",
+    "coordinates": [
+      35.6405607,
+      33.9935816
+    ]
+  },
+  {
+    "name": "Umm Samir",
+    "coordinates": [
+      35.6427985,
+      33.9964312
+    ]
+  },
+  {
+    "name": "Restaurant Khan Bagdad",
+    "coordinates": [
+      35.6420879,
+      33.994372
+    ]
+  },
+  {
+    "name": "Banque Fédérale du Liban",
+    "coordinates": [
+      35.6373947,
+      33.9866601
+    ]
+  },
+  {
+    "name": "Boustani G.",
+    "coordinates": [
+      35.6419851,
+      33.9920706
+    ]
+  },
+  {
+    "name": "Manuella",
+    "coordinates": [
+      35.6447601,
+      34.004112
+    ]
+  },
+  {
+    "name": "Four Stars",
+    "coordinates": [
+      35.6449173,
+      34.0053073
+    ]
+  },
+  {
+    "name": "Dora",
+    "coordinates": [
+      35.5547903,
+      33.8941504
+    ]
+  },
+  {
+    "name": "Ambassade du Gabon",
+    "coordinates": [
+      35.5361276,
+      33.8501369
+    ]
+  },
+  {
+    "name": "Bedohe",
+    "coordinates": [
+      35.5408112,
+      33.8938807
+    ]
+  },
+  {
+    "name": "Basterma Mano",
+    "coordinates": [
+      35.5401433,
+      33.8941702
+    ]
+  },
+  {
+    "name": "Lala",
+    "coordinates": [
+      35.521933,
+      33.891248
+    ]
+  },
+  {
+    "name": "Kassāb",
+    "coordinates": [
+      35.519798,
+      33.895282
+    ]
+  },
+  {
+    "name": "Faculté des Sciences USJ",
+    "coordinates": [
+      35.5644065,
+      33.8649159
+    ]
+  },
+  {
+    "name": "Falafel Sahyoun",
+    "coordinates": [
+      35.5066454,
+      33.8904075
+    ]
+  },
+  {
+    "name": "Hawa chicken",
+    "coordinates": [
+      35.510392,
+      33.892485
+    ]
+  },
+  {
+    "name": "Dolce Vita",
+    "coordinates": [
+      35.5474253,
+      33.8515238
+    ]
+  },
+  {
+    "name": "Nada",
+    "coordinates": [
+      35.5214935,
+      33.866152
+    ]
+  },
+  {
+    "name": "Khalifah",
+    "coordinates": [
+      35.5215015,
+      33.8660997
+    ]
+  },
+  {
+    "name": "Mariette Couture",
+    "coordinates": [
+      35.5216946,
+      33.8661788
+    ]
+  },
+  {
+    "name": "Abou Chabké",
+    "coordinates": [
+      35.6422883,
+      33.9892645
+    ]
+  },
+  {
+    "name": "City Palace",
+    "coordinates": [
+      35.649525,
+      34.0068141
+    ]
+  },
+  {
+    "name": "Showroom Porsche",
+    "coordinates": [
+      35.5883785,
+      33.9321964
+    ]
+  },
+  {
+    "name": "Khadra",
+    "coordinates": [
+      35.5345463,
+      33.8466801
+    ]
+  },
+  {
+    "name": "Peugeot Oued Smar",
+    "coordinates": [
+      35.5325504,
+      33.8889316
+    ]
+  },
+  {
+    "name": "Metn",
+    "coordinates": [
+      35.6610027,
+      33.8476876
+    ]
+  },
+  {
+    "name": "SGBL",
+    "coordinates": [
+      35.6480085,
+      34.1219125
+    ]
+  },
+  {
+    "name": "École Levon et Sophia Hagopian",
+    "coordinates": [
+      35.5396689,
+      33.892978
+    ]
+  },
+  {
+    "name": "École Arménienne des Quarante Martyrs",
+    "coordinates": [
+      35.5382374,
+      33.8926663
+    ]
+  },
+  {
+    "name": "École Vahan Tékéyan",
+    "coordinates": [
+      35.5383235,
+      33.8960165
+    ]
+  },
+  {
+    "name": "Université du Liban",
+    "coordinates": [
+      35.6077372,
+      33.8034817
+    ]
+  },
+  {
+    "name": "Bodon",
+    "coordinates": [
+      35.840075,
+      34.4418009
+    ]
+  },
+  {
+    "name": "Bank Audi",
+    "coordinates": [
+      35.4809844,
+      33.8957262
+    ]
+  },
+  {
+    "name": "Raya",
+    "coordinates": [
+      35.5233471,
+      33.8627865
+    ]
+  },
+  {
+    "name": "Beyrouth",
+    "coordinates": [
+      35.4844673,
+      33.8974423
+    ]
+  },
+  {
+    "name": "Restaurant Le Cheikh",
+    "coordinates": [
+      35.3684644,
+      33.5625096
+    ]
+  },
+  {
+    "name": "Beit Soha",
+    "coordinates": [
+      35.5203974,
+      33.8815733
+    ]
+  },
+  {
+    "name": "Macrodette",
+    "coordinates": [
+      35.5208373,
+      33.8810428
+    ]
+  },
+  {
+    "name": "Aline Jamous",
+    "coordinates": [
+      35.5410834,
+      33.8343367
+    ]
+  },
+  {
+    "name": "Forn Kazzi",
+    "coordinates": [
+      35.5340896,
+      33.8340753
+    ]
+  },
+  {
+    "name": "Malak Al Tawouk",
+    "coordinates": [
+      35.5263357,
+      33.8680207
+    ]
+  },
+  {
+    "name": "Malik al-Foul",
+    "coordinates": [
+      35.4797037,
+      33.8977737
+    ]
+  },
+  {
+    "name": "Magasin de santé de Beyrouth",
+    "coordinates": [
+      35.4780171,
+      33.8968046
+    ]
+  },
+  {
+    "name": "Falafel Abou Az-Ziz",
+    "coordinates": [
+      35.5066416,
+      33.8902819
+    ]
+  },
+  {
+    "name": "Falafel Abou Az-Ziz",
+    "coordinates": [
+      35.4877192,
+      33.8954051
+    ]
+  },
+  {
+    "name": "Roi des frites",
+    "coordinates": [
+      35.4803661,
+      33.8959941
+    ]
+  },
+  {
+    "name": "Four As-Sayyida",
+    "coordinates": [
+      35.5728907,
+      33.8575853
+    ]
+  },
+  {
+    "name": "Chamsin",
+    "coordinates": [
+      35.4696068,
+      33.7718744
+    ]
+  },
+  {
+    "name": "The Grand Factory",
+    "coordinates": [
+      35.5421088,
+      33.8997171
+    ]
+  },
+  {
+    "name": "Liban",
+    "coordinates": [
+      35.5976462,
+      33.8054777
+    ]
+  },
+  {
+    "name": "Beyrouth by Bike",
+    "coordinates": [
+      35.5043069,
+      33.9048062
+    ]
+  },
+  {
+    "name": "Repos Al-Qalaat Bdédoun",
+    "coordinates": [
+      35.5649839,
+      33.8067919
+    ]
+  },
+  {
+    "name": "Sainte Famille Maronite",
+    "coordinates": [
+      35.5700191,
+      33.808284
+    ]
+  },
+  {
+    "name": "TSC Plus",
+    "coordinates": [
+      35.5347045,
+      33.8543472
+    ]
+  },
+  {
+    "name": "Hypermarché Bou Khalil",
+    "coordinates": [
+      35.5368758,
+      33.8515442
+    ]
+  },
+  {
+    "name": "Hadath",
+    "coordinates": [
+      35.5276113,
+      33.8283839
+    ]
+  },
+  {
+    "name": "מקדונלד'ס",
+    "coordinates": [
+      35.5701848,
+      33.8543587
+    ]
+  },
+  {
+    "name": "Burger King",
+    "coordinates": [
+      35.57119,
+      33.8548511
+    ]
+  },
+  {
+    "name": "Mabarrat Lycée Al-Kaouthar",
+    "coordinates": [
+      35.4945585,
+      33.8478963
+    ]
+  },
+  {
+    "name": "Mansouriyé",
+    "coordinates": [
+      35.5764838,
+      33.8558774
+    ]
+  },
+  {
+    "name": "Sainte Famille Baabda",
+    "coordinates": [
+      35.5449612,
+      33.8318801
+    ]
+  },
+  {
+    "name": "Societé Génerale",
+    "coordinates": [
+      35.5412794,
+      33.834177
+    ]
+  },
+  {
+    "name": "Aïn Hadath",
+    "coordinates": [
+      35.5296293,
+      33.841019
+    ]
+  },
+  {
+    "name": "Café Younes",
+    "coordinates": [
+      35.4801071,
+      33.8954712
+    ]
+  },
+  {
+    "name": "Statue Béchara El-Khoury",
+    "coordinates": [
+      35.5064411,
+      33.8865659
+    ]
+  },
+  {
+    "name": "Orphelinat al Makassed",
+    "coordinates": [
+      35.5027188,
+      33.8760133
+    ]
+  },
+  {
+    "name": "Mrayjé",
+    "coordinates": [
+      35.5262705,
+      33.8285556
+    ]
+  },
+  {
+    "name": "Galerie Baydoun",
+    "coordinates": [
+      35.5072986,
+      33.8744788
+    ]
+  },
+  {
+    "name": "מקדונלד'ס",
+    "coordinates": [
+      35.5891119,
+      33.9295457
+    ]
+  },
+  {
+    "name": "‘Awaḑīyah",
+    "coordinates": [
+      35.5921623,
+      33.9391897
+    ]
+  },
+  {
+    "name": "Burger King",
+    "coordinates": [
+      35.5882267,
+      33.9249918
+    ]
+  },
+  {
+    "name": "Dunkin' Donuts",
+    "coordinates": [
+      35.6408064,
+      33.9939336
+    ]
+  },
+  {
+    "name": "P.F. Chang's",
+    "coordinates": [
+      35.5296415,
+      33.8625573
+    ]
+  },
+  {
+    "name": "Nasr",
+    "coordinates": [
+      35.6456344,
+      34.1455027
+    ]
+  },
+  {
+    "name": "Mayfouq",
+    "coordinates": [
+      35.7783862,
+      34.1829802
+    ]
+  },
+  {
+    "name": "Messaad",
+    "coordinates": [
+      35.5371068,
+      33.8595141
+    ]
+  },
+  {
+    "name": "Musée de la Marine et de la Faune",
+    "coordinates": [
+      35.6337208,
+      33.9486721
+    ]
+  },
+  {
+    "name": "Babol",
+    "coordinates": [
+      35.5920544,
+      33.9414709
+    ]
+  },
+  {
+    "name": "Kub",
+    "coordinates": [
+      35.6122453,
+      33.9322662
+    ]
+  },
+  {
+    "name": "Moulin d'Or",
+    "coordinates": [
+      35.5931772,
+      33.9320723
+    ]
+  },
+  {
+    "name": "Mikesport",
+    "coordinates": [
+      35.5145023,
+      33.8546124
+    ]
+  },
+  {
+    "name": "Dibah",
+    "coordinates": [
+      35.5619401,
+      33.8904906
+    ]
+  },
+  {
+    "name": "Mikesport",
+    "coordinates": [
+      35.57081,
+      33.9019044
+    ]
+  },
+  {
+    "name": "Pharmacie Ramy",
+    "coordinates": [
+      35.6196051,
+      33.9304385
+    ]
+  },
+  {
+    "name": "Optique Kassouf",
+    "coordinates": [
+      35.5193374,
+      33.8876268
+    ]
+  },
+  {
+    "name": "First National Bank",
+    "coordinates": [
+      35.5209217,
+      33.88676
+    ]
+  },
+  {
+    "name": "First National Bank",
+    "coordinates": [
+      35.5210606,
+      33.8864694
+    ]
+  },
+  {
+    "name": "Hboub",
+    "coordinates": [
+      35.5127225,
+      33.8355366
+    ]
+  },
+  {
+    "name": "Université Libano-Française (ULF)",
+    "coordinates": [
+      35.4883694,
+      33.8973077
+    ]
+  },
+  {
+    "name": "Safa",
+    "coordinates": [
+      35.5138329,
+      33.8548446
+    ]
+  },
+  {
+    "name": "Kabalan Toys",
+    "coordinates": [
+      35.525037,
+      33.845802
+    ]
+  },
+  {
+    "name": "Croix-Rouge libanaise",
+    "coordinates": [
+      35.213435,
+      33.2588237
+    ]
+  },
+  {
+    "name": "Théâtre George V",
+    "coordinates": [
+      35.6097166,
+      33.9658749
+    ]
+  },
+  {
+    "name": "Pharmacie Chaalan",
+    "coordinates": [
+      36.3634359,
+      34.6386194
+    ]
+  },
+  {
+    "name": "Pharmacie Ouâdi Khâled",
+    "coordinates": [
+      36.3457022,
+      34.6601692
+    ]
+  },
+  {
+    "name": "École et Lycée El Bqaïaa",
+    "coordinates": [
+      36.3317645,
+      34.6626323
+    ]
+  },
+  {
+    "name": "Achkout Picnic",
+    "coordinates": [
+      35.7095714,
+      33.9981981
+    ]
+  },
+  {
+    "name": "Fours Ouâdi Khâled",
+    "coordinates": [
+      36.3868827,
+      34.623787
+    ]
+  },
+  {
+    "name": "City Café",
+    "coordinates": [
+      35.4773033,
+      33.8937367
+    ]
+  },
+  {
+    "name": "Hrar",
+    "coordinates": [
+      36.1243756,
+      34.459587
+    ]
+  },
+  {
+    "name": "Golden Tulip",
+    "coordinates": [
+      35.483553,
+      33.8972759
+    ]
+  },
+  {
+    "name": "Four de Boulangerie Spatial",
+    "coordinates": [
+      35.5780298,
+      33.8771915
+    ]
+  },
+  {
+    "name": "Aïn",
+    "coordinates": [
+      36.3705153,
+      34.2246979
+    ]
+  },
+  {
+    "name": "Jus Ar-Rida",
+    "coordinates": [
+      35.5149241,
+      33.8521415
+    ]
+  },
+  {
+    "name": "Botschaft der Republik Türkiye",
+    "coordinates": [
+      35.6042597,
+      33.9185154
+    ]
+  },
+  {
+    "name": "Ambassade d'Autriche",
+    "coordinates": [
+      35.5125428,
+      33.8924331
+    ]
+  },
+  {
+    "name": "Ambassade de la République fédérale d'Allemagne",
+    "coordinates": [
+      35.6166857,
+      33.9207107
+    ]
+  },
+  {
+    "name": "Galerie Ward",
+    "coordinates": [
+      35.52871,
+      33.8884995
+    ]
+  },
+  {
+    "name": "Rayak",
+    "coordinates": [
+      36.0058785,
+      33.8517203
+    ]
+  },
+  {
+    "name": "Chalfoun",
+    "coordinates": [
+      36.0050175,
+      33.8498715
+    ]
+  },
+  {
+    "name": "Dallol",
+    "coordinates": [
+      36.0150753,
+      33.8499107
+    ]
+  },
+  {
+    "name": "Suoermarché Mroué",
+    "coordinates": [
+      35.4378376,
+      33.1205462
+    ]
+  },
+  {
+    "name": "Restaurant Abou Maher",
+    "coordinates": [
+      35.4748839,
+      33.7799042
+    ]
+  },
+  {
+    "name": "Ghosta",
+    "coordinates": [
+      35.6721905,
+      33.9894941
+    ]
+  },
+  {
+    "name": "מקדונלד'ס",
+    "coordinates": [
+      35.3796219,
+      33.558823
+    ]
+  },
+  {
+    "name": "Le Régal",
+    "coordinates": [
+      35.5466121,
+      33.8522864
+    ]
+  },
+  {
+    "name": "Kfar Chima",
+    "coordinates": [
+      35.5274621,
+      33.8229839
+    ]
+  },
+  {
+    "name": "Statue de Youssef Bey Karam Ehden",
+    "coordinates": [
+      35.9667251,
+      34.2898353
+    ]
+  },
+  {
+    "name": "Corps de Youssef Bey Karam",
+    "coordinates": [
+      35.9669986,
+      34.2899638
+    ]
+  },
+  {
+    "name": "Groupe Bodon",
+    "coordinates": [
+      35.825643,
+      34.4478986
+    ]
+  },
+  {
+    "name": "Western Union",
+    "coordinates": [
+      36.007328,
+      33.8503355
+    ]
+  },
+  {
+    "name": "Hawa Tchicken",
+    "coordinates": [
+      35.571657,
+      33.8551245
+    ]
+  },
+  {
+    "name": "Chaaya et Azar S.à r.l",
+    "coordinates": [
+      35.5642465,
+      33.8884661
+    ]
+  },
+  {
+    "name": "Bchaaalé",
+    "coordinates": [
+      35.8221933,
+      34.2018361
+    ]
+  },
+  {
+    "name": "Cell Mosawi",
+    "coordinates": [
+      35.2175677,
+      33.2651587
+    ]
+  },
+  {
+    "name": "AUC Cafe",
+    "coordinates": [
+      35.2176225,
+      33.2650725
+    ]
+  },
+  {
+    "name": "Pharmacie Samaha",
+    "coordinates": [
+      35.542243,
+      33.8779486
+    ]
+  },
+  {
+    "name": "BOUMERDES LE ROCHER",
+    "coordinates": [
+      35.7101203,
+      33.9134819
+    ]
+  },
+  {
+    "name": "Al Finiq",
+    "coordinates": [
+      35.6468801,
+      34.0108465
+    ]
+  },
+  {
+    "name": "Diwan Beirut",
+    "coordinates": [
+      35.5210997,
+      33.8922672
+    ]
+  },
+  {
+    "name": "Aley",
+    "coordinates": [
+      35.6035763,
+      33.8081189
+    ]
+  },
+  {
+    "name": "Aley",
+    "coordinates": [
+      35.5983833,
+      33.7986443
+    ]
+  },
+  {
+    "name": "Baalbek",
+    "coordinates": [
+      35.4836073,
+      33.8648499
+    ]
+  },
+  {
+    "name": "Cliniques Ouâdi Khâled - Station",
+    "coordinates": [
+      36.3785109,
+      34.6304927
+    ]
+  },
+  {
+    "name": "Clinique Docteur Berri Al-Asaad",
+    "coordinates": [
+      36.3894353,
+      34.6215041
+    ]
+  },
+  {
+    "name": "Centre Municipal de Ouâdi Khâled",
+    "coordinates": [
+      36.3865984,
+      34.6246269
+    ]
+  },
+  {
+    "name": "Rajem Issa",
+    "coordinates": [
+      36.3856975,
+      34.6235015
+    ]
+  },
+  {
+    "name": "Café Aldaraj",
+    "coordinates": [
+      36.3899755,
+      34.622904
+    ]
+  },
+  {
+    "name": "École Rajem Khalaf",
+    "coordinates": [
+      36.3882808,
+      34.6228566
+    ]
+  },
+  {
+    "name": "Al-Asaad",
+    "coordinates": [
+      36.3891532,
+      34.6231025
+    ]
+  },
+  {
+    "name": "Lycée Officiel Ouâdi Khâled",
+    "coordinates": [
+      36.3893785,
+      34.6212148
+    ]
+  },
+  {
+    "name": "Clinique Docteur Rami Al-Asaad",
+    "coordinates": [
+      36.388867,
+      34.6233328
+    ]
+  },
+  {
+    "name": "Salon Raïd",
+    "coordinates": [
+      36.3858659,
+      34.625346
+    ]
+  },
+  {
+    "name": "Abdo Allemagne",
+    "coordinates": [
+      35.5872473,
+      33.9175329
+    ]
+  },
+  {
+    "name": "Voitures Hassoun",
+    "coordinates": [
+      36.3621551,
+      34.6412847
+    ]
+  },
+  {
+    "name": "Bakkar Tchicken",
+    "coordinates": [
+      36.3467782,
+      34.6609365
+    ]
+  },
+  {
+    "name": "Messaad",
+    "coordinates": [
+      35.6489922,
+      34.1247169
+    ]
+  },
+  {
+    "name": "Falafel Abou Saoud",
+    "coordinates": [
+      36.3748873,
+      34.631038
+    ]
+  },
+  {
+    "name": "Bijoux Abou Arab",
+    "coordinates": [
+      36.3457407,
+      34.6602028
+    ]
+  },
+  {
+    "name": "Roberto Pizza",
+    "coordinates": [
+      35.5506477,
+      33.878547
+    ]
+  },
+  {
+    "name": "Baraachit",
+    "coordinates": [
+      35.4416423,
+      33.1808593
+    ]
+  },
+  {
+    "name": "Ciments Sibline",
+    "coordinates": [
+      35.4240697,
+      33.6256419
+    ]
+  },
+  {
+    "name": "Hôpital Serhal",
+    "coordinates": [
+      35.6085047,
+      33.9149893
+    ]
+  },
+  {
+    "name": "Cappuccino Grand Café",
+    "coordinates": [
+      35.4988125,
+      33.9033963
+    ]
+  },
+  {
+    "name": "Chouf",
+    "coordinates": [
+      35.7022716,
+      33.7052726
+    ]
+  },
+  {
+    "name": "Gemmayzé",
+    "coordinates": [
+      35.5246215,
+      33.896427
+    ]
+  },
+  {
+    "name": "Grotte de Jeita",
+    "coordinates": [
+      35.6441077,
+      33.9439055
+    ]
+  },
+  {
+    "name": "Chouf",
+    "coordinates": [
+      35.601701,
+      33.666844
+    ]
+  },
+  {
+    "name": "Wardieh Hamrâ",
+    "coordinates": [
+      35.4869302,
+      33.896653
+    ]
+  },
+  {
+    "name": "Baakline",
+    "coordinates": [
+      35.5584169,
+      33.6785758
+    ]
+  },
+  {
+    "name": "Baakline",
+    "coordinates": [
+      35.5583749,
+      33.6755653
+    ]
+  },
+  {
+    "name": "Pharmacie Koraytem",
+    "coordinates": [
+      35.4775232,
+      33.8898955
+    ]
+  },
+  {
+    "name": "Aïn Mreissé",
+    "coordinates": [
+      35.4892609,
+      33.8999011
+    ]
+  },
+  {
+    "name": "AltCity",
+    "coordinates": [
+      35.4798287,
+      33.896088
+    ]
+  },
+  {
+    "name": "Jdayel",
+    "coordinates": [
+      35.5029576,
+      33.8709215
+    ]
+  },
+  {
+    "name": "Aley",
+    "coordinates": [
+      35.608249,
+      33.8070522
+    ]
+  },
+  {
+    "name": "Aïtat Aïtat",
+    "coordinates": [
+      35.5545239,
+      33.7890148
+    ]
+  },
+  {
+    "name": "Saint Georges Zouk Mikael",
+    "coordinates": [
+      35.6235371,
+      33.9641992
+    ]
+  },
+  {
+    "name": "Pharmacie Chehab",
+    "coordinates": [
+      35.5024125,
+      33.8893223
+    ]
+  },
+  {
+    "name": "Sainte Léa",
+    "coordinates": [
+      35.6199286,
+      33.9587592
+    ]
+  },
+  {
+    "name": "Ras Beyrouth",
+    "coordinates": [
+      35.4769231,
+      33.8937604
+    ]
+  },
+  {
+    "name": "Wardieh Rue El Hamrâ",
+    "coordinates": [
+      35.4871417,
+      33.8964385
+    ]
+  },
+  {
+    "name": "Abir Barja",
+    "coordinates": [
+      35.4318289,
+      33.6524173
+    ]
+  },
+  {
+    "name": "Beyrouth",
+    "coordinates": [
+      35.4796796,
+      33.888645
+    ]
+  },
+  {
+    "name": "Pharma Laïf",
+    "coordinates": [
+      35.4970058,
+      33.8777602
+    ]
+  },
+  {
+    "name": "Damour",
+    "coordinates": [
+      35.4543881,
+      33.728541
+    ]
+  },
+  {
+    "name": "Pharmacie Jalloul",
+    "coordinates": [
+      35.4995522,
+      33.8798911
+    ]
+  },
+  {
+    "name": "Pharmacie Phénicia Aaramoûn",
+    "coordinates": [
+      35.4867617,
+      33.7818657
+    ]
+  },
+  {
+    "name": "Aanout",
+    "coordinates": [
+      35.5192587,
+      33.6266761
+    ]
+  },
+  {
+    "name": "Nouvelle Rima",
+    "coordinates": [
+      35.4948745,
+      33.8897059
+    ]
+  },
+  {
+    "name": "Jbeil",
+    "coordinates": [
+      35.4977215,
+      33.8884251
+    ]
+  },
+  {
+    "name": "Berty Achrafiyé",
+    "coordinates": [
+      35.5188118,
+      33.8880888
+    ]
+  },
+  {
+    "name": "Weil Ker Massiiteh",
+    "coordinates": [
+      35.4910661,
+      33.8722952
+    ]
+  },
+  {
+    "name": "Sâlim Ras Beyrouth",
+    "coordinates": [
+      35.4819059,
+      33.8908167
+    ]
+  },
+  {
+    "name": "Keyfoun",
+    "coordinates": [
+      35.5623828,
+      33.7850349
+    ]
+  },
+  {
+    "name": "Aley",
+    "coordinates": [
+      35.5940074,
+      33.8053016
+    ]
+  },
+  {
+    "name": "Dalhoun Dalhoun",
+    "coordinates": [
+      35.4715933,
+      33.6224152
+    ]
+  },
+  {
+    "name": "Baysour",
+    "coordinates": [
+      35.5674437,
+      33.7677585
+    ]
+  },
+  {
+    "name": "Pharmacie Bareà",
+    "coordinates": [
+      35.4872323,
+      33.7863415
+    ]
+  },
+  {
+    "name": "Pharma Ka Doha Aaramoûn",
+    "coordinates": [
+      35.4879004,
+      33.7828924
+    ]
+  },
+  {
+    "name": "Barja",
+    "coordinates": [
+      35.4510558,
+      33.6474164
+    ]
+  },
+  {
+    "name": "Adonis",
+    "coordinates": [
+      35.614006,
+      33.9609565
+    ]
+  },
+  {
+    "name": "Adonis",
+    "coordinates": [
+      35.6092036,
+      33.9663878
+    ]
+  },
+  {
+    "name": "Beyrouth",
+    "coordinates": [
+      35.4737359,
+      33.8890294
+    ]
+  },
+  {
+    "name": "Foul et houmous",
+    "coordinates": [
+      35.5557187,
+      33.8936584
+    ]
+  },
+  {
+    "name": "DPA Publicité & Impression",
+    "coordinates": [
+      35.5389481,
+      33.8952763
+    ]
+  },
+  {
+    "name": "Angie's Coffee Shop",
+    "coordinates": [
+      35.521876,
+      33.8830542
+    ]
+  },
+  {
+    "name": "Ghadir",
+    "coordinates": [
+      35.631653,
+      33.978141
+    ]
+  },
+  {
+    "name": "Adonis",
+    "coordinates": [
+      35.6121292,
+      33.9670903
+    ]
+  },
+  {
+    "name": "St Elie Zalka",
+    "coordinates": [
+      35.5758899,
+      33.9025296
+    ]
+  },
+  {
+    "name": "Saint-Élie Antélias",
+    "coordinates": [
+      35.5896778,
+      33.9141116
+    ]
+  },
+  {
+    "name": "Dbayé",
+    "coordinates": [
+      35.5891628,
+      33.9279097
+    ]
+  },
+  {
+    "name": "Silver Pazar",
+    "coordinates": [
+      35.8371409,
+      34.4394387
+    ]
+  },
+  {
+    "name": "Hajj & Omra",
+    "coordinates": [
+      35.8375124,
+      34.4399563
+    ]
+  },
+  {
+    "name": "Antélias Antélias",
+    "coordinates": [
+      35.5876891,
+      33.9146776
+    ]
+  },
+  {
+    "name": "Haddâd Beït ech Chaar",
+    "coordinates": [
+      35.6237891,
+      33.9251959
+    ]
+  },
+  {
+    "name": "Pharmacie Saint Eliya",
+    "coordinates": [
+      35.6017106,
+      33.9448668
+    ]
+  },
+  {
+    "name": "Rayfoun",
+    "coordinates": [
+      35.7084318,
+      33.9780808
+    ]
+  },
+  {
+    "name": "Antélias",
+    "coordinates": [
+      35.5900002,
+      33.9093861
+    ]
+  },
+  {
+    "name": "Antélias",
+    "coordinates": [
+      35.5959376,
+      33.9159974
+    ]
+  },
+  {
+    "name": "Antélias",
+    "coordinates": [
+      35.591777,
+      33.9135957
+    ]
+  },
+  {
+    "name": "Laverie Plaza",
+    "coordinates": [
+      35.4869465,
+      33.8902191
+    ]
+  },
+  {
+    "name": "Aïntoura",
+    "coordinates": [
+      35.6286546,
+      33.9615312
+    ]
+  },
+  {
+    "name": "Bqennaya",
+    "coordinates": [
+      35.5886568,
+      33.8997013
+    ]
+  },
+  {
+    "name": "Bqennaya",
+    "coordinates": [
+      35.5862221,
+      33.9013377
+    ]
+  },
+  {
+    "name": "Bqennaya",
+    "coordinates": [
+      35.5878998,
+      33.905947
+    ]
+  },
+  {
+    "name": "Aïntoura",
+    "coordinates": [
+      35.6358293,
+      33.9568056
+    ]
+  },
+  {
+    "name": "Bâtiment Nassif Chirurgie Plastique Docteur Imad Chehata",
+    "coordinates": [
+      35.4865885,
+      33.8967312
+    ]
+  },
+  {
+    "name": "Adonis",
+    "coordinates": [
+      35.6144558,
+      33.9629254
+    ]
+  },
+  {
+    "name": "2 Adonis",
+    "coordinates": [
+      35.618478,
+      33.9618455
+    ]
+  },
+  {
+    "name": "Adonis",
+    "coordinates": [
+      35.6137628,
+      33.9670213
+    ]
+  },
+  {
+    "name": "Naccache",
+    "coordinates": [
+      35.5951039,
+      33.9184499
+    ]
+  },
+  {
+    "name": "Light House Manara",
+    "coordinates": [
+      35.4746803,
+      33.897533
+    ]
+  },
+  {
+    "name": "Centre Venezuela",
+    "coordinates": [
+      35.6302251,
+      33.982559
+    ]
+  },
+  {
+    "name": "Az Zayn",
+    "coordinates": [
+      35.4872138,
+      33.8898884
+    ]
+  },
+  {
+    "name": "Ballouné",
+    "coordinates": [
+      35.6779543,
+      33.9504761
+    ]
+  },
+  {
+    "name": "Café Barjees",
+    "coordinates": [
+      35.4776069,
+      33.8963644
+    ]
+  },
+  {
+    "name": "Rania Zalqa Rue Biâqoûte",
+    "coordinates": [
+      35.5795044,
+      33.8964364
+    ]
+  },
+  {
+    "name": "Beit Yaaqout",
+    "coordinates": [
+      35.5810588,
+      33.8963181
+    ]
+  },
+  {
+    "name": "Antélias",
+    "coordinates": [
+      35.5856418,
+      33.9130006
+    ]
+  },
+  {
+    "name": "Ghriss Dekouané",
+    "coordinates": [
+      35.5465001,
+      33.8766234
+    ]
+  },
+  {
+    "name": "Chalhoub Sebtié",
+    "coordinates": [
+      35.5609004,
+      33.8821389
+    ]
+  },
+  {
+    "name": "Kinda Fanar",
+    "coordinates": [
+      35.563139,
+      33.8804233
+    ]
+  },
+  {
+    "name": "Biâqoûte Biâqoûte",
+    "coordinates": [
+      35.5831145,
+      33.8935271
+    ]
+  },
+  {
+    "name": "Chirine Qanaba Barmana",
+    "coordinates": [
+      35.6393143,
+      33.8879249
+    ]
+  },
+  {
+    "name": "Saaxil",
+    "coordinates": [
+      35.506218,
+      33.8561925
+    ]
+  },
+  {
+    "name": "Pharmacie Iman",
+    "coordinates": [
+      35.4870215,
+      33.8875207
+    ]
+  },
+  {
+    "name": "Ain Ed Delb",
+    "coordinates": [
+      35.4050118,
+      33.5493292
+    ]
+  },
+  {
+    "name": "Kabsseh",
+    "coordinates": [
+      35.4685593,
+      33.7713766
+    ]
+  },
+  {
+    "name": "Dekouané",
+    "coordinates": [
+      35.5594522,
+      33.8698154
+    ]
+  },
+  {
+    "name": "Cynthias Macalles",
+    "coordinates": [
+      35.5566275,
+      33.8598978
+    ]
+  },
+  {
+    "name": "Lotus Bourj Hammoud",
+    "coordinates": [
+      35.5362306,
+      33.893322
+    ]
+  },
+  {
+    "name": "Antélias",
+    "coordinates": [
+      35.5888383,
+      33.9184227
+    ]
+  },
+  {
+    "name": "Naccache",
+    "coordinates": [
+      35.6004395,
+      33.9285284
+    ]
+  },
+  {
+    "name": "Pharma Point Baouchriyé",
+    "coordinates": [
+      35.552268,
+      33.8886814
+    ]
+  },
+  {
+    "name": "Arax Bourj Hammoud",
+    "coordinates": [
+      35.5396166,
+      33.8942537
+    ]
+  },
+  {
+    "name": "Sinn El Fill",
+    "coordinates": [
+      35.539736,
+      33.8807264
+    ]
+  },
+  {
+    "name": "Beit Yaaqout",
+    "coordinates": [
+      35.5860429,
+      33.8963178
+    ]
+  },
+  {
+    "name": "Heart Beat Rabweh",
+    "coordinates": [
+      35.6212842,
+      33.9105688
+    ]
+  },
+  {
+    "name": "Baabdat",
+    "coordinates": [
+      35.6579258,
+      33.8894413
+    ]
+  },
+  {
+    "name": "Maqsoud Mazraat Yachou",
+    "coordinates": [
+      35.6334075,
+      33.930061
+    ]
+  },
+  {
+    "name": "Ballouné",
+    "coordinates": [
+      35.6799965,
+      33.9523582
+    ]
+  },
+  {
+    "name": "Ajaltoun",
+    "coordinates": [
+      35.6855931,
+      33.9629689
+    ]
+  },
+  {
+    "name": "Achqout",
+    "coordinates": [
+      35.7031041,
+      33.9820557
+    ]
+  },
+  {
+    "name": "Centre Offre Joie - Kfifane",
+    "coordinates": [
+      35.7175332,
+      34.2316832
+    ]
+  },
+  {
+    "name": "Supermarché Khoury",
+    "coordinates": [
+      35.7150534,
+      34.2202044
+    ]
+  },
+  {
+    "name": "Café Jrâne",
+    "coordinates": [
+      35.7144742,
+      34.2205176
+    ]
+  },
+  {
+    "name": "Sainte Léa Aïn Saadé",
+    "coordinates": [
+      35.5888259,
+      33.8784801
+    ]
+  },
+  {
+    "name": "Pharma Vita Roumié",
+    "coordinates": [
+      35.5888942,
+      33.8804111
+    ]
+  },
+  {
+    "name": "Bsalim",
+    "coordinates": [
+      35.6100036,
+      33.8973453
+    ]
+  },
+  {
+    "name": "Bsalim",
+    "coordinates": [
+      35.5940946,
+      33.9023177
+    ]
+  },
+  {
+    "name": "Saint Charles Mtayleb",
+    "coordinates": [
+      35.6171796,
+      33.9244781
+    ]
+  },
+  {
+    "name": "Naccache",
+    "coordinates": [
+      35.5979338,
+      33.9264571
+    ]
+  },
+  {
+    "name": "Salon wissam bou ghosn",
+    "coordinates": [
+      35.5982382,
+      33.9003137
+    ]
+  },
+  {
+    "name": "Aayroun",
+    "coordinates": [
+      35.7022612,
+      33.9092818
+    ]
+  },
+  {
+    "name": "Choueir Choueir",
+    "coordinates": [
+      35.7098454,
+      33.9113592
+    ]
+  },
+  {
+    "name": "Btghrine",
+    "coordinates": [
+      35.7471157,
+      33.928601
+    ]
+  },
+  {
+    "name": "Chouya",
+    "coordinates": [
+      35.7070924,
+      33.9252593
+    ]
+  },
+  {
+    "name": "Bikfaya",
+    "coordinates": [
+      35.6881472,
+      33.9208992
+    ]
+  },
+  {
+    "name": "Bharssaf",
+    "coordinates": [
+      35.6669307,
+      33.9146315
+    ]
+  },
+  {
+    "name": "Pharmacie Saint Michel",
+    "coordinates": [
+      35.6777882,
+      33.9253918
+    ]
+  },
+  {
+    "name": "Jounieh",
+    "coordinates": [
+      35.6293796,
+      33.9832467
+    ]
+  },
+  {
+    "name": "Bsalim",
+    "coordinates": [
+      35.5920478,
+      33.9076877
+    ]
+  },
+  {
+    "name": "Pharmacie Donavie",
+    "coordinates": [
+      35.6591972,
+      34.0176139
+    ]
+  },
+  {
+    "name": "Dekouané",
+    "coordinates": [
+      35.5426687,
+      33.8824105
+    ]
+  },
+  {
+    "name": "Clinique Achkout",
+    "coordinates": [
+      35.7076684,
+      33.9909744
+    ]
+  },
+  {
+    "name": "Grand Hôtel",
+    "coordinates": [
+      35.4753419,
+      33.9004298
+    ]
+  },
+  {
+    "name": "Claudine Aïn Saadé",
+    "coordinates": [
+      35.5706427,
+      33.8679748
+    ]
+  },
+  {
+    "name": "Batroun",
+    "coordinates": [
+      35.6653774,
+      34.2463459
+    ]
+  },
+  {
+    "name": "Pharmacie Saint-Charbel",
+    "coordinates": [
+      35.5373822,
+      33.8680719
+    ]
+  },
+  {
+    "name": "Mira",
+    "coordinates": [
+      35.5744255,
+      33.8549642
+    ]
+  },
+  {
+    "name": "New Cherfan Aïn Saadé",
+    "coordinates": [
+      35.5908145,
+      33.8582198
+    ]
+  },
+  {
+    "name": "Sarba Sarba",
+    "coordinates": [
+      35.6230703,
+      33.9794918
+    ]
+  },
+  {
+    "name": "André Marcha",
+    "coordinates": [
+      35.5141194,
+      33.8905356
+    ]
+  },
+  {
+    "name": "Hadath",
+    "coordinates": [
+      35.5260296,
+      33.8397375
+    ]
+  },
+  {
+    "name": "Sebaa",
+    "coordinates": [
+      35.5087763,
+      33.8386062
+    ]
+  },
+  {
+    "name": "Corée du Sud",
+    "coordinates": [
+      35.5247927,
+      33.8478639
+    ]
+  },
+  {
+    "name": "Delta Center",
+    "coordinates": [
+      35.526435,
+      33.8459667
+    ]
+  },
+  {
+    "name": "Al-Qaïm",
+    "coordinates": [
+      35.5148057,
+      33.8528957
+    ]
+  },
+  {
+    "name": "Rubi",
+    "coordinates": [
+      35.4945421,
+      33.8956432
+    ]
+  },
+  {
+    "name": "El-Ouatouât",
+    "coordinates": [
+      35.4941669,
+      33.8937581
+    ]
+  },
+  {
+    "name": "Pharma Laïf",
+    "coordinates": [
+      35.5398744,
+      33.8546592
+    ]
+  },
+  {
+    "name": "Shu‘ayb",
+    "coordinates": [
+      35.5185521,
+      33.8453901
+    ]
+  },
+  {
+    "name": "Maa Althahab",
+    "coordinates": [
+      35.4841202,
+      33.8979292
+    ]
+  },
+  {
+    "name": "Ar Razi",
+    "coordinates": [
+      35.5103585,
+      33.8594571
+    ]
+  },
+  {
+    "name": "Pharmacie Salem",
+    "coordinates": [
+      35.4905095,
+      33.780763
+    ]
+  },
+  {
+    "name": "Sharaf ad Din",
+    "coordinates": [
+      35.506711,
+      33.8535008
+    ]
+  },
+  {
+    "name": "Al Rayyan",
+    "coordinates": [
+      35.5185761,
+      33.8487578
+    ]
+  },
+  {
+    "name": "Pharma Care",
+    "coordinates": [
+      35.5236797,
+      33.8539972
+    ]
+  },
+  {
+    "name": "Al Hurah",
+    "coordinates": [
+      35.5117088,
+      33.8565588
+    ]
+  },
+  {
+    "name": "Pharma Beyrouth",
+    "coordinates": [
+      35.4991892,
+      33.8915857
+    ]
+  },
+  {
+    "name": "Lilies",
+    "coordinates": [
+      35.4863765,
+      33.7775729
+    ]
+  },
+  {
+    "name": "Al Watan",
+    "coordinates": [
+      35.4549632,
+      33.7369383
+    ]
+  },
+  {
+    "name": "Al-Qassim",
+    "coordinates": [
+      35.5100331,
+      33.8502354
+    ]
+  },
+  {
+    "name": "Aramoun",
+    "coordinates": [
+      35.519901,
+      33.7603312
+    ]
+  },
+  {
+    "name": "Sainte Rita",
+    "coordinates": [
+      35.5775559,
+      33.8837494
+    ]
+  },
+  {
+    "name": "Pharmacie Le Nouveau Salam",
+    "coordinates": [
+      35.47224,
+      33.7762531
+    ]
+  },
+  {
+    "name": "Al-Zaitounah",
+    "coordinates": [
+      35.4721693,
+      33.8903354
+    ]
+  },
+  {
+    "name": "École Européenne",
+    "coordinates": [
+      35.4876063,
+      33.7829518
+    ]
+  },
+  {
+    "name": "Djellal",
+    "coordinates": [
+      35.5126588,
+      33.850742
+    ]
+  },
+  {
+    "name": "Nahlé",
+    "coordinates": [
+      35.4536157,
+      33.7473048
+    ]
+  },
+  {
+    "name": "Jabal Ibrahim",
+    "coordinates": [
+      35.4993143,
+      33.8814148
+    ]
+  },
+  {
+    "name": "Husn",
+    "coordinates": [
+      35.5092091,
+      33.8479688
+    ]
+  },
+  {
+    "name": "Karkouty",
+    "coordinates": [
+      35.4874866,
+      33.7898864
+    ]
+  },
+  {
+    "name": "Pharmacie Akoum",
+    "coordinates": [
+      35.490272,
+      33.7833457
+    ]
+  },
+  {
+    "name": "El Manar",
+    "coordinates": [
+      35.5048408,
+      33.8350445
+    ]
+  },
+  {
+    "name": "Andira Qornâyel",
+    "coordinates": [
+      35.7263264,
+      33.8503211
+    ]
+  },
+  {
+    "name": "Metn",
+    "coordinates": [
+      35.6597243,
+      33.8486074
+    ]
+  },
+  {
+    "name": "Saint-Antoine Dekouané",
+    "coordinates": [
+      35.546218,
+      33.8846066
+    ]
+  },
+  {
+    "name": "Kneissé Fanar",
+    "coordinates": [
+      35.575067,
+      33.8834812
+    ]
+  },
+  {
+    "name": "Queen Market",
+    "coordinates": [
+      35.5445997,
+      33.8910302
+    ]
+  },
+  {
+    "name": "Baalbek",
+    "coordinates": [
+      36.1799181,
+      33.9956044
+    ]
+  },
+  {
+    "name": "Roumiyé Ammâr",
+    "coordinates": [
+      35.6047756,
+      33.8132207
+    ]
+  },
+  {
+    "name": "Baalbek",
+    "coordinates": [
+      36.2087286,
+      34.0073935
+    ]
+  },
+  {
+    "name": "Abdallah Al-Sayyid Ahmed",
+    "coordinates": [
+      35.5268723,
+      33.8215897
+    ]
+  },
+  {
+    "name": "Rima Semara",
+    "coordinates": [
+      35.519684,
+      33.85611
+    ]
+  },
+  {
+    "name": "Barrage Bouchrié",
+    "coordinates": [
+      35.5572927,
+      33.8846662
+    ]
+  },
+  {
+    "name": "Café Achrafiyé",
+    "coordinates": [
+      35.5211054,
+      33.8900153
+    ]
+  },
+  {
+    "name": "Pharmacie Spears",
+    "coordinates": [
+      35.4913138,
+      33.8943885
+    ]
+  },
+  {
+    "name": "Centre Toufic Tabbara",
+    "coordinates": [
+      35.4901001,
+      33.8921945
+    ]
+  },
+  {
+    "name": "Ambassade d'Australie",
+    "coordinates": [
+      35.5000573,
+      33.8955948
+    ]
+  },
+  {
+    "name": "Ambassade du Royaume-Uni",
+    "coordinates": [
+      35.4996406,
+      33.895097
+    ]
+  },
+  {
+    "name": "Ambassade du Brésil",
+    "coordinates": [
+      35.4996719,
+      33.8952011
+    ]
+  },
+  {
+    "name": "Bank Audi",
+    "coordinates": [
+      35.5403974,
+      33.8935546
+    ]
+  },
+  {
+    "name": "Borsalino 72",
+    "coordinates": [
+      35.5185962,
+      33.8949603
+    ]
+  },
+  {
+    "name": "Café & Beliardo Dali",
+    "coordinates": [
+      35.8226843,
+      33.6758921
+    ]
+  },
+  {
+    "name": "Aluminium Waïl Al-Qâdri et Frères",
+    "coordinates": [
+      35.8229041,
+      33.6756703
+    ]
+  },
+  {
+    "name": "Aluminium Waïl Al-Qâdri",
+    "coordinates": [
+      35.8226279,
+      33.6758942
+    ]
+  },
+  {
+    "name": "Al Bazri",
+    "coordinates": [
+      35.3800594,
+      33.5619777
+    ]
+  },
+  {
+    "name": "Traducteur Joseph",
+    "coordinates": [
+      35.5384205,
+      33.8930179
+    ]
+  },
+  {
+    "name": "Traducteur Kishishian",
+    "coordinates": [
+      35.5381371,
+      33.8949299
+    ]
+  },
+  {
+    "name": "Al Bazri",
+    "coordinates": [
+      35.3769075,
+      33.5682766
+    ]
+  },
+  {
+    "name": "Notre Dame Chawieh",
+    "coordinates": [
+      35.6582362,
+      33.9324785
+    ]
+  },
+  {
+    "name": "Balkoumi",
+    "coordinates": [
+      35.493206,
+      33.8255447
+    ]
+  },
+  {
+    "name": "Antélias",
+    "coordinates": [
+      35.6068341,
+      33.9152809
+    ]
+  },
+  {
+    "name": "White Hotel",
+    "coordinates": [
+      35.6844277,
+      34.0394999
+    ]
+  },
+  {
+    "name": "Tripoli",
+    "coordinates": [
+      35.8222542,
+      34.4222216
+    ]
+  },
+  {
+    "name": "Hot Pizza Tranilo",
+    "coordinates": [
+      35.8267727,
+      34.4231701
+    ]
+  },
+  {
+    "name": "Tripoli",
+    "coordinates": [
+      35.834531,
+      34.4325331
+    ]
+  },
+  {
+    "name": "Tripoli",
+    "coordinates": [
+      35.841841,
+      34.4382258
+    ]
+  },
+  {
+    "name": "Bqennaya",
+    "coordinates": [
+      35.5860483,
+      33.9037487
+    ]
+  },
+  {
+    "name": "Maison Kharsa",
+    "coordinates": [
+      35.4085002,
+      33.1465083
+    ]
+  },
+  {
+    "name": "Ghriss",
+    "coordinates": [
+      35.6382056,
+      33.885046
+    ]
+  },
+  {
+    "name": "Eco Market",
+    "coordinates": [
+      35.6442767,
+      33.8876635
+    ]
+  },
+  {
+    "name": "dani's dinner",
+    "coordinates": [
+      35.6391396,
+      33.8855255
+    ]
+  },
+  {
+    "name": "Résidence égyptienne",
+    "coordinates": [
+      35.4759247,
+      33.7574926
+    ]
+  },
+  {
+    "name": "Théâtre Chateau Trianon",
+    "coordinates": [
+      35.5746156,
+      33.9035688
+    ]
+  },
+  {
+    "name": "Belvédère Est de Deïr el Qalaa",
+    "coordinates": [
+      35.5985657,
+      33.8544702
+    ]
+  },
+  {
+    "name": "Almanara",
+    "coordinates": [
+      35.4700529,
+      33.900443
+    ]
+  },
+  {
+    "name": "Place de l'Étoile",
+    "coordinates": [
+      35.5046127,
+      33.8963354
+    ]
+  },
+  {
+    "name": "Dunkin' Donuts",
+    "coordinates": [
+      35.5068603,
+      33.8968148
+    ]
+  },
+  {
+    "name": "Lieu de Travail Ahmad",
+    "coordinates": [
+      35.4819076,
+      33.8909876
+    ]
+  },
+  {
+    "name": "Sandra Nasr",
+    "coordinates": [
+      35.6592271,
+      33.9573673
+    ]
+  },
+  {
+    "name": "Ambassade de Norvège",
+    "coordinates": [
+      35.5000469,
+      33.8956962
+    ]
+  },
+  {
+    "name": "Ambassade de Norvège",
+    "coordinates": [
+      35.4983303,
+      33.8988549
+    ]
+  },
+  {
+    "name": "Pharmacie Ismaël",
+    "coordinates": [
+      35.4853655,
+      33.8873168
+    ]
+  },
+  {
+    "name": "Aïntoura",
+    "coordinates": [
+      35.644632,
+      33.9563435
+    ]
+  },
+  {
+    "name": "Bâssîl Ghosta",
+    "coordinates": [
+      35.6694881,
+      33.9845917
+    ]
+  },
+  {
+    "name": "Riwaq Beyrouth",
+    "coordinates": [
+      35.5318181,
+      33.8953433
+    ]
+  },
+  {
+    "name": "Snack al Mathaf",
+    "coordinates": [
+      35.515474,
+      33.8791907
+    ]
+  },
+  {
+    "name": "Hippodrome de Béryte",
+    "coordinates": [
+      35.4999211,
+      33.8972054
+    ]
+  },
+  {
+    "name": "Beyrouth",
+    "coordinates": [
+      35.4853677,
+      33.8813917
+    ]
+  },
+  {
+    "name": "Abu Hassan",
+    "coordinates": [
+      35.4735952,
+      33.894527
+    ]
+  },
+  {
+    "name": "Zkrite",
+    "coordinates": [
+      35.6299333,
+      33.9366818
+    ]
+  },
+  {
+    "name": "Meziane",
+    "coordinates": [
+      35.4840004,
+      33.8957078
+    ]
+  },
+  {
+    "name": "T Marbouta",
+    "coordinates": [
+      35.4828701,
+      33.8958908
+    ]
+  },
+  {
+    "name": "El Mesmakji",
+    "coordinates": [
+      35.5235423,
+      33.867519
+    ]
+  },
+  {
+    "name": "Fondation Rabab Sader",
+    "coordinates": [
+      35.2077227,
+      33.2666301
+    ]
+  },
+  {
+    "name": "Collège des Apôtres",
+    "coordinates": [
+      35.633128,
+      33.9821264
+    ]
+  },
+  {
+    "name": "New Shaïlé",
+    "coordinates": [
+      35.6528813,
+      33.9586848
+    ]
+  },
+  {
+    "name": "Ballouné",
+    "coordinates": [
+      35.6722771,
+      33.9522346
+    ]
+  },
+  {
+    "name": "Aabey",
+    "coordinates": [
+      35.5338781,
+      33.734992
+    ]
+  },
+  {
+    "name": "Alliance Française",
+    "coordinates": [
+      35.5129564,
+      33.8803283
+    ]
+  },
+  {
+    "name": "Caribou Coffee",
+    "coordinates": [
+      35.5891045,
+      33.9235022
+    ]
+  },
+  {
+    "name": "Mleeta",
+    "coordinates": [
+      35.5260439,
+      33.4566854
+    ]
+  },
+  {
+    "name": "Nissan",
+    "coordinates": [
+      35.6498794,
+      34.0108536
+    ]
+  },
+  {
+    "name": "Ambassade de la République fédérale d'Allemagne",
+    "coordinates": [
+      35.544709,
+      33.8825421
+    ]
+  },
+  {
+    "name": "Az-Zahraoui Hamra",
+    "coordinates": [
+      35.4834058,
+      33.8930852
+    ]
+  },
+  {
+    "name": "As Sarur",
+    "coordinates": [
+      35.6791089,
+      34.0350727
+    ]
+  },
+  {
+    "name": "Dabas",
+    "coordinates": [
+      35.5176743,
+      33.8153277
+    ]
+  },
+  {
+    "name": "Bienvenue à Sidon",
+    "coordinates": [
+      35.3806938,
+      33.5624658
+    ]
+  },
+  {
+    "name": "Ansar",
+    "coordinates": [
+      35.365083,
+      33.3726112
+    ]
+  },
+  {
+    "name": "Lord of the Wings",
+    "coordinates": [
+      35.564279,
+      33.8970633
+    ]
+  },
+  {
+    "name": "Ambassade de Corée du Sud",
+    "coordinates": [
+      35.5470752,
+      33.8399211
+    ]
+  },
+  {
+    "name": "Le Bardo",
+    "coordinates": [
+      35.4921222,
+      33.8957733
+    ]
+  },
+  {
+    "name": "Épicerie Housni",
+    "coordinates": [
+      35.4982733,
+      33.892482
+    ]
+  },
+  {
+    "name": "Pharmacie El Sabah",
+    "coordinates": [
+      35.5954365,
+      33.9492897
+    ]
+  },
+  {
+    "name": "Batchig",
+    "coordinates": [
+      35.5868124,
+      33.9204187
+    ]
+  },
+  {
+    "name": "Parking Aajaltoûn",
+    "coordinates": [
+      35.6061974,
+      33.9646171
+    ]
+  },
+  {
+    "name": "Bijuteri",
+    "coordinates": [
+      35.5402251,
+      33.8944922
+    ]
+  },
+  {
+    "name": "Adonis",
+    "coordinates": [
+      35.6092993,
+      33.9691276
+    ]
+  },
+  {
+    "name": "Al Manazil",
+    "coordinates": [
+      36.2797343,
+      34.5668178
+    ]
+  },
+  {
+    "name": "États-Unis d'Amérique",
+    "coordinates": [
+      35.48224,
+      33.8957124
+    ]
+  },
+  {
+    "name": "Abdallah Al-Sayyid Ahmed",
+    "coordinates": [
+      35.4878757,
+      33.7940922
+    ]
+  },
+  {
+    "name": "Mar Doumet Bourj Hammoud",
+    "coordinates": [
+      35.5386692,
+      33.8846201
+    ]
+  },
+  {
+    "name": "Pharmacie Assayda",
+    "coordinates": [
+      35.5285724,
+      33.887041
+    ]
+  },
+  {
+    "name": "Nissan",
+    "coordinates": [
+      35.5882846,
+      33.9319735
+    ]
+  },
+  {
+    "name": "Hopital Chahine",
+    "coordinates": [
+      35.8406316,
+      34.4379356
+    ]
+  },
+  {
+    "name": "Tripoli",
+    "coordinates": [
+      35.8392189,
+      34.4379584
+    ]
+  },
+  {
+    "name": "Byblos Bank",
+    "coordinates": [
+      35.6990272,
+      33.9785976
+    ]
+  },
+  {
+    "name": "Prodent sal",
+    "coordinates": [
+      35.525581,
+      33.8829203
+    ]
+  },
+  {
+    "name": "Go Tango",
+    "coordinates": [
+      35.4762644,
+      33.8938471
+    ]
+  },
+  {
+    "name": "Sarh",
+    "coordinates": [
+      35.5043071,
+      33.8733828
+    ]
+  },
+  {
+    "name": "Kassāb",
+    "coordinates": [
+      35.5200149,
+      33.8953886
+    ]
+  },
+  {
+    "name": "Gold Coast City",
+    "coordinates": [
+      35.4987226,
+      33.9030868
+    ]
+  },
+  {
+    "name": "Capitol Hill",
+    "coordinates": [
+      35.5039947,
+      33.8950642
+    ]
+  },
+  {
+    "name": "Café Haraj",
+    "coordinates": [
+      35.8460716,
+      34.4374269
+    ]
+  },
+  {
+    "name": "Zahret Laymoun Restaurant",
+    "coordinates": [
+      35.3845807,
+      33.5759304
+    ]
+  },
+  {
+    "name": "Societé Génerale",
+    "coordinates": [
+      35.8315697,
+      34.4388171
+    ]
+  },
+  {
+    "name": "Hôpital Monla",
+    "coordinates": [
+      35.8298933,
+      34.4408699
+    ]
+  },
+  {
+    "name": "Rifaï Zalka",
+    "coordinates": [
+      35.5713007,
+      33.9011848
+    ]
+  },
+  {
+    "name": "Assurance suisse",
+    "coordinates": [
+      35.5529879,
+      33.8931459
+    ]
+  },
+  {
+    "name": "Maison Krayem",
+    "coordinates": [
+      35.4407719,
+      33.6527695
+    ]
+  },
+  {
+    "name": "Passion Juice",
+    "coordinates": [
+      35.4984573,
+      33.9025177
+    ]
+  },
+  {
+    "name": "Societé Génerale",
+    "coordinates": [
+      35.4834946,
+      33.8851208
+    ]
+  },
+  {
+    "name": "Librairie des Leares",
+    "coordinates": [
+      35.4821222,
+      33.8854164
+    ]
+  },
+  {
+    "name": "Les Gourmandises",
+    "coordinates": [
+      35.4841951,
+      33.8918429
+    ]
+  },
+  {
+    "name": "Hilm",
+    "coordinates": [
+      35.4842469,
+      33.8923899
+    ]
+  },
+  {
+    "name": "IBL Bank",
+    "coordinates": [
+      35.4834055,
+      33.8885715
+    ]
+  },
+  {
+    "name": "Juicy Barbar",
+    "coordinates": [
+      35.4832257,
+      33.8942533
+    ]
+  },
+  {
+    "name": "Lady Luck",
+    "coordinates": [
+      35.4844314,
+      33.8938957
+    ]
+  },
+  {
+    "name": "Al Batoul",
+    "coordinates": [
+      36.2292191,
+      34.5892575
+    ]
+  },
+  {
+    "name": "Al-Kourdaï",
+    "coordinates": [
+      35.5096986,
+      33.8847167
+    ]
+  },
+  {
+    "name": "Hamman Charazadé",
+    "coordinates": [
+      35.5462161,
+      33.8888445
+    ]
+  },
+  {
+    "name": "Restaurant Chawatina",
+    "coordinates": [
+      35.2058926,
+      33.2643702
+    ]
+  },
+  {
+    "name": "Bâtiment de la Banque Mondiale de Beyrouth",
+    "coordinates": [
+      35.5057969,
+      33.8994744
+    ]
+  },
+  {
+    "name": "Abou Rachid Tchicken",
+    "coordinates": [
+      36.346082,
+      34.6611539
+    ]
+  },
+  {
+    "name": "Tarek Chicken",
+    "coordinates": [
+      35.5074415,
+      33.8480115
+    ]
+  },
+  {
+    "name": "Aala El‑Din Massiiteh",
+    "coordinates": [
+      35.4906222,
+      33.8751451
+    ]
+  },
+  {
+    "name": "Khodr",
+    "coordinates": [
+      35.5194609,
+      33.8524003
+    ]
+  },
+  {
+    "name": "New Delhi",
+    "coordinates": [
+      35.5396805,
+      33.8947334
+    ]
+  },
+  {
+    "name": "Oum Charif",
+    "coordinates": [
+      35.5006088,
+      33.9006947
+    ]
+  },
+  {
+    "name": "Commissariat de police Gouraud",
+    "coordinates": [
+      35.5122995,
+      33.895122
+    ]
+  },
+  {
+    "name": "Alsoussi",
+    "coordinates": [
+      35.4914967,
+      33.8871642
+    ]
+  },
+  {
+    "name": "Hôtel Monot",
+    "coordinates": [
+      35.5076511,
+      33.8919043
+    ]
+  },
+  {
+    "name": "Maison Professionnelle Libanaise",
+    "coordinates": [
+      35.4916363,
+      33.9023418
+    ]
+  },
+  {
+    "name": "Fakhani",
+    "coordinates": [
+      35.4857217,
+      33.8853586
+    ]
+  },
+  {
+    "name": "Minako Silver",
+    "coordinates": [
+      35.5326715,
+      33.8909119
+    ]
+  },
+  {
+    "name": "Waw Designs",
+    "coordinates": [
+      35.4867233,
+      33.8996427
+    ]
+  },
+  {
+    "name": "Kadoura Ras Beyrouth",
+    "coordinates": [
+      35.4863582,
+      33.8979345
+    ]
+  },
+  {
+    "name": "Croqueta Rosa",
+    "coordinates": [
+      35.4875975,
+      33.8929338
+    ]
+  },
+  {
+    "name": "Qsaibeh",
+    "coordinates": [
+      35.4528402,
+      33.6495987
+    ]
+  },
+  {
+    "name": "Al-Genaïna",
+    "coordinates": [
+      35.4447827,
+      33.6507345
+    ]
+  },
+  {
+    "name": "Ksâr Bachâcha",
+    "coordinates": [
+      35.4314123,
+      33.6396269
+    ]
+  },
+  {
+    "name": "Karm ed Dîmâs",
+    "coordinates": [
+      35.4399513,
+      33.6445862
+    ]
+  },
+  {
+    "name": "Djilali Hbaïch",
+    "coordinates": [
+      35.4306245,
+      33.6535207
+    ]
+  },
+  {
+    "name": "El Molino",
+    "coordinates": [
+      35.6431934,
+      34.1225485
+    ]
+  },
+  {
+    "name": "Ambassade du Danemark",
+    "coordinates": [
+      35.499814,
+      33.8957231
+    ]
+  },
+  {
+    "name": "Bibliothèque Al Bashir",
+    "coordinates": [
+      35.491874,
+      33.7822836
+    ]
+  },
+  {
+    "name": "Kahloon",
+    "coordinates": [
+      35.2164053,
+      33.2568722
+    ]
+  },
+  {
+    "name": "Collège Notre Dame des Soeurs Antonines - Jamhour",
+    "coordinates": [
+      35.5601773,
+      33.8271998
+    ]
+  },
+  {
+    "name": "Qobbeh",
+    "coordinates": [
+      35.8595608,
+      34.4341286
+    ]
+  },
+  {
+    "name": "Salon Beyrouth",
+    "coordinates": [
+      35.4870853,
+      33.897101
+    ]
+  },
+  {
+    "name": "Kératine",
+    "coordinates": [
+      35.6299638,
+      33.9284511
+    ]
+  },
+  {
+    "name": "Institut Juridique Islamique",
+    "coordinates": [
+      35.508951,
+      33.851583
+    ]
+  },
+  {
+    "name": "Souq al-Hamidiyya",
+    "coordinates": [
+      35.4975069,
+      33.8598143
+    ]
+  },
+  {
+    "name": "Ambassade de Grèce",
+    "coordinates": [
+      35.5989478,
+      33.9177749
+    ]
+  },
+  {
+    "name": "Qadisha",
+    "coordinates": [
+      35.8278744,
+      34.417412
+    ]
+  },
+  {
+    "name": "Statue de Gamal Abdel Nasser",
+    "coordinates": [
+      35.489925,
+      33.9010303
+    ]
+  },
+  {
+    "name": "Disco Grandes Fêtes",
+    "coordinates": [
+      35.5058167,
+      33.9048752
+    ]
+  },
+  {
+    "name": "Beirut Mall",
+    "coordinates": [
+      35.5172076,
+      33.8636328
+    ]
+  },
+  {
+    "name": "Restaurant Ali Ahmar",
+    "coordinates": [
+      35.4806457,
+      33.8991487
+    ]
+  },
+  {
+    "name": "Le Hanoi",
+    "coordinates": [
+      35.5193389,
+      33.8949239
+    ]
+  },
+  {
+    "name": "Melaab",
+    "coordinates": [
+      35.8103192,
+      34.4502371
+    ]
+  },
+  {
+    "name": "Liban",
+    "coordinates": [
+      35.8336545,
+      34.435544
+    ]
+  },
+  {
+    "name": "51",
+    "coordinates": [
+      35.5273356,
+      33.8969652
+    ]
+  },
+  {
+    "name": "Mosquée Djamîl",
+    "coordinates": [
+      35.4891729,
+      33.8943395
+    ]
+  },
+  {
+    "name": "Point de Rencontre",
+    "coordinates": [
+      35.3854048,
+      33.5214925
+    ]
+  },
+  {
+    "name": "Ambassade d'Inde",
+    "coordinates": [
+      35.4822556,
+      33.8969599
+    ]
+  },
+  {
+    "name": "Dream Suite",
+    "coordinates": [
+      35.4748158,
+      33.8949015
+    ]
+  },
+  {
+    "name": "Hindu Kush",
+    "coordinates": [
+      35.5092441,
+      33.8891055
+    ]
+  },
+  {
+    "name": "Café Younes",
+    "coordinates": [
+      35.5095217,
+      33.8866965
+    ]
+  },
+  {
+    "name": "Consultant Rafic Khoury",
+    "coordinates": [
+      35.5467203,
+      33.8867709
+    ]
+  },
+  {
+    "name": "Machrek",
+    "coordinates": [
+      35.5387515,
+      33.8299439
+    ]
+  },
+  {
+    "name": "Abradj",
+    "coordinates": [
+      35.5262968,
+      33.8681645
+    ]
+  },
+  {
+    "name": "Resto Café Palma",
+    "coordinates": [
+      35.3766762,
+      33.5688223
+    ]
+  },
+  {
+    "name": "Vieilles Rues de Sidon",
+    "coordinates": [
+      35.3698391,
+      33.5624262
+    ]
+  },
+  {
+    "name": "Bar à Jus",
+    "coordinates": [
+      35.202971,
+      33.2707302
+    ]
+  },
+  {
+    "name": "Abou Deeb",
+    "coordinates": [
+      35.2028262,
+      33.2673499
+    ]
+  },
+  {
+    "name": "El Obeid",
+    "coordinates": [
+      35.8417871,
+      34.4230031
+    ]
+  },
+  {
+    "name": "Café Nahreez",
+    "coordinates": [
+      35.4865914,
+      33.8928407
+    ]
+  },
+  {
+    "name": "Kaakaya",
+    "coordinates": [
+      35.4822583,
+      33.896395
+    ]
+  },
+  {
+    "name": "Maison Atheer",
+    "coordinates": [
+      35.5153576,
+      33.8513935
+    ]
+  },
+  {
+    "name": "Mary",
+    "coordinates": [
+      35.8443747,
+      34.4251452
+    ]
+  },
+  {
+    "name": "3 O Nine",
+    "coordinates": [
+      35.4813641,
+      33.8990133
+    ]
+  },
+  {
+    "name": "SGBL",
+    "coordinates": [
+      35.649929,
+      34.011162
+    ]
+  },
+  {
+    "name": "Cartier Dekouané",
+    "coordinates": [
+      35.5625782,
+      33.8693948
+    ]
+  },
+  {
+    "name": "- Bikfaya",
+    "coordinates": [
+      35.6797129,
+      33.9195511
+    ]
+  },
+  {
+    "name": "Hôtel Promenade",
+    "coordinates": [
+      35.5732359,
+      33.9003903
+    ]
+  },
+  {
+    "name": "Malek Al Tawouk",
+    "coordinates": [
+      35.8347678,
+      34.4372174
+    ]
+  },
+  {
+    "name": "Malek Al Tawouk",
+    "coordinates": [
+      35.5621311,
+      33.8375072
+    ]
+  },
+  {
+    "name": "Malak Al Tawouk CityMall",
+    "coordinates": [
+      35.5645289,
+      33.8975492
+    ]
+  },
+  {
+    "name": "Beyrouth",
+    "coordinates": [
+      35.4923154,
+      33.8256133
+    ]
+  },
+  {
+    "name": "Al-Beida",
+    "coordinates": [
+      35.4963174,
+      33.8369582
+    ]
+  },
+  {
+    "name": "Maison des Artisans Badguer",
+    "coordinates": [
+      35.5369867,
+      33.8938082
+    ]
+  },
+  {
+    "name": "Dispensaire d'El Bqaïaa - Ligne Pétrolière de Santé",
+    "coordinates": [
+      36.3454562,
+      34.6630739
+    ]
+  },
+  {
+    "name": "Le Marché",
+    "coordinates": [
+      35.6509013,
+      34.0124984
+    ]
+  },
+  {
+    "name": "Doner Turc",
+    "coordinates": [
+      35.4986878,
+      33.8788933
+    ]
+  },
+  {
+    "name": "Ghandja",
+    "coordinates": [
+      35.5226264,
+      33.8853943
+    ]
+  },
+  {
+    "name": "Awtar",
+    "coordinates": [
+      35.4958269,
+      33.9008996
+    ]
+  },
+  {
+    "name": "Fahd Al Mtayleb",
+    "coordinates": [
+      35.6111738,
+      33.9237257
+    ]
+  },
+  {
+    "name": "LAC PALACE",
+    "coordinates": [
+      35.7771285,
+      33.9154915
+    ]
+  },
+  {
+    "name": "Saqr",
+    "coordinates": [
+      35.7655317,
+      33.9831844
+    ]
+  },
+  {
+    "name": "Pharmacie Mazen",
+    "coordinates": [
+      35.5173796,
+      33.8582809
+    ]
+  },
+  {
+    "name": "Ani",
+    "coordinates": [
+      35.528811,
+      33.8881945
+    ]
+  },
+  {
+    "name": "Grab'n go",
+    "coordinates": [
+      35.5250999,
+      33.8844247
+    ]
+  },
+  {
+    "name": "SGBL",
+    "coordinates": [
+      35.5569571,
+      33.8943231
+    ]
+  },
+  {
+    "name": "Salon Zakaria",
+    "coordinates": [
+      35.4790079,
+      33.8896757
+    ]
+  },
+  {
+    "name": "Boulangerie Beyrouth",
+    "coordinates": [
+      35.5207706,
+      33.884089
+    ]
+  },
+  {
+    "name": "Jounieh",
+    "coordinates": [
+      35.6370843,
+      33.9854504
+    ]
+  },
+  {
+    "name": "Đường Đỗ Mười",
+    "coordinates": [
+      35.6812264,
+      33.9202139
+    ]
+  },
+  {
+    "name": "Milleisa",
+    "coordinates": [
+      35.6746801,
+      33.9179947
+    ]
+  },
+  {
+    "name": "Cheikh ad-Deir",
+    "coordinates": [
+      35.6281064,
+      33.9201372
+    ]
+  },
+  {
+    "name": "Rîn",
+    "coordinates": [
+      35.605409,
+      33.9000479
+    ]
+  },
+  {
+    "name": "Sainte Beauté",
+    "coordinates": [
+      35.6081709,
+      33.956041
+    ]
+  },
+  {
+    "name": "Ibrahîm Chemmâs",
+    "coordinates": [
+      35.5412788,
+      33.8794799
+    ]
+  },
+  {
+    "name": "Maroun Al Ras",
+    "coordinates": [
+      35.4224162,
+      33.080592
+    ]
+  },
+  {
+    "name": "Université Rafiq Hariri",
+    "coordinates": [
+      35.4837198,
+      33.7139783
+    ]
+  },
+  {
+    "name": "Aïn",
+    "coordinates": [
+      36.3152376,
+      34.4436375
+    ]
+  },
+  {
+    "name": "Aïnata",
+    "coordinates": [
+      35.4404253,
+      33.1270041
+    ]
+  },
+  {
+    "name": "Cinco Lounge",
+    "coordinates": [
+      35.6369749,
+      33.8848685
+    ]
+  },
+  {
+    "name": "Dunkin' Donuts",
+    "coordinates": [
+      35.5038669,
+      33.9000095
+    ]
+  },
+  {
+    "name": "Mandaloun",
+    "coordinates": [
+      35.5904709,
+      33.9435668
+    ]
+  },
+  {
+    "name": "Restaurant Al Sousa",
+    "coordinates": [
+      35.4887198,
+      33.7877959
+    ]
+  },
+  {
+    "name": "Mori",
+    "coordinates": [
+      35.5705363,
+      33.8679488
+    ]
+  },
+  {
+    "name": "Ajaltoun",
+    "coordinates": [
+      35.6835362,
+      33.9666761
+    ]
+  },
+  {
+    "name": "Notre Dame",
+    "coordinates": [
+      35.6295962,
+      33.9774969
+    ]
+  },
+  {
+    "name": "Grad Pula",
+    "coordinates": [
+      35.4959891,
+      33.8989286
+    ]
+  },
+  {
+    "name": "Adonis",
+    "coordinates": [
+      35.6122487,
+      33.9652827
+    ]
+  },
+  {
+    "name": "Mikesport",
+    "coordinates": [
+      35.7260102,
+      33.9901795
+    ]
+  },
+  {
+    "name": "École Sainte-Rita",
+    "coordinates": [
+      35.5932199,
+      33.9446192
+    ]
+  },
+  {
+    "name": "Laboratoire Confidence",
+    "coordinates": [
+      35.5184977,
+      33.8533641
+    ]
+  },
+  {
+    "name": "Ash Shiqlah",
+    "coordinates": [
+      35.4956281,
+      33.8452208
+    ]
+  },
+  {
+    "name": "Ambassade d'Iraq",
+    "coordinates": [
+      35.4840596,
+      33.875349
+    ]
+  },
+  {
+    "name": "Club Nejmeh",
+    "coordinates": [
+      35.4699756,
+      33.8946332
+    ]
+  },
+  {
+    "name": "Ambassade d'Arménie",
+    "coordinates": [
+      35.6114731,
+      33.9267311
+    ]
+  },
+  {
+    "name": "École El Taïri",
+    "coordinates": [
+      35.4083467,
+      33.1412294
+    ]
+  },
+  {
+    "name": "Chawarma Basim",
+    "coordinates": [
+      35.6079072,
+      33.8117845
+    ]
+  },
+  {
+    "name": "La Cuisine de Claudia",
+    "coordinates": [
+      35.5676877,
+      33.8097625
+    ]
+  },
+  {
+    "name": "Jabal Amel",
+    "coordinates": [
+      35.2181251,
+      33.2780561
+    ]
+  },
+  {
+    "name": "Rachaya",
+    "coordinates": [
+      35.8081014,
+      33.5265959
+    ]
+  },
+  {
+    "name": "Kawkaba",
+    "coordinates": [
+      35.784244,
+      33.5201211
+    ]
+  },
+  {
+    "name": "Maqné",
+    "coordinates": [
+      36.2140327,
+      34.0799215
+    ]
+  },
+  {
+    "name": "Chatt El Hilal",
+    "coordinates": [
+      36.2327184,
+      34.1352421
+    ]
+  },
+  {
+    "name": "Padre Pio",
+    "coordinates": [
+      35.7237169,
+      33.9860073
+    ]
+  },
+  {
+    "name": "vue sur le Temple de Bacchus",
+    "coordinates": [
+      36.2034755,
+      34.0066753
+    ]
+  },
+  {
+    "name": "Khalil Badawi",
+    "coordinates": [
+      35.5320521,
+      33.8918044
+    ]
+  },
+  {
+    "name": "Zouk Mikael",
+    "coordinates": [
+      35.6206403,
+      33.9703548
+    ]
+  },
+  {
+    "name": "Statue Saint-Georges",
+    "coordinates": [
+      35.5707264,
+      33.3347826
+    ]
+  },
+  {
+    "name": "Salon H1",
+    "coordinates": [
+      35.2014609,
+      33.2686091
+    ]
+  },
+  {
+    "name": "The Beazbee",
+    "coordinates": [
+      35.4871481,
+      33.8980314
+    ]
+  },
+  {
+    "name": "Let's Eat",
+    "coordinates": [
+      35.4871442,
+      33.8979202
+    ]
+  },
+  {
+    "name": "Al Mukhayyam",
+    "coordinates": [
+      35.6877408,
+      33.8527791
+    ]
+  },
+  {
+    "name": "Beyrouth",
+    "coordinates": [
+      35.5118585,
+      33.8950698
+    ]
+  },
+  {
+    "name": "Café express",
+    "coordinates": [
+      35.5209217,
+      33.8154664
+    ]
+  },
+  {
+    "name": "Magasins Mahfouz",
+    "coordinates": [
+      35.5221851,
+      33.8158848
+    ]
+  },
+  {
+    "name": "Frères Aqeel",
+    "coordinates": [
+      35.521479,
+      33.8155306
+    ]
+  },
+  {
+    "name": "Express 24h/24",
+    "coordinates": [
+      35.5228631,
+      33.8168885
+    ]
+  },
+  {
+    "name": "Chaussures Shadi",
+    "coordinates": [
+      35.5234977,
+      33.8176548
+    ]
+  },
+  {
+    "name": "Groupe d'enchères",
+    "coordinates": [
+      35.5242418,
+      33.8185236
+    ]
+  },
+  {
+    "name": "Lavage de voiture de Kfarshima",
+    "coordinates": [
+      35.5263019,
+      33.8203043
+    ]
+  },
+  {
+    "name": "Supermarché Beidoun",
+    "coordinates": [
+      35.5274805,
+      33.8210006
+    ]
+  },
+  {
+    "name": "Salle d'exposition automobile de Kvarshima",
+    "coordinates": [
+      35.5261024,
+      33.8201257
+    ]
+  },
+  {
+    "name": "Pharmacie Shuqair",
+    "coordinates": [
+      35.5268267,
+      33.8215099
+    ]
+  },
+  {
+    "name": "Édouard Hanin",
+    "coordinates": [
+      35.5293384,
+      33.820465
+    ]
+  },
+  {
+    "name": "Kfar Chima",
+    "coordinates": [
+      35.5304894,
+      33.8156747
+    ]
+  },
+  {
+    "name": "Université globale",
+    "coordinates": [
+      35.497119,
+      33.8901844
+    ]
+  },
+  {
+    "name": "Centre de Radiologie des Médecins",
+    "coordinates": [
+      35.4842822,
+      33.8986355
+    ]
+  },
+  {
+    "name": "Baqdja",
+    "coordinates": [
+      35.508164,
+      33.8939076
+    ]
+  },
+  {
+    "name": "Bourgogne",
+    "coordinates": [
+      35.5084148,
+      33.89499
+    ]
+  },
+  {
+    "name": "2",
+    "coordinates": [
+      35.5230025,
+      33.8581502
+    ]
+  },
+  {
+    "name": "Agence James Sinn el Fil",
+    "coordinates": [
+      35.5436758,
+      33.8794728
+    ]
+  },
+  {
+    "name": "Musée Mim",
+    "coordinates": [
+      35.5141138,
+      33.879842
+    ]
+  },
+  {
+    "name": "Shogun Plein Air",
+    "coordinates": [
+      35.5378685,
+      33.8949365
+    ]
+  },
+  {
+    "name": "Mayér",
+    "coordinates": [
+      35.4811763,
+      33.8958653
+    ]
+  },
+  {
+    "name": "Université technique de Dresde",
+    "coordinates": [
+      35.4814193,
+      33.8958333
+    ]
+  },
+  {
+    "name": "Sahel Cafe",
+    "coordinates": [
+      35.5034511,
+      33.8582486
+    ]
+  },
+  {
+    "name": "Messaad",
+    "coordinates": [
+      35.9050703,
+      33.8446649
+    ]
+  },
+  {
+    "name": "Théâtre de Beyrouth",
+    "coordinates": [
+      35.489464,
+      33.9005256
+    ]
+  },
+  {
+    "name": "El Mina",
+    "coordinates": [
+      35.4894372,
+      33.9003463
+    ]
+  },
+  {
+    "name": "Papeterie Nada",
+    "coordinates": [
+      35.4911369,
+      33.9001331
+    ]
+  },
+  {
+    "name": "Pâtisserie Saad",
+    "coordinates": [
+      35.4909811,
+      33.9001542
+    ]
+  },
+  {
+    "name": "Croix de Bteddine El Loqch",
+    "coordinates": [
+      35.5591034,
+      33.5684846
+    ]
+  },
+  {
+    "name": "Vakfıkebir",
+    "coordinates": [
+      35.3758075,
+      33.564593
+    ]
+  },
+  {
+    "name": "Bachoura",
+    "coordinates": [
+      35.5017019,
+      33.891853
+    ]
+  },
+  {
+    "name": "Chamsin",
+    "coordinates": [
+      35.4871213,
+      33.7958709
+    ]
+  },
+  {
+    "name": "Commission économique et sociale pour l'Asie occidentale",
+    "coordinates": [
+      35.5020599,
+      33.8946793
+    ]
+  },
+  {
+    "name": "Fonds des Nations Unies pour la Population",
+    "coordinates": [
+      35.5032485,
+      33.8975836
+    ]
+  },
+  {
+    "name": "Programme des Nations Unies pour le développement",
+    "coordinates": [
+      35.5030868,
+      33.8971156
+    ]
+  },
+  {
+    "name": "Tyr",
+    "coordinates": [
+      35.1996626,
+      33.2695896
+    ]
+  },
+  {
+    "name": "Le Phénicien",
+    "coordinates": [
+      35.1946538,
+      33.2750078
+    ]
+  },
+  {
+    "name": "Ray’s Cafe",
+    "coordinates": [
+      35.1994865,
+      33.2689949
+    ]
+  },
+  {
+    "name": "Beyrouth",
+    "coordinates": [
+      35.4812151,
+      33.8985759
+    ]
+  },
+  {
+    "name": "Sandwichs Bakkar",
+    "coordinates": [
+      35.4810061,
+      33.8985893
+    ]
+  },
+  {
+    "name": "Zikari",
+    "coordinates": [
+      35.4863405,
+      33.8955177
+    ]
+  },
+  {
+    "name": "בית הכנסת העתיק בית אלפא",
+    "coordinates": [
+      35.4855468,
+      33.8954533
+    ]
+  },
+  {
+    "name": "Pharmacie Hamra",
+    "coordinates": [
+      35.4854587,
+      33.8952079
+    ]
+  },
+  {
+    "name": "Dimou",
+    "coordinates": [
+      35.5114522,
+      33.8940277
+    ]
+  },
+  {
+    "name": "el baraka",
+    "coordinates": [
+      35.4904876,
+      33.8896068
+    ]
+  },
+  {
+    "name": "Théâtr eTournesol",
+    "coordinates": [
+      35.5151209,
+      33.8712417
+    ]
+  },
+  {
+    "name": "Lourdes",
+    "coordinates": [
+      35.5167641,
+      33.8759631
+    ]
+  },
+  {
+    "name": "Souk Lahad",
+    "coordinates": [
+      35.5316863,
+      33.8822895
+    ]
+  },
+  {
+    "name": "Malek Al Tawouk",
+    "coordinates": [
+      35.6764888,
+      33.9182312
+    ]
+  },
+  {
+    "name": "Restaurant Mihnâ",
+    "coordinates": [
+      35.5821406,
+      33.9124592
+    ]
+  },
+  {
+    "name": "Aal Baher",
+    "coordinates": [
+      35.6416186,
+      34.1300587
+    ]
+  },
+  {
+    "name": "Poulet Atwi",
+    "coordinates": [
+      35.364319,
+      33.375942
+    ]
+  },
+  {
+    "name": "Ambassade de Cuba",
+    "coordinates": [
+      35.5448006,
+      33.8588844
+    ]
+  },
+  {
+    "name": "Nike Solderie Hadath",
+    "coordinates": [
+      35.5292256,
+      33.8609521
+    ]
+  },
+  {
+    "name": "Janné",
+    "coordinates": [
+      35.3962554,
+      33.5554912
+    ]
+  },
+  {
+    "name": "Palais Debbane",
+    "coordinates": [
+      35.3716027,
+      33.565142
+    ]
+  },
+  {
+    "name": "Qantara",
+    "coordinates": [
+      35.4868499,
+      33.9001636
+    ]
+  },
+  {
+    "name": "École communautaire américaine",
+    "coordinates": [
+      35.4769186,
+      33.9007446
+    ]
+  },
+  {
+    "name": "Diabco Papeterie",
+    "coordinates": [
+      35.476927,
+      33.8964059
+    ]
+  },
+  {
+    "name": "Muhammad Yasin",
+    "coordinates": [
+      35.5011939,
+      33.8746394
+    ]
+  },
+  {
+    "name": "Net Weight",
+    "coordinates": [
+      35.6207114,
+      33.9288662
+    ]
+  },
+  {
+    "name": "Delivia",
+    "coordinates": [
+      35.6197828,
+      33.9290004
+    ]
+  },
+  {
+    "name": "Khoury Cleaners",
+    "coordinates": [
+      35.5493986,
+      33.8630954
+    ]
+  },
+  {
+    "name": "Marché Mahdi Najar",
+    "coordinates": [
+      35.5709903,
+      33.8750544
+    ]
+  },
+  {
+    "name": "Statue de Gamal Abdel Nasser",
+    "coordinates": [
+      35.4908759,
+      33.9010251
+    ]
+  },
+  {
+    "name": "Restaurant Qaouq",
+    "coordinates": [
+      35.4924612,
+      33.8940652
+    ]
+  },
+  {
+    "name": "Fourn El-Ouatouât",
+    "coordinates": [
+      35.4939749,
+      33.893839
+    ]
+  },
+  {
+    "name": "École Sainte-Marie",
+    "coordinates": [
+      35.5161557,
+      33.8642007
+    ]
+  },
+  {
+    "name": "Salon Es-Sitt",
+    "coordinates": [
+      35.4905402,
+      33.8992499
+    ]
+  },
+  {
+    "name": "Banque nationale du Koweït",
+    "coordinates": [
+      35.4912222,
+      33.8949532
+    ]
+  },
+  {
+    "name": "el baraka",
+    "coordinates": [
+      35.4911638,
+      33.8950566
+    ]
+  },
+  {
+    "name": "Banque commerciale Nord-africaine",
+    "coordinates": [
+      35.4912161,
+      33.8956625
+    ]
+  },
+  {
+    "name": "Dokan Market",
+    "coordinates": [
+      35.8256774,
+      34.4440008
+    ]
+  },
+  {
+    "name": "Mandaloun",
+    "coordinates": [
+      35.5335841,
+      33.8961924
+    ]
+  },
+  {
+    "name": "Pharmacie Cilicie",
+    "coordinates": [
+      35.5263591,
+      33.8972803
+    ]
+  },
+  {
+    "name": "Café Alrawda",
+    "coordinates": [
+      35.4687138,
+      33.8954232
+    ]
+  },
+  {
+    "name": "Zahlé",
+    "coordinates": [
+      35.9035542,
+      33.8481778
+    ]
+  },
+  {
+    "name": "Beldey",
+    "coordinates": [
+      35.6201239,
+      33.9850788
+    ]
+  },
+  {
+    "name": "Beyrouth -",
+    "coordinates": [
+      35.484413,
+      33.3789369
+    ]
+  },
+  {
+    "name": "Bamboo Bar",
+    "coordinates": [
+      35.5958213,
+      33.9482385
+    ]
+  },
+  {
+    "name": "Ambassade d'Arabie Saoudite",
+    "coordinates": [
+      35.4754251,
+      33.8988368
+    ]
+  },
+  {
+    "name": "Chammis",
+    "coordinates": [
+      35.508897,
+      33.8442186
+    ]
+  },
+  {
+    "name": "École Kabri UNRWA",
+    "coordinates": [
+      35.4886964,
+      33.8768507
+    ]
+  },
+  {
+    "name": "Dispensaire UNRWA",
+    "coordinates": [
+      35.4877027,
+      33.8765634
+    ]
+  },
+  {
+    "name": "Institut Francais",
+    "coordinates": [
+      35.565189,
+      33.6980693
+    ]
+  },
+  {
+    "name": "Centre Culturel Safadi",
+    "coordinates": [
+      35.827428,
+      34.4322209
+    ]
+  },
+  {
+    "name": "École d'Élite",
+    "coordinates": [
+      35.474817,
+      33.8877285
+    ]
+  },
+  {
+    "name": "Hôpital Universitaire Américain",
+    "coordinates": [
+      35.484925,
+      33.8985701
+    ]
+  },
+  {
+    "name": "Ambassade de Belgique",
+    "coordinates": [
+      35.504767,
+      33.8946646
+    ]
+  },
+  {
+    "name": "Ahmad Choumân",
+    "coordinates": [
+      35.5075546,
+      33.8590962
+    ]
+  },
+  {
+    "name": "Pharmacie Khoury",
+    "coordinates": [
+      35.5426102,
+      33.8694913
+    ]
+  },
+  {
+    "name": "Georges Nassr",
+    "coordinates": [
+      35.5411033,
+      33.877589
+    ]
+  },
+  {
+    "name": "Artin Bouchikian",
+    "coordinates": [
+      35.5418453,
+      33.8703584
+    ]
+  },
+  {
+    "name": "Sayyidāb",
+    "coordinates": [
+      35.9490957,
+      34.4876588
+    ]
+  },
+  {
+    "name": "Centre de Laboratoire de Khaldé",
+    "coordinates": [
+      35.4721157,
+      33.7762102
+    ]
+  },
+  {
+    "name": "Soultâne Yaaqoûb",
+    "coordinates": [
+      35.8598956,
+      33.6446392
+    ]
+  },
+  {
+    "name": "Showroom Porsche",
+    "coordinates": [
+      35.5412422,
+      33.8969359
+    ]
+  },
+  {
+    "name": "Camp Shamrock",
+    "coordinates": [
+      35.3924941,
+      33.1318291
+    ]
+  },
+  {
+    "name": "Borj En-Naqoura",
+    "coordinates": [
+      35.1340945,
+      33.1217857
+    ]
+  },
+  {
+    "name": "Collège Arménien Uni",
+    "coordinates": [
+      35.5480273,
+      33.8870254
+    ]
+  },
+  {
+    "name": ". . Aley",
+    "coordinates": [
+      35.6067779,
+      33.7967117
+    ]
+  },
+  {
+    "name": "Port 79",
+    "coordinates": [
+      35.1972983,
+      33.2729651
+    ]
+  },
+  {
+    "name": "Taj Al Moulouk",
+    "coordinates": [
+      35.4775702,
+      33.8985547
+    ]
+  },
+  {
+    "name": "Borj En-Naqoura",
+    "coordinates": [
+      35.1271495,
+      33.1177585
+    ]
+  },
+  {
+    "name": "Restaurant Foul Issa",
+    "coordinates": [
+      35.5013575,
+      33.8682864
+    ]
+  },
+  {
+    "name": "Mairie de Shaïlé",
+    "coordinates": [
+      35.6603711,
+      33.9654403
+    ]
+  },
+  {
+    "name": "Mains de la victoire",
+    "coordinates": [
+      35.2104276,
+      33.2704608
+    ]
+  },
+  {
+    "name": "Sépulcre Antipatros",
+    "coordinates": [
+      35.1965975,
+      33.2687841
+    ]
+  },
+  {
+    "name": "Ville d'Eau",
+    "coordinates": [
+      35.5671175,
+      33.8655679
+    ]
+  },
+  {
+    "name": "Faysal Snack",
+    "coordinates": [
+      35.4773856,
+      33.8986956
+    ]
+  },
+  {
+    "name": "El Tall",
+    "coordinates": [
+      35.8743162,
+      33.8133592
+    ]
+  },
+  {
+    "name": "59",
+    "coordinates": [
+      35.2121245,
+      33.256948
+    ]
+  },
+  {
+    "name": "Docteur Mazen Salloum",
+    "coordinates": [
+      35.5116977,
+      33.8590698
+    ]
+  },
+  {
+    "name": "Babol",
+    "coordinates": [
+      35.4988616,
+      33.9036032
+    ]
+  },
+  {
+    "name": "Kahvet Louay",
+    "coordinates": [
+      35.2019874,
+      33.266677
+    ]
+  },
+  {
+    "name": "Garage Cola",
+    "coordinates": [
+      35.4949447,
+      33.8754082
+    ]
+  },
+  {
+    "name": "Restaurant Baroud",
+    "coordinates": [
+      35.1969058,
+      33.2719661
+    ]
+  },
+  {
+    "name": "Collège International",
+    "coordinates": [
+      35.4773547,
+      33.8999471
+    ]
+  },
+  {
+    "name": "Nabaa",
+    "coordinates": [
+      35.4468915,
+      33.2676958
+    ]
+  },
+  {
+    "name": "Ranni",
+    "coordinates": [
+      36.2119813,
+      34.007833
+    ]
+  },
+  {
+    "name": "Ambassade des Émirats arabes unis",
+    "coordinates": [
+      35.4836751,
+      33.8715937
+    ]
+  },
+  {
+    "name": "Collège National de Marjayoun",
+    "coordinates": [
+      35.5855193,
+      33.3577116
+    ]
+  },
+  {
+    "name": "Authentic Saj",
+    "coordinates": [
+      35.5742191,
+      33.3415906
+    ]
+  },
+  {
+    "name": "Ambassade de Hongrie",
+    "coordinates": [
+      35.491179,
+      33.8951637
+    ]
+  },
+  {
+    "name": "Médecins CMUAB",
+    "coordinates": [
+      35.4854246,
+      33.8982089
+    ]
+  },
+  {
+    "name": "2",
+    "coordinates": [
+      35.4793781,
+      33.8962531
+    ]
+  },
+  {
+    "name": "Café Montecarlo - pas cher",
+    "coordinates": [
+      35.4837806,
+      33.8954384
+    ]
+  },
+  {
+    "name": "Malek Al Tawouk",
+    "coordinates": [
+      35.4834468,
+      33.8993156
+    ]
+  },
+  {
+    "name": "/ -",
+    "coordinates": [
+      35.4773809,
+      33.8962717
+    ]
+  },
+  {
+    "name": "Bechouat",
+    "coordinates": [
+      36.1354908,
+      34.1492833
+    ]
+  },
+  {
+    "name": "Nar Bar",
+    "coordinates": [
+      35.6694924,
+      33.8968996
+    ]
+  },
+  {
+    "name": "Boucherie Al-Hadj Ahmad Saïd Balout Abou Salmi",
+    "coordinates": [
+      35.4908712,
+      33.9004479
+    ]
+  },
+  {
+    "name": "Restaurant Ahlan Wasahlan Foul et Houmous",
+    "coordinates": [
+      35.4910038,
+      33.9003738
+    ]
+  },
+  {
+    "name": "Statut de la Vigne",
+    "coordinates": [
+      35.9121862,
+      33.8386243
+    ]
+  },
+  {
+    "name": "Marché Saint Maroun",
+    "coordinates": [
+      35.5622964,
+      33.8902032
+    ]
+  },
+  {
+    "name": "Salon Ziad",
+    "coordinates": [
+      35.8367429,
+      34.4287017
+    ]
+  },
+  {
+    "name": "Salon Francesco For Ladies",
+    "coordinates": [
+      35.5169611,
+      33.8703843
+    ]
+  },
+  {
+    "name": "Élias Jerada",
+    "coordinates": [
+      35.515848,
+      33.8790876
+    ]
+  },
+  {
+    "name": "Élias Jerada",
+    "coordinates": [
+      35.515848,
+      33.8790876
+    ]
+  },
+  {
+    "name": "Jezzine",
+    "coordinates": [
+      35.5815364,
+      33.5454415
+    ]
+  },
+  {
+    "name": "Pharmacie Sargi",
+    "coordinates": [
+      35.5232457,
+      33.8708572
+    ]
+  },
+  {
+    "name": "College Notre Dame -Freres",
+    "coordinates": [
+      35.5175708,
+      33.871001
+    ]
+  },
+  {
+    "name": "Pharmacie Zeidan Moderne",
+    "coordinates": [
+      35.5203537,
+      33.8702042
+    ]
+  },
+  {
+    "name": "Municipalité de Furn Al Chebbak",
+    "coordinates": [
+      35.5234138,
+      33.8716699
+    ]
+  },
+  {
+    "name": "La Boucherie Blanche",
+    "coordinates": [
+      35.5201093,
+      33.8689609
+    ]
+  },
+  {
+    "name": "Café Hook",
+    "coordinates": [
+      35.5169495,
+      33.8691083
+    ]
+  },
+  {
+    "name": "Est. Elmo",
+    "coordinates": [
+      35.5181833,
+      33.8695314
+    ]
+  },
+  {
+    "name": "Collège Notre Dame du Perpetuel Secours",
+    "coordinates": [
+      35.5214776,
+      33.8712886
+    ]
+  },
+  {
+    "name": "École des Sœurs de Sainte Thérése",
+    "coordinates": [
+      35.5207161,
+      33.8708646
+    ]
+  },
+  {
+    "name": "Boucherie Nassar",
+    "coordinates": [
+      35.5200983,
+      33.8706067
+    ]
+  },
+  {
+    "name": "Coffee Bar",
+    "coordinates": [
+      35.5166585,
+      33.8751513
+    ]
+  },
+  {
+    "name": "Café Al Athar",
+    "coordinates": [
+      35.207173,
+      33.2683401
+    ]
+  },
+  {
+    "name": "Supermarché Ezzedine",
+    "coordinates": [
+      35.2073865,
+      33.2681723
+    ]
+  },
+  {
+    "name": "Salon Wissam",
+    "coordinates": [
+      35.2068934,
+      33.2677545
+    ]
+  },
+  {
+    "name": "Mémorial de la FINUL",
+    "coordinates": [
+      35.2077029,
+      33.26452
+    ]
+  },
+  {
+    "name": "Pharmacie Basha",
+    "coordinates": [
+      35.2370708,
+      33.2458691
+    ]
+  },
+  {
+    "name": "Boucher Abbas",
+    "coordinates": [
+      35.2341675,
+      33.2458342
+    ]
+  },
+  {
+    "name": "Lavage Motor City",
+    "coordinates": [
+      35.5172344,
+      33.8576111
+    ]
+  },
+  {
+    "name": "Délégation de l'Union européenne",
+    "coordinates": [
+      35.4993657,
+      33.8949783
+    ]
+  },
+  {
+    "name": "Chouf",
+    "coordinates": [
+      35.7108271,
+      33.7436474
+    ]
+  },
+  {
+    "name": "Casino Nmeir Zahlé",
+    "coordinates": [
+      35.8926241,
+      33.8573761
+    ]
+  },
+  {
+    "name": "Snack Châhîne",
+    "coordinates": [
+      35.9018019,
+      33.7758399
+    ]
+  },
+  {
+    "name": "Salon Wissam",
+    "coordinates": [
+      35.9022955,
+      33.7730128
+    ]
+  },
+  {
+    "name": "Magasin Américain",
+    "coordinates": [
+      35.203659,
+      33.2702039
+    ]
+  },
+  {
+    "name": "As Sayrat",
+    "coordinates": [
+      35.1980377,
+      33.271743
+    ]
+  },
+  {
+    "name": "Tribunal Jafari de Tyr",
+    "coordinates": [
+      35.1997894,
+      33.2692153
+    ]
+  },
+  {
+    "name": "Al Hamrawi",
+    "coordinates": [
+      35.903268,
+      33.771247
+    ]
+  },
+  {
+    "name": "2",
+    "coordinates": [
+      35.7667771,
+      33.6511399
+    ]
+  },
+  {
+    "name": "Fashion Hotel",
+    "coordinates": [
+      35.6325516,
+      34.0179223
+    ]
+  },
+  {
+    "name": "Café Moussa",
+    "coordinates": [
+      35.8406135,
+      34.4312787
+    ]
+  },
+  {
+    "name": "Braachit",
+    "coordinates": [
+      35.4431929,
+      33.1889092
+    ]
+  },
+  {
+    "name": "École Al Rawda",
+    "coordinates": [
+      35.8333996,
+      34.4460547
+    ]
+  },
+  {
+    "name": "Liban",
+    "coordinates": [
+      35.8431767,
+      34.4262143
+    ]
+  },
+  {
+    "name": "Al Madfa`",
+    "coordinates": [
+      35.8058002,
+      34.4513781
+    ]
+  },
+  {
+    "name": "Intercom Liban",
+    "coordinates": [
+      35.5260466,
+      33.8199717
+    ]
+  },
+  {
+    "name": "Fourn & Pizza",
+    "coordinates": [
+      35.6217471,
+      33.9813335
+    ]
+  },
+  {
+    "name": "Clinique Bocteur Bou Habib",
+    "coordinates": [
+      35.5842732,
+      33.9114217
+    ]
+  },
+  {
+    "name": "Café Taher",
+    "coordinates": [
+      35.2057077,
+      33.2687593
+    ]
+  },
+  {
+    "name": "Tell Fadous",
+    "coordinates": [
+      35.6546884,
+      34.2239957
+    ]
+  },
+  {
+    "name": "Pharmacie Atef Bissat",
+    "coordinates": [
+      35.3740238,
+      33.5633964
+    ]
+  },
+  {
+    "name": "Hamman Charazadé",
+    "coordinates": [
+      35.5461967,
+      33.8888508
+    ]
+  },
+  {
+    "name": "Minas Gerais",
+    "coordinates": [
+      35.8090306,
+      34.4500507
+    ]
+  },
+  {
+    "name": "Dukan",
+    "coordinates": [
+      35.8093305,
+      34.4492267
+    ]
+  },
+  {
+    "name": "Al Lahaj",
+    "coordinates": [
+      35.8098014,
+      34.4494461
+    ]
+  },
+  {
+    "name": "Abu `Amr",
+    "coordinates": [
+      35.8121215,
+      34.4473129
+    ]
+  },
+  {
+    "name": "Ambassade du Japon",
+    "coordinates": [
+      35.4997794,
+      33.895585
+    ]
+  },
+  {
+    "name": "Al Misri",
+    "coordinates": [
+      35.8139582,
+      34.448578
+    ]
+  },
+  {
+    "name": "Al Misri",
+    "coordinates": [
+      35.8133904,
+      34.4484642
+    ]
+  },
+  {
+    "name": "Ambassade de Finlande",
+    "coordinates": [
+      35.5124658,
+      33.892446
+    ]
+  },
+  {
+    "name": "Abou Soubhi",
+    "coordinates": [
+      35.8328231,
+      34.4377274
+    ]
+  },
+  {
+    "name": "Limón",
+    "coordinates": [
+      35.8152949,
+      34.4464737
+    ]
+  },
+  {
+    "name": "Nizam",
+    "coordinates": [
+      35.8160942,
+      34.4487011
+    ]
+  },
+  {
+    "name": "Asir",
+    "coordinates": [
+      35.8189801,
+      34.448785
+    ]
+  },
+  {
+    "name": "Sadqah",
+    "coordinates": [
+      35.5088773,
+      33.8109091
+    ]
+  },
+  {
+    "name": "Nakhlé Minimarché",
+    "coordinates": [
+      35.5201833,
+      33.8828681
+    ]
+  },
+  {
+    "name": "Beyrouth",
+    "coordinates": [
+      35.5090496,
+      33.896106
+    ]
+  },
+  {
+    "name": "Ambassade de Slovaquie",
+    "coordinates": [
+      35.4930401,
+      33.8979807
+    ]
+  },
+  {
+    "name": "future -",
+    "coordinates": [
+      35.5561433,
+      33.7840271
+    ]
+  },
+  {
+    "name": "Restaurant Socrate",
+    "coordinates": [
+      35.478325,
+      33.8978577
+    ]
+  },
+  {
+    "name": "Souk Hammouda",
+    "coordinates": [
+      35.5395499,
+      33.8942749
+    ]
+  },
+  {
+    "name": "Centre Médical de l'Université Américaine de Beyrouth",
+    "coordinates": [
+      35.4854287,
+      33.8987066
+    ]
+  },
+  {
+    "name": "Médecin de l'Hôpital",
+    "coordinates": [
+      35.4854692,
+      33.8989973
+    ]
+  },
+  {
+    "name": "Bâtiment Principal de l'Hôpital Américain",
+    "coordinates": [
+      35.4858745,
+      33.8981195
+    ]
+  },
+  {
+    "name": "Canari De Byblos",
+    "coordinates": [
+      35.6537171,
+      34.1238295
+    ]
+  },
+  {
+    "name": "Banlieue sud de Beyrouth",
+    "coordinates": [
+      35.4870111,
+      33.8574907
+    ]
+  },
+  {
+    "name": "Château de Gibelet",
+    "coordinates": [
+      35.6461436,
+      34.1209892
+    ]
+  },
+  {
+    "name": "Tripoli",
+    "coordinates": [
+      35.8422994,
+      34.4367969
+    ]
+  },
+  {
+    "name": "Falafel Sahyoun",
+    "coordinates": [
+      35.5067216,
+      33.890364
+    ]
+  },
+  {
+    "name": "Musée des Célébrités",
+    "coordinates": [
+      35.6233074,
+      33.9471575
+    ]
+  },
+  {
+    "name": "Al Bihar",
+    "coordinates": [
+      35.6257321,
+      34.0290095
+    ]
+  },
+  {
+    "name": "Baalbek",
+    "coordinates": [
+      36.2036155,
+      34.0038847
+    ]
+  },
+  {
+    "name": "Ambassade de Bulgarie",
+    "coordinates": [
+      35.5442806,
+      33.858256
+    ]
+  },
+  {
+    "name": "Newtown Specialty Coffee Roasters",
+    "coordinates": [
+      35.8259909,
+      34.4433452
+    ]
+  },
+  {
+    "name": "Restaurant Gardénia",
+    "coordinates": [
+      35.3061821,
+      33.4494799
+    ]
+  },
+  {
+    "name": "Magasin Siblini",
+    "coordinates": [
+      35.3060082,
+      33.4489569
+    ]
+  },
+  {
+    "name": "Cliniques de Thérapie Embrace",
+    "coordinates": [
+      35.4852403,
+      33.8960082
+    ]
+  },
+  {
+    "name": "Ambassade d'Argentine",
+    "coordinates": [
+      35.5148967,
+      33.8933915
+    ]
+  },
+  {
+    "name": "Ambassade du Paraguay",
+    "coordinates": [
+      35.5404121,
+      33.8558932
+    ]
+  },
+  {
+    "name": "Botschaft des Königreichs Schweden",
+    "coordinates": [
+      35.502626,
+      33.9004228
+    ]
+  },
+  {
+    "name": "Ambassade du Pakistan",
+    "coordinates": [
+      35.4876671,
+      33.8732538
+    ]
+  },
+  {
+    "name": "Ambassade du Qatar",
+    "coordinates": [
+      35.4930934,
+      33.8642426
+    ]
+  },
+  {
+    "name": "Filière Francophone De Droit",
+    "coordinates": [
+      35.4849658,
+      33.872696
+    ]
+  },
+  {
+    "name": "Bay Inn Hotel",
+    "coordinates": [
+      35.6467006,
+      34.0069342
+    ]
+  },
+  {
+    "name": "Qadmous",
+    "coordinates": [
+      35.4947901,
+      33.8766109
+    ]
+  },
+  {
+    "name": "מחסום",
+    "coordinates": [
+      36.0472546,
+      33.6007341
+    ]
+  },
+  {
+    "name": "Qasqas",
+    "coordinates": [
+      35.5089258,
+      33.8759997
+    ]
+  },
+  {
+    "name": "Bureau de la mer",
+    "coordinates": [
+      35.5127941,
+      33.8980853
+    ]
+  },
+  {
+    "name": "Bureau de la mer",
+    "coordinates": [
+      35.512964,
+      33.8979651
+    ]
+  },
+  {
+    "name": "Jounieh",
+    "coordinates": [
+      35.6442713,
+      33.9990306
+    ]
+  },
+  {
+    "name": ".",
+    "coordinates": [
+      35.6386056,
+      33.9902759
+    ]
+  },
+  {
+    "name": "Jounieh",
+    "coordinates": [
+      35.6376861,
+      33.9903185
+    ]
+  },
+  {
+    "name": "al Saniour",
+    "coordinates": [
+      35.5829327,
+      33.9119725
+    ]
+  },
+  {
+    "name": "Khiam",
+    "coordinates": [
+      35.6081257,
+      33.3202976
+    ]
+  },
+  {
+    "name": "Maasser Beit Ed Dine",
+    "coordinates": [
+      35.5973265,
+      33.6991994
+    ]
+  },
+  {
+    "name": "Lady Stanhope Ruins",
+    "coordinates": [
+      35.4580386,
+      33.5880169
+    ]
+  },
+  {
+    "name": "Liban",
+    "coordinates": [
+      35.5624238,
+      33.8791592
+    ]
+  },
+  {
+    "name": "Bchamoun",
+    "coordinates": [
+      35.5306663,
+      33.7816733
+    ]
+  },
+  {
+    "name": "Baalbek",
+    "coordinates": [
+      36.2094252,
+      34.0053048
+    ]
+  },
+  {
+    "name": "Al Bazri",
+    "coordinates": [
+      35.3705494,
+      33.5560949
+    ]
+  },
+  {
+    "name": "Magasins Mahfouz",
+    "coordinates": [
+      35.9570113,
+      33.8668639
+    ]
+  },
+  {
+    "name": "Bchamoun",
+    "coordinates": [
+      35.5137966,
+      33.777753
+    ]
+  },
+  {
+    "name": "- Aaramoun",
+    "coordinates": [
+      35.495185,
+      33.7769946
+    ]
+  }
+]

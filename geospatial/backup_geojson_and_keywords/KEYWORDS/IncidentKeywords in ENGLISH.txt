@@ -1,0 +1,453 @@
+class IncidentKeywords:
+    def __init__(self):
+
+        self.incident_keywords = {
+
+	# ==============================
+	# LEVEL 1 — GEOLOGICAL HAZARDS
+	# ==============================
+
+'geological_hazard':{
+
+
+			'earthquake': [
+    'earthquake','earthquakes','tremor','tremors',
+    'earth tremor','ground shaking','seismic activity',
+    'strong earthquake','major earthquake','powerful earthquake',
+    'aftershock','aftershocks',
+    'richter scale','magnitude',
+    'epicenter','epicentre',
+    'buildings cracked','structural cracks','quake','minor quake','quake struck'
+],
+
+			'mass_movement': [
+    'landslide','landslides',
+    'rockfall','rockfalls',
+    'mudslide','mudslides',
+    'ground subsidence',
+    'slope collapse',
+    'road blocked by landslide',
+    'road buried by landslide'
+]
+},
+
+	# ====================================
+	# LEVEL 1 — HYDROMETEROLOGICAL HAZARDS
+	# ====================================
+
+'hydrometeorological_hazard':{
+
+			'storm': [
+    'storm','storms',
+    'thunderstorm','heavy storm',
+    'strong winds','violent winds',
+    'torrential rain','heavy rainfall',
+    'snowstorm','snowfall',
+    'sandstorm','dust storm',
+    'hurricane','tropical storm',
+    'low pressure system',
+    'trees uprooted','roofs blown off'
+],
+
+
+			'wildfire': [
+    'wildfire','wildfires',
+    'forest fire','forest fires',
+    'brush fire','bushfire',
+    'fire spread','fire broke out',
+    'firefighters battling fire',
+    'fire under control'
+],
+
+
+			'flood': [
+    'flood','floods','flash flood','flash floods',
+    'flooding','severe flooding',
+    'inundation',
+    'river overflow','river burst',
+    'rising water level',
+    'streets flooded','roads flooded','homes flooded',
+    'water swept away vehicles',
+    'heavy rain caused flooding',
+    'roads closed due to flooding','floodwaters','swollen river','overflowing river'
+],
+
+
+			'drought': [
+    'drought','severe drought','extreme drought',
+    'water shortage','water scarcity',
+    'water crisis',
+    'dry conditions',
+    'crop failure','crop damage',
+    'declining water levels'
+],
+
+
+			'heatwave': [
+    'heatwave','extreme heat',
+    'high temperatures','record temperatures',
+    'temperature surge',
+    'heat stress','heatstroke'
+]
+},
+
+	# ==============================
+	# LEVEL 1 — BIOLOGICAL HAZARD
+	# ==============================
+'biological_hazard': {
+
+
+		'epidemic': [
+    'epidemic','outbreak','disease outbreak',
+    'pandemic',
+    'virus spread','infection spread',
+    'infectious disease',
+    'health emergency',
+    'quarantine',
+    'covid','coronavirus',
+    'cholera','fever',    
+    'hanta',
+    'hantavirus',
+    'hanta virus',
+    'virus hanta',
+    'virus hantavirus',
+],
+
+		'food_water_borne_outbreak': [
+    'food poisoning','mass poisoning',
+    'contaminated food',
+    'water contamination',
+    'unsafe drinking water'
+]
+},
+
+	# ==============================
+	# LEVEL 1 — ENVIRONMENTAL HAZARD
+	# ==============================
+'environmental_hazard':{
+
+
+		'pollution_event': [
+    'pollution','environmental pollution',
+    'air pollution','water pollution',
+    'industrial pollution',
+    'toxic waste','waste dumping',
+    'sewage leak','wastewater',
+    'toxic smoke'
+]
+},
+
+	# ==============================
+	# LEVEL 1 — TECHNOLOGICAL HAZARD
+	# ==============================
+'technological_hazard': {
+
+
+			'road_transport_accident': [
+    'road accident','traffic accident',
+    'car crash','vehicle crash',
+    'collision','traffic collision',
+    'multi-vehicle collision',
+    'motorcycle accident',
+    'driver lost control'
+],
+
+
+
+        	        'vehicle_rollover': [
+'rollover','car rollover','vehicle rollover',
+'car rolled over','truck rolled over','bus rollover',
+
+],
+
+
+			'pedestrian_accident': [
+    'pedestrian hit',
+    'pedestrian struck',
+    'hit a pedestrian',
+    'ran over a pedestrian'
+],
+
+
+           	     'heavy_vehicle_accident': ['bus accident','truck accident','truck veered off',
+],
+			'urban_fire': [
+    'fire','fire broke out',
+    'building fire','house fire',
+    'warehouse fire','factory fire',
+    'car fire',
+    'blaze','major blaze',
+    'thick smoke',
+    'fire extinguished','fire under control'
+],
+
+
+			'industrial_explosion': [
+    'explosion','blast','powerful blast',
+    'massive explosion',
+    'factory explosion',
+    'gas explosion','gas cylinder explosion',
+    'fuel tank explosion'
+],
+
+
+			'structural_collapse': [
+    'building collapse','structure collapse',
+    'partial collapse','full collapse',
+    'bridge collapse',
+    'wall collapse','ceiling collapse'
+],
+
+
+		'dam_failure': [
+    
+    'dam failure',
+    'dam explosion',
+    'dam cracking',
+    'dam cracks',
+    'cracks in the dam',
+    'dam damage',
+    'dam malfunction',
+    'dam defect',
+
+
+    'dam wall cracking',
+    'dam wall collapse',
+    'partial dam collapse',
+    'full dam collapse',
+    'dam wall explosion',
+
+
+    'water flow from the dam',
+    'water leakage from the dam',
+    'leakage from the dam',
+    'water release from the dam',
+    'flood due to dam failure',
+
+
+    'risk of dam failure',
+    'warning of dam failure',
+    'threat of dam failure'
+]
+},
+	# ==============================
+	# LEVEL 1 — CHEMICAL HAZARDS
+	# ==============================
+
+'chemical_hazard': {
+
+   'hazardous_material_release': [
+    'gas leak','toxic gas leak',
+    'chemical leak','chemical spill',
+    'hazardous materials',
+    'oil spill','fuel spill',
+    'toxic exposure',
+    'industrial leak'
+]
+
+},
+
+	# ==============================
+	# LEVEL 1 — SOCIETAL HAZARD
+	# ==============================
+'societal_hazard': {
+
+		'firearm_incident': [
+    'gunfire',
+    'gunshots',
+    'shooting',
+    'opened fire',
+    'live ammunition',
+    'shots fired',
+    'armed attack',
+    'shooting incident',
+    'opened fire on',
+    'gun attack'
+],
+
+		'explosive_attack': [
+    'bombing','explosion attack',
+    'car bomb','suicide bombing',
+    'improvised explosive device','ied','loud blast',
+    'huge blast','blast heard'
+],
+
+		'armed_clash': [
+    'clash','clashes',
+    'armed clashes',
+    'exchange of fire',
+    'heavy fighting',
+    'violent clashes'
+],
+
+'civil_unrest_protest': [
+    'protest','protests',
+    'demonstration','demonstrations',
+    'riot','riots',
+    'sit-in','strike',
+    'road blocked by protesters'
+],
+
+    'military_airstrike': [
+    'airstrike','airstrikes',
+    'air raid','air raids',
+    'strike','targeted strike',
+    'bombing','shelling',
+    'artillery shelling',
+    'missile strike','rocket attack',
+    'drone strike','drone attack',
+    'fighter jets',
+    'air raid sirens','airstrike targeted'
+],
+
+'military_threat_warning': [
+    'evacuation warning',
+    'warning to evacuate',
+    'evacuation order',
+    'residents warned to evacuate',
+    'military warning',
+    'israeli warning',
+    'threat of strike',
+    'threat of attack',
+    'threat of shelling'
+]
+},
+
+	# ==============================
+	# LEVEL 1 — UNKNOWN
+	# ==============================
+'unknown_or_unclassified': {
+    'unknown': []
+},
+}
+
+
+
+
+self.casualty_keywords = {
+
+    'killed': [
+        'casualty','casualties',
+        'martyr','martyrs',
+        'death','deaths',
+        'killing','killed',
+        'killing of a person','killing of people',
+        'civilian killed','civilians killed',
+        'child killed','children killed',
+        'woman killed','women killed',
+        'loss of lives',
+        'loss of victims',
+        'victims','people killed'
+	
+    ],
+
+    'injured': [
+        'injured',
+        'wounded',
+        'injury','injuries',
+        'critical injuries',
+        'severe injuries',
+        'minor injuries',
+        'injury of a person','injury of people',
+        'injury of a civilian','injury of civilians',
+        'injury of a child','injury of children',
+        'injury of a woman','injury of women','people injured'
+    ],
+
+    'missing': [
+        'missing',
+        'disappeared',
+	'disappearance',
+        'missing case',
+        'missing report',
+    ]
+}
+
+self.medical_response_keywords = {
+
+    'emergency_medical_response': [
+        'ambulance',
+        'ambulance car','ambulance cars',
+        'transfer to hospital',
+        'medical transfer',
+        'medical evacuation',
+        'first aid',
+        'paramedics',
+        'rescue team',
+        'medical team',
+    ],
+
+    'hospital_care': [
+        'hospital','hospitals',
+        'emergency department',
+        'emergency',
+        'intensive care',
+        'resuscitation',
+        'medical care',
+        'receiving treatment',
+        'undergoing treatment',
+    ],
+}
+
+
+self.actor_keywords = {
+
+    # Humanitarian / NGO
+    'ngo_association': [
+        'association','associations',
+        'organization','organizations',
+        'non‑governmental organization',
+        'relief body',
+        'humanitarian initiative',
+        'donation campaign',
+        'donation campaigns',
+        'relief teams',
+        'volunteer','volunteers',
+    ],
+
+    'red_cross': [
+        'Red Cross',
+        'Lebanese Red Cross',
+    ],
+
+    # Emergency response institutions
+    'civil_defense': [
+        'Civil Defense',
+        'civil defense personnel',
+        'civil defense teams',
+    ],
+
+    'fire_brigade': [
+        'fire department',
+        'firefighting teams',
+    ],
+
+    # Security forces
+    'police': [
+        'Internal Security Forces',
+        'police',
+        'police station',
+        'security patrol',
+    ],
+
+    'military': [
+        'Lebanese Army',
+        'army',
+        'military units',
+    ],
+
+    # Government
+    'municipality': [
+        'municipality',
+        'municipal council',
+        'mayor',
+    ],
+
+    'ministry': [
+        'Ministry of Health',
+        'Ministry of Interior',
+        'Ministry of Environment',
+        'Ministry of Public Works',
+        'Ministry of Agriculture',
+    ],
+}

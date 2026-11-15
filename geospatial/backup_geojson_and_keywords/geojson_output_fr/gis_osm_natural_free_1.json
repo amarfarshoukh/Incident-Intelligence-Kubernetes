@@ -1,0 +1,576 @@
+[
+  {
+    "name": "Al Balata",
+    "coordinates": [
+      35.3222549,
+      33.0896128
+    ]
+  },
+  {
+    "name": "Ed Dbaibe",
+    "coordinates": [
+      35.2509978,
+      33.0996315
+    ]
+  },
+  {
+    "name": "Rouaïsset Helouâne",
+    "coordinates": [
+      35.3011959,
+      33.1009728
+    ]
+  },
+  {
+    "name": "Tall Ghbayin",
+    "coordinates": [
+      35.216667,
+      33.1
+    ]
+  },
+  {
+    "name": "Dahr el Haoua",
+    "coordinates": [
+      35.6690284,
+      34.0018624
+    ]
+  },
+  {
+    "name": "Jabal Hmaid",
+    "coordinates": [
+      35.3505751,
+      33.1285093
+    ]
+  },
+  {
+    "name": "Qraiyeh",
+    "coordinates": [
+      35.3892843,
+      33.1283254
+    ]
+  },
+  {
+    "name": "Ain Mazboud",
+    "coordinates": [
+      35.487251,
+      33.6105967
+    ]
+  },
+  {
+    "name": "Dahr ed Dib",
+    "coordinates": [
+      35.4411093,
+      33.6219473
+    ]
+  },
+  {
+    "name": "Ain Saraa",
+    "coordinates": [
+      35.4327751,
+      33.6269431
+    ]
+  },
+  {
+    "name": "Nabi Micha",
+    "coordinates": [
+      35.5679567,
+      33.5730879
+    ]
+  },
+  {
+    "name": "Ain Boutna",
+    "coordinates": [
+      35.5116667,
+      33.6238889
+    ]
+  },
+  {
+    "name": "Grotte des Pigeons",
+    "coordinates": [
+      35.4713889,
+      33.8911111
+    ]
+  },
+  {
+    "name": "Nabaa Herassia",
+    "coordinates": [
+      36.0384984,
+      34.223966
+    ]
+  },
+  {
+    "name": "Nabaa Raayane",
+    "coordinates": [
+      36.3618657,
+      34.1277407
+    ]
+  },
+  {
+    "name": "Ain Taqtaq",
+    "coordinates": [
+      36.3661561,
+      34.2985262
+    ]
+  },
+  {
+    "name": "Ayn al Sukhnah",
+    "coordinates": [
+      36.3696224,
+      34.3034303
+    ]
+  },
+  {
+    "name": "Aïn al-Djirn",
+    "coordinates": [
+      35.9722222,
+      34.4547222
+    ]
+  },
+  {
+    "name": "`Ayn Maqsam",
+    "coordinates": [
+      36.25,
+      33.85
+    ]
+  },
+  {
+    "name": "Zalil Hamzah",
+    "coordinates": [
+      35.9666667,
+      33.7333333
+    ]
+  },
+  {
+    "name": "Jabal al Manbu`",
+    "coordinates": [
+      35.9833333,
+      33.75
+    ]
+  },
+  {
+    "name": "Aïn Bou Osman",
+    "coordinates": [
+      36.0333333,
+      33.6
+    ]
+  },
+  {
+    "name": "Dar al Rhozzal",
+    "coordinates": [
+      35.95,
+      33.5
+    ]
+  },
+  {
+    "name": "Marah ar Ra's",
+    "coordinates": [
+      35.9500137,
+      33.5166428
+    ]
+  },
+  {
+    "name": "Jabal Taywah",
+    "coordinates": [
+      35.9499908,
+      33.5166953
+    ]
+  },
+  {
+    "name": "Jabal `Ayn as Safsaf",
+    "coordinates": [
+      35.9833333,
+      33.5333333
+    ]
+  },
+  {
+    "name": "Tall al Hawadij",
+    "coordinates": [
+      36.2999489,
+      34.6666422
+    ]
+  },
+  {
+    "name": "`Ayn Abu Jin",
+    "coordinates": [
+      35.9334631,
+      33.6333445
+    ]
+  },
+  {
+    "name": "Naqshah",
+    "coordinates": [
+      35.9666502,
+      33.7162425
+    ]
+  },
+  {
+    "name": "Jabal Madar az Zayyat",
+    "coordinates": [
+      35.95,
+      33.6333333
+    ]
+  },
+  {
+    "name": "Jabal Massayat",
+    "coordinates": [
+      35.9666667,
+      33.7172141
+    ]
+  },
+  {
+    "name": "Jebel Nour",
+    "coordinates": [
+      36.0,
+      33.6166667
+    ]
+  },
+  {
+    "name": "Jabal al Manar",
+    "coordinates": [
+      36.35,
+      33.9666667
+    ]
+  },
+  {
+    "name": "Khallat Bayt al Qissis",
+    "coordinates": [
+      35.9333333,
+      33.65
+    ]
+  },
+  {
+    "name": "Tallat Marah ar Rujmah",
+    "coordinates": [
+      35.9333333,
+      33.6333333
+    ]
+  },
+  {
+    "name": "Jabal al Kharshunah",
+    "coordinates": [
+      35.9166667,
+      33.45
+    ]
+  },
+  {
+    "name": "Jabal Khalali Judaydah",
+    "coordinates": [
+      35.95,
+      33.6666667
+    ]
+  },
+  {
+    "name": "Tallat Wadi al Lawz",
+    "coordinates": [
+      35.9333934,
+      33.6332507
+    ]
+  },
+  {
+    "name": "`Ayn al A`war",
+    "coordinates": [
+      35.9833333,
+      33.6333333
+    ]
+  },
+  {
+    "name": "`Ayn al Mahwatah",
+    "coordinates": [
+      35.95,
+      33.6333333
+    ]
+  },
+  {
+    "name": "Jubi",
+    "coordinates": [
+      36.0166667,
+      33.7666667
+    ]
+  },
+  {
+    "name": "Jabal Halimah",
+    "coordinates": [
+      36.6,
+      34.1833333
+    ]
+  },
+  {
+    "name": "Ar Rajur",
+    "coordinates": [
+      36.4166667,
+      34.0
+    ]
+  },
+  {
+    "name": "Halima",
+    "coordinates": [
+      36.6166667,
+      34.2
+    ]
+  },
+  {
+    "name": "Jabal al Ithnayn",
+    "coordinates": [
+      36.4834198,
+      34.0499155
+    ]
+  },
+  {
+    "name": "Wadi Hajar",
+    "coordinates": [
+      36.4833333,
+      34.05
+    ]
+  },
+  {
+    "name": "Jabal Zamrani",
+    "coordinates": [
+      36.5333333,
+      34.1166667
+    ]
+  },
+  {
+    "name": "`Ayn ash Shaqif",
+    "coordinates": [
+      36.3333333,
+      34.5166667
+    ]
+  },
+  {
+    "name": "Jabal az Za`tar",
+    "coordinates": [
+      36.4000107,
+      34.5000199
+    ]
+  },
+  {
+    "name": "Qurnat adh Dhi'bah",
+    "coordinates": [
+      36.3666667,
+      34.5333333
+    ]
+  },
+  {
+    "name": "`Ayn al Mayane",
+    "coordinates": [
+      36.4333333,
+      34.5
+    ]
+  },
+  {
+    "name": "Grotte d'Afqa",
+    "coordinates": [
+      35.8932537,
+      34.0682267
+    ]
+  },
+  {
+    "name": "Nabaa El Safa",
+    "coordinates": [
+      36.3934476,
+      34.6213308
+    ]
+  },
+  {
+    "name": "Aïn Malek Baqarqasha",
+    "coordinates": [
+      35.9979462,
+      34.2388034
+    ]
+  },
+  {
+    "name": "Mghâret Qâdîcha",
+    "coordinates": [
+      36.0364117,
+      34.2439284
+    ]
+  },
+  {
+    "name": "Baie d'Olive",
+    "coordinates": [
+      35.4975868,
+      33.901899
+    ]
+  },
+  {
+    "name": "Jabal Aramoun",
+    "coordinates": [
+      35.7013869,
+      34.0120343
+    ]
+  },
+  {
+    "name": "Grotte de Jeita",
+    "coordinates": [
+      35.6441077,
+      33.9439055
+    ]
+  },
+  {
+    "name": "Mont Hermon",
+    "coordinates": [
+      35.8564496,
+      33.4168703
+    ]
+  },
+  {
+    "name": "Dahr Ammar",
+    "coordinates": [
+      35.3413154,
+      33.4092431
+    ]
+  },
+  {
+    "name": "Nabaa el Aassal",
+    "coordinates": [
+      35.8382956,
+      34.0098911
+    ]
+  },
+  {
+    "name": "Maqné",
+    "coordinates": [
+      36.2133466,
+      34.0802884
+    ]
+  },
+  {
+    "name": "Aïn",
+    "coordinates": [
+      35.8794955,
+      33.5329903
+    ]
+  },
+  {
+    "name": "Aïn",
+    "coordinates": [
+      35.8963054,
+      33.5429087
+    ]
+  },
+  {
+    "name": "Aïn",
+    "coordinates": [
+      35.8919292,
+      33.5395995
+    ]
+  },
+  {
+    "name": "Aïn",
+    "coordinates": [
+      36.1222451,
+      33.8974755
+    ]
+  },
+  {
+    "name": "Aïn",
+    "coordinates": [
+      35.6518105,
+      33.8500226
+    ]
+  },
+  {
+    "name": "Aïn",
+    "coordinates": [
+      35.6621623,
+      33.8508204
+    ]
+  },
+  {
+    "name": "Aïn Blat",
+    "coordinates": [
+      36.3498015,
+      34.5850715
+    ]
+  },
+  {
+    "name": "Aïn",
+    "coordinates": [
+      36.071207,
+      34.1797539
+    ]
+  },
+  {
+    "name": "Aain El Qabu",
+    "coordinates": [
+      35.6917335,
+      33.3955744
+    ]
+  },
+  {
+    "name": "Aïn Aïtit",
+    "coordinates": [
+      35.3172626,
+      33.2233452
+    ]
+  },
+  {
+    "name": "Aïn",
+    "coordinates": [
+      36.1583022,
+      34.6191552
+    ]
+  },
+  {
+    "name": "Aïn Chamaa",
+    "coordinates": [
+      35.2120944,
+      33.1548075
+    ]
+  },
+  {
+    "name": "Tell Zaghla",
+    "coordinates": [
+      35.6997908,
+      33.4035625
+    ]
+  },
+  {
+    "name": "Aïn",
+    "coordinates": [
+      35.7266514,
+      33.4764948
+    ]
+  },
+  {
+    "name": "Aïn",
+    "coordinates": [
+      35.597366,
+      33.3876044
+    ]
+  },
+  {
+    "name": "Aïn",
+    "coordinates": [
+      35.5963586,
+      33.3833226
+    ]
+  },
+  {
+    "name": "Ain El Marj",
+    "coordinates": [
+      35.5141868,
+      33.5054219
+    ]
+  },
+  {
+    "name": "Aïn",
+    "coordinates": [
+      35.4954895,
+      33.5177167
+    ]
+  },
+  {
+    "name": "Aïn al-Qantara",
+    "coordinates": [
+      35.4589168,
+      33.2728519
+    ]
+  },
+  {
+    "name": "Les Cafards",
+    "coordinates": [
+      35.2974792,
+      33.4525862
+    ]
+  }
+]
