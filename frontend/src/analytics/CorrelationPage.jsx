@@ -1,7 +1,7 @@
 import { useEffect, useState, useRef, useCallback } from "react";
 import { Calendar, Filter, Info, X, ChevronDown } from "lucide-react";
 
-const API_BASE = "http://localhost:5000/api/analytics"; 
+const API_BASE = "/api/analytics";
 
 // ── helpers ──────────────────────────────────────────────────────────────────
 const fmt = (d) =>

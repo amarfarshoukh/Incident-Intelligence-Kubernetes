@@ -1,3 +1,4 @@
+import apiFetch from "../services/apiFetch";
 import { useState, useEffect, useRef } from "react";
 import { Calendar, Filter } from "lucide-react";
 
@@ -81,13 +82,14 @@ export default function IncidentTypesPage() {
 
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
 
   const datePickerRef = useRef(null);
   const filterRef = useRef(null);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/analytics/incident-types")
-      .then((r) => r.json())
+    apiFetch("/api/analytics/incident-types")
+      .then((r) => { if (!r.ok) throw new Error("Could not load type dates."); return r.json(); })
       .then((d) => {
         const latest = new Date(d.meta.latest_incident_date);
 
@@ -103,7 +105,7 @@ export default function IncidentTypesPage() {
         setTempStartDate(start);
         setTempEndDate(end);
       })
-      .catch(console.error);
+      .catch((err) => { setError(err.message); setLoading(false); });
   }, []);
 
   useEffect(() => {
@@ -134,6 +136,7 @@ export default function IncidentTypesPage() {
     if (!startDate || !endDate) return;
 
     setLoading(true);
+    setError("");
 
     const params = new URLSearchParams({
       start_date: startDate,
@@ -141,17 +144,22 @@ export default function IncidentTypesPage() {
       ...(compareYear ? { compare_year: compareYear } : {}),
     });
 
-    fetch(`http://localhost:5000/api/analytics/incident-types?${params}`)
-      .then((r) => r.json())
+    apiFetch(`/api/analytics/incident-types?${params}`)
+      .then((r) => { if (!r.ok) throw new Error("Type request failed."); return r.json(); })
       .then((d) => {
         setData(d);
         setLoading(false);
       })
       .catch((err) => {
         console.error(err);
+        setError(err.message);
         setLoading(false);
       });
   }, [startDate, endDate, compareYear]);
+
+  if (error && !data) {
+    return <div className="min-h-screen bg-[#0b0e14] text-red-300 p-4">{error}</div>;
+  }
 
   if (loading || !data) {
     return (
@@ -165,13 +173,13 @@ export default function IncidentTypesPage() {
 
   const currentYear = meta.current_year;
   const cmpYear = meta.compare_year;
-  const totalInc = meta.total_incidents || 0;
   const availYears = meta.available_years || [];
 
   const rawTypes = data.incidents_by_type || [];
   const typesDisplay = filterType
     ? rawTypes.filter((t) => t.label === filterType)
     : rawTypes;
+  const visibleTotal = typesDisplay.reduce((sum, type) => sum + Number(type.count), 0);
 
   const colorMap = {};
   rawTypes.forEach((t, i) => {
@@ -181,8 +189,8 @@ export default function IncidentTypesPage() {
   const conicStops = (() => {
     let acc = 0;
 
-    return rawTypes.map((t) => {
-      const pct = t.pct || 0;
+    return typesDisplay.map((t) => {
+      const pct = visibleTotal ? Number(t.count) * 100 / visibleTotal : 0;
       const start = acc;
 
       acc += pct;
@@ -199,23 +207,23 @@ export default function IncidentTypesPage() {
       : "conic-gradient(#334155 0% 100%)";
 
   const totalLabel =
-    totalInc >= 1_000_000
-      ? `${(totalInc / 1_000_000).toFixed(1)}M`
-      : totalInc >= 1_000
-      ? `${(totalInc / 1_000).toFixed(1)}K`
-      : totalInc.toLocaleString();
+    visibleTotal >= 1_000_000
+      ? `${(visibleTotal / 1_000_000).toFixed(1)}M`
+      : visibleTotal >= 1_000
+      ? `${(visibleTotal / 1_000).toFixed(1)}K`
+      : visibleTotal.toLocaleString();
 
-  const severityMatrix = data.severity_matrix || [];
+  const severityMatrix = (data.severity_matrix || []).filter((item) => !filterType || item.label === filterType);
 
-  const growthByType = data.growth_by_type || [];
+  const growthByType = (data.growth_by_type || []).filter((item) => !filterType || item.label === filterType);
   const growthDisplay = growthByType.slice(0, 15);
   const maxGrowthAbs = Math.max(
     1,
     ...growthDisplay.map((g) => Math.abs(g.growth || 0))
   );
 
-  const emerging = data.emerging || [];
-  const declining = data.declining || [];
+  const emerging = (data.emerging || []).filter((item) => !filterType || item.type === filterType);
+  const declining = (data.declining || []).filter((item) => !filterType || item.type === filterType);
 
   const yearOptions = availYears
     .filter((y) => y !== currentYear)
@@ -227,10 +235,11 @@ export default function IncidentTypesPage() {
   const allTypeNames = rawTypes.map((t) => t.label);
 
   return (
-    <div className="h-screen bg-[#0b0e14] text-white font-sans flex flex-col overflow-hidden">
-      <div className="flex-1 p-3 flex flex-col gap-2 overflow-hidden min-h-0">
+    <div className="min-h-screen lg:h-screen bg-[#0b0e14] text-white font-sans flex flex-col overflow-visible lg:overflow-hidden">
+      {error && <div className="bg-red-950/50 text-red-200 px-3 py-2 text-xs">{error}</div>}
+      <div className="flex-1 p-3 flex flex-col gap-2 overflow-visible lg:overflow-hidden min-h-0">
         {/* HEADER */}
-        <div className="flex items-center justify-between shrink-0 h-[48px]">
+        <div className="flex flex-wrap items-center justify-between gap-2 shrink-0 lg:h-[48px]">
           <div>
             <h1 className="text-xl font-bold tracking-wide">
               INCIDENT TYPES ANALYSIS
@@ -246,7 +255,7 @@ export default function IncidentTypesPage() {
             <div ref={datePickerRef} className="relative">
               <button
                 onClick={() => setShowDatePicker((prev) => !prev)}
-                className="flex items-center gap-2 text-xs text-slate-300 border border-[#2b3444] bg-[#1a1f29] px-3 py-2 rounded-lg hover:bg-[#222836]"
+                className="flex items-center gap-2 whitespace-nowrap text-xs text-slate-300 border border-[#2b3444] bg-[#1a1f29] px-3 py-2 rounded-lg hover:bg-[#222836]"
               >
                 <Calendar size={14} />
                 {startDate} – {endDate}
@@ -363,9 +372,9 @@ export default function IncidentTypesPage() {
         </div>
 
         {/* FINAL LAYOUT */}
-        <div className="grid grid-cols-12 grid-rows-2 gap-2 flex-1 min-h-0">
+        <div className="grid grid-cols-1 lg:grid-cols-12 lg:grid-rows-2 gap-2 flex-1 min-h-0">
           {/* LEFT TOP: INCIDENTS BY TYPE */}
-          <div className="col-span-4 row-span-1 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-0">
+          <div className="lg:col-span-4 lg:row-span-1 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-[220px] lg:min-h-0">
             <h3 className="text-white font-bold text-xs tracking-wide mb-2 shrink-0">
               INCIDENTS BY TYPE{" "}
               <span className="text-slate-500 font-normal">(TOP 10)</span>
@@ -409,7 +418,7 @@ export default function IncidentTypesPage() {
                       {t.count >= 1000
                         ? `${(t.count / 1000).toFixed(1)}K`
                         : t.count}{" "}
-                      ({t.pct}%)
+                      ({filterType ? "100" : t.pct}%)
                     </span>
                   </div>
                 ))}
@@ -419,13 +428,13 @@ export default function IncidentTypesPage() {
             <div className="text-[9px] text-slate-400 flex justify-between border-t border-[#2b3444] pt-1.5 mt-1 shrink-0">
               <span>Total</span>
               <span className="text-white font-semibold">
-                {totalInc.toLocaleString()} (100%)
+                {visibleTotal.toLocaleString()} (100%)
               </span>
             </div>
           </div>
 
           {/* LEFT BOTTOM: TYPE SEVERITY MATRIX */}
-          <div className="col-span-4 row-span-1 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-0">
+          <div className="lg:col-span-4 lg:row-span-1 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-[220px] lg:min-h-0">
             <h3 className="text-white font-bold text-xs tracking-wide shrink-0">
               TYPE SEVERITY MATRIX
             </h3>
@@ -527,7 +536,7 @@ export default function IncidentTypesPage() {
           </div>
 
           {/* MIDDLE BIG: GROWTH RATE BY TYPE */}
-          <div className="col-span-4 row-span-2 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-0">
+          <div className="lg:col-span-4 lg:row-span-2 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-[220px] lg:min-h-0">
             <h3 className="text-white font-bold text-xs tracking-wide shrink-0">
               GROWTH RATE BY TYPE{" "}
               <span className="text-slate-500 font-normal">
@@ -589,7 +598,7 @@ export default function IncidentTypesPage() {
           </div>
 
           {/* RIGHT TOP: EMERGING */}
-          <div className="col-span-4 row-span-1 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-0">
+          <div className="lg:col-span-4 lg:row-span-1 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-[220px] lg:min-h-0">
             <h3 className="text-white font-bold text-xs tracking-wide mb-2 shrink-0">
               EMERGING INCIDENT TYPES
             </h3>
@@ -637,7 +646,7 @@ export default function IncidentTypesPage() {
           </div>
 
           {/* RIGHT BOTTOM: DECLINING */}
-          <div className="col-span-4 row-span-1 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-0">
+          <div className="lg:col-span-4 lg:row-span-1 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-[220px] lg:min-h-0">
             <h3 className="text-white font-bold text-xs tracking-wide mb-2 shrink-0">
               DECLINING INCIDENT TYPES
             </h3>

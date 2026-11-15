@@ -154,8 +154,8 @@ export default function TemporalPage() {
     if (initialized) return;
     // Fetch filter options in parallel with a bare call to get latest_incident_date
     Promise.all([
-      fetch("http://localhost:5000/api/analytics/temporal").then(r => r.json()),
-      fetch("http://localhost:5000/api/analytics/temporal/filters").then(r => r.json()),
+      fetch("/api/analytics/temporal").then(r => r.json()),
+      fetch("/api/analytics/temporal/filters").then(r => r.json()),
     ]).then(([d, opts]) => {
       if (d.meta?.latest_incident_date) {
         const latest   = new Date(d.meta.latest_incident_date);
@@ -184,7 +184,7 @@ export default function TemporalPage() {
       ...(fSource   ? { source_type:            fSource }   : {}),
       ...(fLocation ? { location_name:          fLocation } : {}),
     });
-    fetch(`http://localhost:5000/api/analytics/temporal?${p}`)
+    fetch(`/api/analytics/temporal?${p}`)
       .then(r => r.json())
       .then(d => { setData(d); setLoading(false); })
       .catch(err => { console.error(err); setLoading(false); });

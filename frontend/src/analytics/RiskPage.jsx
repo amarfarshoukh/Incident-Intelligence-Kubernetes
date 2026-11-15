@@ -17,7 +17,7 @@ export default function RiskPage() {
 
   // Load filter dropdown options once (real distinct DB values)
   useEffect(() => {
-    fetch("http://localhost:5000/api/analytics/risk/filters")
+    fetch("/api/analytics/risk/filters")
       .then((res) => res.json())
       .then((data) => setFilterOptions(data))
       .catch((err) => console.error(err));
@@ -35,7 +35,7 @@ export default function RiskPage() {
     if (threatFilter) params.set("threat", threatFilter);
 
 const url =
-  `http://localhost:5000/api/analytics/risk${
+  `/api/analytics/risk${
     params.toString() ? "?" + params.toString() : ""
   }`;
     fetch(url)
@@ -113,7 +113,7 @@ const url =
     if (typeFilter) params.set("type", typeFilter);
     if (threatFilter) params.set("threat", threatFilter);
 window.open(
-  `http://localhost:5000/api/analytics/risk?${params.toString()}&format=export`,
+  `/api/analytics/risk?${params.toString()}&format=export`,
   "_blank"
 );
     setShowMore(false);

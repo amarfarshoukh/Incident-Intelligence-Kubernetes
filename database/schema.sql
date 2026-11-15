@@ -1,0 +1,44 @@
+CREATE TABLE IF NOT EXISTS unified_incidents_dataset (
+  id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  text TEXT NOT NULL,
+  language VARCHAR(2) NOT NULL,
+  incident_category VARCHAR(80) NOT NULL,
+  incident_subcategory VARCHAR(80) NOT NULL,
+  threat_level VARCHAR(20) NOT NULL,
+  location_name VARCHAR(100) NOT NULL,
+  latitude DOUBLE PRECISION NOT NULL,
+  longitude DOUBLE PRECISION NOT NULL,
+  source VARCHAR(100) NOT NULL,
+  source_type VARCHAR(50) NOT NULL,
+  article_date TIMESTAMPTZ NOT NULL,
+  is_incident BOOLEAN NOT NULL DEFAULT TRUE,
+  is_synthetic BOOLEAN NOT NULL DEFAULT TRUE
+);
+CREATE INDEX IF NOT EXISTS incidents_date_idx ON unified_incidents_dataset (article_date);
+CREATE INDEX IF NOT EXISTS incidents_type_idx ON unified_incidents_dataset (incident_subcategory);
+
+CREATE TABLE IF NOT EXISTS app_users (
+  id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  name VARCHAR(150) NOT NULL,
+  email VARCHAR(255) NOT NULL UNIQUE,
+  profession VARCHAR(255) NOT NULL,
+  password_hash TEXT NOT NULL,
+  privilege_level INTEGER NOT NULL DEFAULT 3,
+  can_access_admin BOOLEAN NOT NULL DEFAULT FALSE,
+  is_active BOOLEAN NOT NULL DEFAULT TRUE,
+  is_approved BOOLEAN NOT NULL DEFAULT FALSE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE TABLE IF NOT EXISTS app_sessions (
+  id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  user_id INTEGER NOT NULL REFERENCES app_users(id) ON DELETE CASCADE,
+  token_hash CHAR(64) NOT NULL UNIQUE,
+  expires_at TIMESTAMPTZ NOT NULL,
+  revoked_at TIMESTAMPTZ
+);
+CREATE TABLE IF NOT EXISTS password_reset_requests (
+  id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  email VARCHAR(255) NOT NULL,
+  status VARCHAR(20) NOT NULL DEFAULT 'pending',
+  requested_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);

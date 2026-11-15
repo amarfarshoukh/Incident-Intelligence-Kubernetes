@@ -1,3 +1,4 @@
+import apiFetch from "../services/apiFetch";
 import { useEffect, useMemo, useState } from "react";
 import {
   Database,
@@ -429,7 +430,7 @@ export default function ML() {
     setError("");
 
     try {
-      const res = await fetch(`${API_BASE}/ml-pipeline`);
+      const res = await apiFetch(`${API_BASE}/ml-pipeline`);
 
       if (!res.ok) {
         throw new Error(`Server error ${res.status}`);
@@ -443,7 +444,7 @@ export default function ML() {
       }
     } catch {
       setError(
-        "Could not load ML pipeline data. Check Flask backend and blueprint registration."
+        "Could not load ML pipeline data. Check the Express backend."
       );
     }
 
@@ -486,14 +487,14 @@ export default function ML() {
   const overview = data.overview;
 
   return (
-    <div className="h-screen bg-[#0b0e14] text-white font-sans flex flex-col overflow-hidden">
-      <div className="flex-1 p-3 flex flex-col gap-2 overflow-hidden min-h-0">
+    <div className="min-h-screen lg:h-screen bg-[#0b0e14] text-white font-sans flex flex-col overflow-visible lg:overflow-hidden">
+      <div className="flex-1 p-3 flex flex-col gap-2 overflow-visible lg:overflow-hidden min-h-0">
         {/* HEADER */}
         <div className="flex items-center justify-between shrink-0">
           <div>
             <h1 className="text-xl font-bold tracking-wide">ML PIPELINE</h1>
             <p className="text-slate-500 text-xs mt-0.5">
-              Real project workflow from data ingestion to Layer 12 Operational Intelligence Assistant.
+              Synthetic demo dataset and historical FYP results; no model is running.
             </p>
           </div>
 
@@ -507,7 +508,7 @@ export default function ML() {
         </div>
 
         {/* KPI ROW */}
-        <div className="grid grid-cols-5 gap-2 shrink-0">
+        <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 shrink-0">
           <MetricCard
             title="Unified Records"
             value={fmt(overview.total_records)}
@@ -520,7 +521,7 @@ export default function ML() {
           <MetricCard
             title="Confirmed Incidents"
             value={fmt(overview.incident_records)}
-            subtitle="Used by operational ML layers"
+            subtitle="Synthetic incident rows"
             icon={ShieldCheck}
             color="text-emerald-400"
             bg="bg-emerald-500/15"
@@ -529,7 +530,7 @@ export default function ML() {
           <MetricCard
             title="Best Classifier"
             value={pct(overview.best_classifier_accuracy)}
-            subtitle="Layer 4.1 fine-tuned hybrid"
+            subtitle="Historical FYP result"
             icon={Award}
             color="text-amber-400"
             bg="bg-amber-500/15"
@@ -538,7 +539,7 @@ export default function ML() {
           <MetricCard
             title="Best Retrieval"
             value={pct(overview.best_retrieval_top10)}
-            subtitle="Layer 11 Top-10 retrieval"
+            subtitle="Historical FYP result"
             icon={Search}
             color="text-blue-400"
             bg="bg-blue-500/15"
@@ -547,7 +548,7 @@ export default function ML() {
           <MetricCard
             title="Assistant Accuracy"
             value={pct(overview.assistant_category_accuracy)}
-            subtitle="Layer 12 category accuracy"
+            subtitle="Historical FYP result"
             icon={Bot}
             color="text-purple-400"
             bg="bg-purple-500/15"
@@ -558,7 +559,7 @@ export default function ML() {
         <WorkflowStrip workflow={data.workflow} />
 
         {/* MAIN AREA */}
-        <div className="grid grid-cols-[1.4fr_1fr] gap-2 flex-1 min-h-0">
+        <div className="grid grid-cols-1 lg:grid-cols-[1.4fr_1fr] gap-2 flex-1 min-h-0">
           {/* LEFT SIDE */}
           <div className="min-h-0">
             {/* BUTTON INSTEAD OF FULL LAYER GRID */}
@@ -587,7 +588,7 @@ export default function ML() {
                   </div>
 
                   <p className="text-[12px] text-slate-400 mt-4 max-w-xl leading-relaxed">
-                    Click to review the complete AI/ML journey: each layer purpose, selected model, metric, and operational output.
+                    Review the original FYP results and the demonstration dataset. No model runs in this version.
                   </p>
 
                   <div className="flex flex-wrap gap-2 mt-4">

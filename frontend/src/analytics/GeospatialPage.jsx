@@ -216,7 +216,7 @@ export default function GeospatialPage() {
   useEffect(() => {
     if (initialized) return;
 
-    fetch("http://localhost:5000/api/analytics/geospatial")
+    fetch("/api/analytics/geospatial")
       .then((r) => r.json())
       .then((d) => {
         if (d.meta?.latest_incident_date) {
@@ -256,7 +256,7 @@ export default function GeospatialPage() {
       ...(filterThreat ? { threat: filterThreat } : {}),
     });
 
-    fetch(`http://localhost:5000/api/analytics/geospatial?${p}`)
+    fetch(`/api/analytics/geospatial?${p}`)
       .then((r) => r.json())
       .then((d) => {
         setData(d);

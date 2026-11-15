@@ -79,7 +79,7 @@ function LoginPortal() {
         }
       }
     } catch {
-      showMessage("Backend is not reachable. Start Flask first.", "error");
+      showMessage("Backend is not reachable. Start the Express backend and PostgreSQL.", "error");
     }
   };
 

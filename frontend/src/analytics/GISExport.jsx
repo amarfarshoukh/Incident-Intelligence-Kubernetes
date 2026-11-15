@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from "react";
 
-const API_BASE = "http://localhost:5000/api/analytics";
+const API_BASE = "/api/analytics";
 
 const isoDate = (d) => d?.toISOString().slice(0, 10) ?? "";
 

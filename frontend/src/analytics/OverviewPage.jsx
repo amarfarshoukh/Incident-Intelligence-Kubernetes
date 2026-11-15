@@ -1,3 +1,4 @@
+import apiFetch from "../services/apiFetch";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   LayoutDashboard,
@@ -18,7 +19,7 @@ import {
 
 import "leaflet/dist/leaflet.css";
 
-const API_BASE = "http://localhost:5000/api/analytics";
+const API_BASE = "/api/analytics";
 
 const MONTHS = [
   "Jan", "Feb", "Mar", "Apr", "May", "Jun",
@@ -97,6 +98,7 @@ export default function OverviewPage() {
   const [tempEndDate, setTempEndDate] = useState("");
   const [showDate, setShowDate] = useState(false);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
 
   useEffect(() => {
     const handleClickOutside = (event) => {
@@ -114,6 +116,7 @@ export default function OverviewPage() {
 
   const fetchOverview = async (start, end) => {
     setLoading(true);
+    setError("");
 
     try {
       const url =
@@ -121,8 +124,9 @@ export default function OverviewPage() {
           ? `${API_BASE}/overview?start_date=${start}&end_date=${end}`
           : `${API_BASE}/overview`;
 
-      const res = await fetch(url);
+      const res = await apiFetch(url);
       const json = await res.json();
+      if (!res.ok) throw new Error(json.error || "Overview request failed.");
 
       if (!start && !end && json.latest_incident_date) {
         const latest = new Date(json.latest_incident_date);
@@ -145,6 +149,7 @@ export default function OverviewPage() {
       setAnalyticsData(json);
     } catch (err) {
       console.error("Overview load failed:", err);
+      setError(err.message || "Could not load overview.");
     }
 
     setLoading(false);
@@ -277,7 +282,7 @@ export default function OverviewPage() {
   const dataQuality = useMemo(() => {
     const dq = analyticsData?.data_quality || {};
 
-    const total = Number(dq.total_rows || 0) || 1;
+    const total = Number(dq.total_rows || 0);
     const high = Number(dq.high_quality_rows || 0);
     const medium = Number(dq.medium_quality_rows || 0);
     const low = Number(dq.low_quality_rows || 0);
@@ -287,11 +292,15 @@ export default function OverviewPage() {
       high,
       medium,
       low,
-      highPct: (high / total) * 100,
-      mediumPct: (medium / total) * 100,
-      lowPct: (low / total) * 100,
+      highPct: total ? (high / total) * 100 : 0,
+      mediumPct: total ? (medium / total) * 100 : 0,
+      lowPct: total ? (low / total) * 100 : 0,
     };
   }, [analyticsData]);
+
+  if (error && !analyticsData) {
+    return <div className="min-h-screen bg-[#0b0e14] text-red-300 p-4">{error}</div>;
+  }
 
   if (loading || !analyticsData) {
     return (
@@ -302,7 +311,8 @@ export default function OverviewPage() {
   }
 
   return (
-    <div className="h-screen bg-[#0b0e14] text-white font-sans flex flex-col overflow-hidden">
+    <div className="min-h-screen lg:h-screen bg-[#0b0e14] text-white font-sans flex flex-col overflow-visible lg:overflow-hidden">
+      {error && <div className="bg-red-950/50 text-red-200 px-3 py-2 text-xs">{error}</div>}
       <style>
         {`
           .overview-dark-map .leaflet-container {
@@ -332,9 +342,9 @@ export default function OverviewPage() {
         `}
       </style>
 
-      <div className="flex-1 p-3 flex flex-col gap-2 overflow-hidden min-h-0">
+      <div className="flex-1 p-3 flex flex-col gap-2 overflow-visible lg:overflow-hidden min-h-0">
         {/* HEADER */}
-        <div className="flex items-center justify-between shrink-0 h-[36px]">
+        <div className="flex flex-wrap items-center justify-between gap-2 shrink-0 lg:h-[36px]">
           <div>
             <h1 className="text-lg font-bold tracking-wide">
               ANALYTICS OVERVIEW
@@ -348,7 +358,7 @@ export default function OverviewPage() {
           <div ref={dateRef} className="relative">
             <button
               onClick={() => setShowDate((prev) => !prev)}
-              className="flex items-center gap-2 text-[11px] text-slate-300 border border-[#2b3444] bg-[#1a1f29] px-3 py-1.5 rounded-lg hover:bg-[#222836]"
+              className="flex items-center gap-2 whitespace-nowrap text-[11px] text-slate-300 border border-[#2b3444] bg-[#1a1f29] px-3 py-1.5 rounded-lg hover:bg-[#222836]"
             >
               <Calendar size={13} />
               {startDate} – {endDate}
@@ -392,7 +402,7 @@ export default function OverviewPage() {
         </div>
 
         {/* SMALL KPIs */}
-        <div className="grid grid-cols-4 gap-2 shrink-0 h-[52px]">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 shrink-0 lg:h-[52px]">
           {summaryCards.map((card) => {
             const Icon = card.icon;
 
@@ -499,7 +509,7 @@ export default function OverviewPage() {
         </div>
 
         {/* WIDER / BIGGER MAP */}
-        <div className="bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col flex-[3.4] min-h-0">
+        <div className="bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col flex-[3.4] min-h-[370px] lg:min-h-0">
           <div className="flex items-center justify-between mb-2 shrink-0">
             <div>
               <h3 className="text-white font-bold text-xs tracking-wide">
@@ -529,7 +539,7 @@ export default function OverviewPage() {
             </div>
           </div>
 
-          <div className="overview-dark-map flex-1 min-h-0 rounded-lg overflow-hidden border border-[#1e2633] bg-[#05070c] relative">
+          <div className="overview-dark-map flex-1 min-h-[320px] lg:min-h-0 rounded-lg overflow-hidden border border-[#1e2633] bg-[#05070c] relative">
             <MapContainer
               center={[33.9, 35.85]}
               zoom={8}
@@ -598,9 +608,9 @@ export default function OverviewPage() {
         </div>
 
         {/* COMPACT BOTTOM ROW */}
-        <div className="grid grid-cols-12 gap-2 shrink-0 h-[134px]">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-2 shrink-0 lg:h-[134px]">
           {/* Monthly Comparison */}
-          <div className="col-span-7 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-0">
+          <div className="lg:col-span-7 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-[134px] lg:min-h-0">
             <div className="flex items-center justify-between mb-1 shrink-0">
               <div>
                 <h3 className="text-white font-bold text-xs tracking-wide">
@@ -669,7 +679,7 @@ export default function OverviewPage() {
           </div>
 
           {/* Data Quality */}
-          <div className="col-span-5 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-0">
+          <div className="lg:col-span-5 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-[134px] lg:min-h-0">
             <div className="flex items-center justify-between mb-1 shrink-0">
               <div>
                 <h3 className="text-white font-bold text-xs tracking-wide">

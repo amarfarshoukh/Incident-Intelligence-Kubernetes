@@ -28,7 +28,7 @@ import {
 
 import "leaflet/dist/leaflet.css";
 
-const API_BASE = "http://localhost:5000/api/analytics";
+const API_BASE = "/api/analytics";
 
 const MAP_W = 300;
 const MAP_H = 280;

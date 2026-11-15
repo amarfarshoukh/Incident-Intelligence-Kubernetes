@@ -1,3 +1,4 @@
+import apiFetch from "../services/apiFetch";
 import { useState, useEffect, useRef } from "react";
 import { Calendar, ChevronDown, AlertTriangle } from "lucide-react";
 
@@ -163,6 +164,7 @@ export default function IncidentTrendsPage() {
   const [showPeakModal, setShowPeakModal] = useState(false);
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
 
   const datePickerRef = useRef(null);
 
@@ -184,8 +186,8 @@ export default function IncidentTrendsPage() {
 
   // ── Initial metadata fetch only ─────────────────────────────────────────────
   useEffect(() => {
-    fetch("http://localhost:5000/api/analytics/incident-trends")
-      .then((r) => r.json())
+    apiFetch("/api/analytics/incident-trends")
+      .then((r) => { if (!r.ok) throw new Error("Could not load trend dates."); return r.json(); })
       .then((d) => {
         const latest = new Date(d.meta.latest_incident_date);
 
@@ -204,7 +206,7 @@ export default function IncidentTrendsPage() {
         setTempEndDate(defaultEnd);
         setTempCompareYear(defaultCompare);
       })
-      .catch(console.error);
+      .catch((err) => { setError(err.message); setLoading(false); });
   }, []);
 
   // ── Fetch: only applied state refreshes page ────────────────────────────────
@@ -212,6 +214,7 @@ export default function IncidentTrendsPage() {
     if (!startDate || !endDate) return;
 
     setLoading(true);
+    setError("");
 
     const params = new URLSearchParams({
       start_date: startDate,
@@ -220,14 +223,15 @@ export default function IncidentTrendsPage() {
       ...(compareYear ? { compare_year: compareYear } : {}),
     });
 
-    fetch(`http://localhost:5000/api/analytics/incident-trends?${params}`)
-      .then((r) => r.json())
+    apiFetch(`/api/analytics/incident-trends?${params}`)
+      .then((r) => { if (!r.ok) throw new Error("Trend request failed."); return r.json(); })
       .then((d) => {
         setData(d);
         setLoading(false);
       })
       .catch((err) => {
         console.error(err);
+        setError(err.message);
         setLoading(false);
       });
   }, [startDate, endDate, granularity, compareYear]);
@@ -249,6 +253,10 @@ export default function IncidentTrendsPage() {
   };
 
   // ── Loading ─────────────────────────────────────────────────────────────────
+  if (error && !data) {
+    return <div className="min-h-screen bg-[#0b0e14] text-red-300 p-4">{error}</div>;
+  }
+
   if (loading || !data) {
     return (
       <div className="h-screen flex items-center justify-center bg-[#0b0e14] text-white text-sm tracking-widest">
@@ -484,10 +492,11 @@ export default function IncidentTrendsPage() {
   }[granularity];
 
   return (
-    <div className="h-screen bg-[#0b0e14] text-white font-sans flex flex-col overflow-hidden">
-      <div className="flex-1 p-3 flex flex-col gap-2 overflow-hidden min-h-0">
+    <div className="min-h-screen lg:h-screen bg-[#0b0e14] text-white font-sans flex flex-col overflow-visible lg:overflow-hidden">
+      {error && <div className="bg-red-950/50 text-red-200 px-3 py-2 text-xs">{error}</div>}
+      <div className="flex-1 p-3 flex flex-col gap-2 overflow-visible lg:overflow-hidden min-h-0">
         {/* HEADER */}
-        <div className="flex items-center justify-between shrink-0">
+        <div className="flex flex-wrap items-center justify-between gap-2 shrink-0">
           <div>
             <h1 className="text-xl font-bold tracking-wide">
               INCIDENTS TRENDS
@@ -503,7 +512,7 @@ export default function IncidentTrendsPage() {
             <div ref={datePickerRef} className="relative">
               <button
                 onClick={openDatePicker}
-                className="flex items-center gap-2 text-xs text-slate-300 border border-[#2b3444] bg-[#1a1f29] px-3 py-2 rounded-lg hover:bg-[#222836]"
+                className="flex items-center gap-2 whitespace-nowrap text-xs text-slate-300 border border-[#2b3444] bg-[#1a1f29] px-3 py-2 rounded-lg hover:bg-[#222836]"
               >
                 <Calendar size={14} />
                 {startDate} – {endDate}
@@ -562,9 +571,9 @@ export default function IncidentTrendsPage() {
         </div>
 
         {/* ROW 1 */}
-        <div className="grid grid-cols-12 gap-2 flex-[1.3] min-h-0">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-2 flex-[1.3] min-h-[250px] lg:min-h-0">
           {/* Incidents over time */}
-          <div className="col-span-7 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-0">
+          <div className="lg:col-span-7 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-[220px] lg:min-h-0">
             <div className="flex items-center justify-between mb-1 shrink-0">
               <h3 className="text-white font-bold text-xs tracking-wide">
                 INCIDENTS OVER TIME
@@ -652,7 +661,7 @@ export default function IncidentTrendsPage() {
           </div>
 
           {/* Trend comparison */}
-          <div className="col-span-5 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-0">
+          <div className="lg:col-span-5 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-[220px] lg:min-h-0">
             <div className="flex items-center justify-between mb-1 shrink-0">
               <h3 className="text-white font-bold text-xs tracking-wide">
                 TREND COMPARISON
@@ -737,9 +746,9 @@ export default function IncidentTrendsPage() {
         </div>
 
         {/* ROW 2 */}
-        <div className="grid grid-cols-12 gap-2 flex-[1.3] min-h-0">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-2 flex-[1.3] min-h-0">
           {/* Trend by incident type */}
-          <div className="col-span-4 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-0">
+          <div className="lg:col-span-4 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-[180px] lg:min-h-0">
             <h3 className="text-white font-bold text-xs tracking-wide mb-2 shrink-0">
               TREND BY INCIDENT TYPE{" "}
               <span className="text-slate-500 font-normal">(TOTAL)</span>
@@ -776,10 +785,10 @@ export default function IncidentTrendsPage() {
           </div>
 
           {/* Trend by day of week */}
-          <div className="col-span-4 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-0">
+          <div className="lg:col-span-4 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-[180px] lg:min-h-0">
             <h3 className="text-white font-bold text-xs tracking-wide mb-2 shrink-0">
               TREND BY DAY OF WEEK{" "}
-              <span className="text-slate-500 font-normal">(AVG INCIDENTS)</span>
+              <span className="text-slate-500 font-normal">(TOTAL INCIDENTS)</span>
             </h3>
 
             <div className="flex-1 flex items-end justify-between gap-2 min-h-0">
@@ -810,10 +819,10 @@ export default function IncidentTrendsPage() {
           </div>
 
           {/* Trend by time of day */}
-          <div className="col-span-4 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-0">
+          <div className="lg:col-span-4 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-[180px] lg:min-h-0">
             <h3 className="text-white font-bold text-xs tracking-wide mb-2 shrink-0">
               TREND BY TIME OF DAY{" "}
-              <span className="text-slate-500 font-normal">(AVG INCIDENTS)</span>
+              <span className="text-slate-500 font-normal">(TOTAL INCIDENTS)</span>
             </h3>
 
             <div className="flex-1 flex gap-2 min-h-0">
@@ -857,9 +866,9 @@ export default function IncidentTrendsPage() {
         </div>
 
         {/* ROW 3 */}
-        <div className="grid grid-cols-12 gap-2 flex-1 min-h-0">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-2 flex-1 min-h-0">
           {/* Seasonal trend */}
-          <div className="col-span-8 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-0">
+          <div className="lg:col-span-8 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-[220px] lg:min-h-0">
             <h3 className="text-white font-bold text-xs tracking-wide mb-1 shrink-0">
               SEASONAL TREND ANALYSIS
             </h3>
@@ -950,7 +959,7 @@ export default function IncidentTrendsPage() {
           </div>
 
           {/* Peak incident periods */}
-          <div className="col-span-4 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-0">
+          <div className="lg:col-span-4 bg-[#1a1f29] border border-[#2b3444] rounded-xl p-3 flex flex-col min-h-[220px] lg:min-h-0">
             <h3 className="text-white font-bold text-xs tracking-wide mb-2 shrink-0">
               PEAK INCIDENT PERIODS
             </h3>

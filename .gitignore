@@ -33,6 +33,7 @@ build/
 *.tmp
 
 # Database files
+database/local-pg-test/
 *.sqlite
 *.sqlite3/backend_old/data/FYP-Operational-Intelligence/layer12/assistant_index/events_repository.pkl
 /backend_old/data/FYP-Operational-Intelligence/layer12/assistant_index/incident_search_index.pkl
