@@ -1,0 +1,4 @@
+local-pg-test/
+*.dump
+*.backup
+*.log

@@ -45,7 +45,7 @@ export default function LiveMap() {
     </div>
     {error && <p role="alert" className="text-red-300 mb-3">{error}</p>}
     <div className="dashboard-dark-map h-[min(68vh,650px)] min-h-[380px] border border-[#2b3444] rounded-2xl overflow-hidden bg-[#111827]">
-      <MapContainer center={[33.8547, 35.8623]} zoom={8} style={{ height: "100%", width: "100%" }}>
+      <MapContainer center={[33.8547, 35.8623]} zoom={8} zoomAnimation={false} style={{ height: "100%", width: "100%" }}>
         <TileLayer attribution="&copy; OpenStreetMap contributors" url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
         {items.map(item => <CircleMarker key={item.id} center={[item.latitude, item.longitude]} radius={6} pathOptions={{ color: colors[item.threat] || "#60a5fa", fillColor: colors[item.threat] || "#60a5fa", fillOpacity: 0.7 }}>
           <Popup><strong>{item.location}</strong><br />{item.category?.replaceAll("_", " ")} · {item.threat}<br />{item.date}<br />{item.text}</Popup>

@@ -276,16 +276,16 @@ function FitMap({ markers }) {
       validCoord(m.latitude, m.longitude)
     );
 
-    setTimeout(() => {
+    const timer = setTimeout(() => {
       map.invalidateSize();
 
       if (valid.length === 0) {
-        map.setView(LEBANON_CENTER, 8);
+        map.setView(LEBANON_CENTER, 8, { animate: false });
         return;
       }
 
       if (valid.length === 1) {
-        map.setView([valid[0].latitude, valid[0].longitude], 11);
+        map.setView([valid[0].latitude, valid[0].longitude], 11, { animate: false });
         return;
       }
 
@@ -294,9 +294,11 @@ function FitMap({ markers }) {
         {
           padding: [35, 35],
           maxZoom: 12,
+          animate: false,
         }
       );
     }, 150);
+    return () => clearTimeout(timer);
   }, [map, markers]);
 
   return null;
@@ -318,12 +320,12 @@ function MapControls({
     );
 
     if (valid.length === 0) {
-      map.setView(LEBANON_CENTER, 8);
+      map.setView(LEBANON_CENTER, 8, { animate: false });
       return;
     }
 
     if (valid.length === 1) {
-      map.setView([valid[0].latitude, valid[0].longitude], 11);
+      map.setView([valid[0].latitude, valid[0].longitude], 11, { animate: false });
       return;
     }
 
@@ -332,6 +334,7 @@ function MapControls({
       {
         padding: [35, 35],
         maxZoom: 12,
+        animate: false,
       }
     );
   };
@@ -419,6 +422,7 @@ function LiveMap({
       <MapContainer
         center={LEBANON_CENTER}
         zoom={8}
+        zoomAnimation={false}
         scrollWheelZoom
         zoomControl={false}
         className={`w-full h-full z-0 ${baseMap === "dark" ? "dashboard-dark-map" : ""}`}

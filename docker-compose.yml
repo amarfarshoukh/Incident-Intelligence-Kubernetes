@@ -1,35 +1,58 @@
-name: fyp_amar_2026_incident_project
+name: incident-intelligence-demo
 
 services:
-  backend:
-    build:
-      context: ./backend
-      dockerfile: Dockerfile
-    container_name: fyp-amar-2026-backend
-    env_file:
-      - .env
-    environment:
-      PYTHONUNBUFFERED: "1"
-      FLASK_ENV: "production"
-      INCIDENT_PROJECT_ROOT: "/app/data/Incident_Project"
+  database:
+    image: ${DATABASE_IMAGE:-incident-intelligence-database:local}
+    build: ./database
     ports:
-      - "5000:5000"
+      - "127.0.0.1:5434:5432"
+    environment:
+      POSTGRES_DB: incident_demo
+      POSTGRES_USER: incident_app
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
     volumes:
-      - ./backend:/app
-      - ./backend/admin_work:/app/admin_work
-      - ./backend/models:/app/models
-      - "C:/Users/user/OneDrive - Lebanese University/Documents/GitHub/Incident_Project:/app/data/Incident_Project"
-    extra_hosts:
-      - "host.docker.internal:host-gateway"
+      - incident_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U incident_app -d incident_demo"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  backend:
+    image: ${BACKEND_IMAGE:-incident-intelligence-backend:local}
+    build: ./backend
+    environment:
+      PORT: 3000
+      PGHOST: database
+      PGPORT: 5432
+      PGDATABASE: incident_demo
+      PGUSER: incident_app
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    depends_on:
+      database:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
     restart: unless-stopped
 
   frontend:
-    build:
-      context: ./frontend
-      dockerfile: Dockerfile
-    container_name: fyp-amar-2026-frontend
+    image: ${FRONTEND_IMAGE:-incident-intelligence-frontend:local}
+    build: ./frontend
     ports:
-      - "8080:80"
+      - "${FRONTEND_PORT:-8080}:80"
     depends_on:
-      - backend
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
     restart: unless-stopped
+
+volumes:
+  incident_data:
