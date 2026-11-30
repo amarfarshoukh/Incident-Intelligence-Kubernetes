@@ -1,0 +1,20 @@
+Incident Intelligence Platform deployed using Helm.
+
+Release: {{ .Release.Name }}
+Namespace: {{ .Release.Namespace }}
+
+Frontend replicas: {{ .Values.frontend.replicaCount }}
+Backend replicas: {{ .Values.backend.replicaCount }}
+Database replicas: {{ .Values.database.replicaCount }}
+
+Verify the deployment:
+
+kubectl get all -n {{ .Release.Namespace }}
+kubectl get pvc -n {{ .Release.Namespace }}
+kubectl get ingress -n {{ .Release.Namespace }}
+
+Application hostname:
+
+http://{{ .Values.ingress.hostname }}
+
+Configure hostname resolution before browser access.
