@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: incident-config
+  namespace: m2-project
+data:
+  POSTGRES_DB: "incident_demo"
+  POSTGRES_USER: "incident_app"
+  PGHOST: "database"
+  PGPORT: "5432"
+  PGDATABASE: "incident_demo"
+  PGUSER: "incident_app"
+  PORT: "3000"
