@@ -41,3 +41,26 @@ database/local-pg-test/
 /backend_old/data/FYP-Operational-Intelligence/layer12/assistant_index/multilingual_reports.pkl
 /backend_old/data/FYP-Operational-Intelligence/layer5/incident_embeddings.npy
 /backend_old/data/FYP-Operational-Intelligence/layer5/incident_metadata.pkl
+
+# Kubernetes sensitive local files
+kubeconfig
+kubeconfig.yaml
+kubeconfig.yml
+.kube/
+*.secret.yaml
+*.secret.yml
+secrets.local.yaml
+secrets.local.yml
+
+# Helm local configuration
+values.local.yaml
+values.local.yml
+
+# Certificates and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporary files
+*.bak
