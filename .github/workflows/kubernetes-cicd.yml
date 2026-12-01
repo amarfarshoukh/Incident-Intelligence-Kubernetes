@@ -1,0 +1,87 @@
+name: Kubernetes CI/CD Pipeline
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: incident-kubernetes-deployment
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Validate and Deploy to K3s
+    if: github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, linux, x64, k3s-deployer]
+    timeout-minutes: 20
+
+    defaults:
+      run:
+        shell: bash
+
+    env:
+      KUBECONFIG: /home/github-runner/.kube/config
+      NAMESPACE: m2-helm
+      RELEASE: incident-platform
+      CHART: ./helm/incident-intelligence
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+
+      - name: Verify deployment environment
+        run: |
+          whoami
+          helm version
+          kubectl version
+          kubectl get pods -n "$NAMESPACE"
+
+      - name: Validate Helm chart
+        run: |
+          helm lint "$CHART"
+          helm template "$RELEASE" "$CHART" --namespace "$NAMESPACE" > /dev/null
+          echo "Helm chart validation successful"
+
+      - name: Verify Kubernetes permissions
+        run: |
+          test "$(kubectl auth can-i patch deployments -n "$NAMESPACE")" = "yes"
+          test "$(kubectl auth can-i delete deployments -n m2-project)" = "no"
+          echo "Namespace-restricted permissions verified"
+
+      - name: Deploy application using Helm
+        run: |
+          helm upgrade "$RELEASE" "$CHART" --namespace "$NAMESPACE" --reset-values --wait=legacy --timeout 5m
+
+      - name: Verify Kubernetes rollout
+        run: |
+          kubectl rollout status deployment/database -n "$NAMESPACE" --timeout=180s
+          kubectl rollout status deployment/backend -n "$NAMESPACE" --timeout=180s
+          kubectl rollout status deployment/frontend -n "$NAMESPACE" --timeout=180s
+
+      - name: Display deployment resources
+        run: |
+          kubectl get deployments -n "$NAMESPACE"
+          kubectl get pods -n "$NAMESPACE"
+          kubectl get services -n "$NAMESPACE"
+          kubectl get pvc -n "$NAMESPACE"
+          kubectl get ingress -n "$NAMESPACE"
+
+      - name: Test application API
+        run: |
+          INGRESS_IP=$(kubectl get ingress incident-ingress -n "$NAMESPACE" -o jsonpath='{.status.loadBalancer.ingress[0].ip}')
+          test -n "$INGRESS_IP"
+          curl --fail --silent --show-error --retry 5 --max-time 10 -H "Host: helm.incident.local" "http://$INGRESS_IP/api/health" | python3 -c 'import json, sys; d=json.load(sys.stdin); assert d.get("status")=="ok" and d.get("database")=="connected", d; print(json.dumps(d))'
+          echo "API and database health verification successful"
+
+      - name: Display Helm deployment history
+        run: |
+          helm list -n "$NAMESPACE"
+          helm history "$RELEASE" -n "$NAMESPACE"
+          echo "CI/CD deployment completed successfully"
