@@ -2,7 +2,7 @@ imagePullSecrets:
   - name: dockerhub-secret
 
 frontend:
-  replicaCount: 3
+  replicaCount: 2
   image:
     repository: amarfarshoukh/auth-app
     tag: k8s-frontend-v1
